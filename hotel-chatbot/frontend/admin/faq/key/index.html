@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Key Review</title>
+    <link rel="stylesheet" href="../styles.css?v=20260404b">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">FAQ Key</p>
+                    <h1 id="page-title">FAQ key review</h1>
+                    <p class="header-copy">このクエリを既存 FAQ で閉じてよいかと、追加 key を承認するかを決めます。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-key" data-section="faq" data-page="key"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="pending">要承認</button>
+                        <button type="button" class="tab-btn" data-filter="approved">反映待ち</button>
+                        <button type="button" class="tab-btn" data-filter="all">全件</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="detail-card" class="detail-panel" hidden>
+                    <h2 id="proposal-id" class="question-topic"></h2>
+                    <p id="query-text" class="question-body"></p>
+
+                    <dl class="meta-list">
+                        <div><dt>現時点の回答</dt><dd id="current-answer"></dd></div>
+                        <div><dt>実際に選ばれた FAQ</dt><dd id="actual-selected-faq"></dd></div>
+                        <div><dt>対象 FAQ</dt><dd id="target-faq"></dd></div>
+                        <div><dt>target の決め方</dt><dd id="target-resolution"></dd></div>
+                        <div><dt>提案 key</dt><dd id="suggested-key"></dd></div>
+                        <div><dt>main topic</dt><dd id="main-topic"></dd></div>
+                        <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                        <div><dt>なぜ同じ回答でよいか</dt><dd id="why-same-answer"></dd></div>
+                        <div><dt>なぜ抜けたか</dt><dd id="why-missed"></dd></div>
+                        <div><dt>evidence queries</dt><dd id="evidence-queries"></dd></div>
+                    </dl>
+
+                    <label class="answer-label" for="action-select">処理</label>
+                    <select id="action-select" class="select-input">
+                        <option value="">選択してください</option>
+                        <option value="承認">承認</option>
+                        <option value="保留">保留</option>
+                        <option value="却下">却下</option>
+                    </select>
+
+                    <label class="answer-label" for="note-input">メモ</label>
+                    <textarea id="note-input" rows="4" placeholder="判断メモを残せます"></textarea>
+
+                    <div class="actions">
+                        <button id="confirm-btn" class="primary" type="button">確定</button>
+                        <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                        <a class="ghost pill-link" href="./apply/">反映待ちへ</a>
+                        <a class="ghost pill-link" href="../">戻る</a>
+                    </div>
+                </section>
+
+                <section id="empty-card" class="detail-panel" hidden>
+                    <h2>案件がありません</h2>
+                    <p id="empty-copy" class="helper-text">現在表示できる key 提案はありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_KEY__ = {
+            apiBase: '../../../api/admin/faq/key',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260329a"></script>
+</body>
+</html>

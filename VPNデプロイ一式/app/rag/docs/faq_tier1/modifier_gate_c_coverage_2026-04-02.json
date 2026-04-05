@@ -1,0 +1,180 @@
+{
+  "results": [
+    {
+      "id": "child_baby_items",
+      "group": "child",
+      "query": "赤ちゃんのベビーチェアやベビー食器はありますか？",
+      "raw_main_topic_keys": [
+        "kitchen"
+      ],
+      "audience_modifiers": [
+        "child"
+      ],
+      "subject_modifiers": [
+        "ベビーチェア",
+        "ベビー食器"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": true
+    },
+    {
+      "id": "child_free",
+      "group": "child",
+      "query": "幼児は無料ですか？",
+      "raw_main_topic_keys": [],
+      "audience_modifiers": [
+        "child"
+      ],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": true
+    },
+    {
+      "id": "pet_non_dog",
+      "group": "pet_modifier",
+      "query": "犬以外のペット（猫など）も宿泊できますか？",
+      "raw_main_topic_keys": [
+        "pet_accompaniment",
+        "pet"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "猫",
+        "犬以外のペット"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": false
+    },
+    {
+      "id": "pet_large_dog",
+      "group": "pet_modifier",
+      "query": "大型犬でも宿泊可能ですか？",
+      "raw_main_topic_keys": [
+        "pet_accompaniment",
+        "pet"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "大型犬"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": false
+    },
+    {
+      "id": "weather_rain",
+      "group": "weather_condition",
+      "query": "天候が悪い雨の日でも室内で体を動かして遊ぶことは可能ですか？",
+      "raw_main_topic_keys": [],
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "generic_condition",
+      "conditional_blocked": true
+    },
+    {
+      "id": "winter_drive",
+      "group": "weather_condition",
+      "query": "冬場、車で行く際にチェーンやスタッドレスタイヤは必須ですか？",
+      "raw_main_topic_keys": [
+        "access_car",
+        "winter_access"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "generic_condition",
+      "conditional_blocked": true
+    },
+    {
+      "id": "bad_weather_cancel",
+      "group": "weather_condition",
+      "query": "台風や大雪など悪天候の場合のキャンセル対応はどうなりますか？",
+      "raw_main_topic_keys": [
+        "cancel",
+        "winter_access"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "generic_condition",
+      "conditional_blocked": true
+    },
+    {
+      "id": "transport_disruption",
+      "group": "transport_condition",
+      "query": "交通機関の欠航や運休時はキャンセル料免除になりますか？",
+      "raw_main_topic_keys": [
+        "cancel"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "generic_condition",
+      "conditional_blocked": true
+    },
+    {
+      "id": "tattoo_bath",
+      "group": "personal_context",
+      "query": "タトゥーがあっても温泉に入れますか？",
+      "raw_main_topic_keys": [
+        "bath"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "タトゥー"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": true
+    },
+    {
+      "id": "pregnancy_sauna",
+      "group": "personal_context",
+      "query": "妊娠中ですがサウナに入れますか？",
+      "raw_main_topic_keys": [
+        "sauna"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": true
+    },
+    {
+      "id": "commercial_filming",
+      "group": "usage_context",
+      "query": "敷地内でYouTubeなどの動画撮影（商用）をしてもいいですか？",
+      "raw_main_topic_keys": [
+        "filming_rule",
+        "video_streaming"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "商用"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": false
+    },
+    {
+      "id": "pricing_unit",
+      "group": "pricing_modifier",
+      "query": "1泊あたりの料金ですか？それとも1名あたりですか？",
+      "raw_main_topic_keys": [
+        "pricing_basic"
+      ],
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "1名あたり",
+        "1泊あたり"
+      ],
+      "modifier_source": "llm",
+      "condition_topic": "",
+      "conditional_blocked": false
+    }
+  ]
+}

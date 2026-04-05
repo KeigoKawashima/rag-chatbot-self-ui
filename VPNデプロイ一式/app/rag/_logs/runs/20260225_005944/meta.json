@@ -1,0 +1,9 @@
+{
+  "run_id": "20260225_005944",
+  "timestamp": "2026-02-24T15:59:44Z",
+  "git_head": "019c45aa342fa787865699870c39b629a4f4f7c3",
+  "git_state": "dirty",
+  "node_version": "v22.11.0",
+  "command": "node run_tests.js",
+  "cwd": "/Users/keigokawashima/Desktop/Cursor/\u4f5c\u696d\u7528/\u30c1\u30e3\u30c3\u30c8bot/\u81ea\u524dUI"
+}

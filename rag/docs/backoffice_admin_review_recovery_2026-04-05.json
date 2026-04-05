@@ -1,0 +1,178 @@
+[
+  {
+    "id": "5c514202808a",
+    "topic": "ホワイトボード周辺備品",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "awaiting_operator_review",
+    "lastAction": "運営確認へ回す",
+    "note": "operator routing test",
+    "currentKb": "大型ホワイトボードあり, ボード用ペンあり",
+    "missing": "サイズ感, イレーサー有無, 付箋など周辺備品",
+    "verificationNeeded": "ホワイトボードのサイズ感、イレーサー有無、付箋など会議用周辺備品の有無を確認する"
+  },
+  {
+    "id": "53fa931d0a4f",
+    "topic": "ワークスペース",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "大型ホワイトボードあり, 50台以上同時接続可能ルーターあり, 企業研修等利用可",
+    "missing": "机, 椅子, 作業用個室, 電源や延長コード",
+    "verificationNeeded": "ノートPC作業に使える机と椅子、集中しやすい個室利用可否、電源や延長コードなど案内すべき設備を確認する"
+  },
+  {
+    "id": "d11dae212cbf",
+    "topic": "BBQ設備の台数",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "ガス式BBQグリル・コンロ備付",
+    "missing": "グリル台数, 1階/2階の設置内訳",
+    "verificationNeeded": "BBQグリル・コンロの台数と、1階/2階の設置内訳を確認する"
+  },
+  {
+    "id": "7e4dff4401b1",
+    "topic": "浴槽の広さ感",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "1Fに浴室1つ, 2Fに浴室1つ, 各浴室に浴槽1つ",
+    "missing": "各浴槽の同時利用人数の目安, 大人数向けと案内してよいか",
+    "verificationNeeded": "各浴槽は何名くらい同時に入れる広さか、「大人数でも入れる広さ」と案内してよいかを確認する"
+  },
+  {
+    "id": "522331dd9f71",
+    "topic": "サウナ後のクールダウン設備",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "ジェットバスあり, バルコニーで外気浴可",
+    "missing": "水風呂の有無, クールダウン設備として案内すべきもの, ジェットバス案内可否",
+    "verificationNeeded": "水風呂の有無、クールダウン設備として案内すべきもの、ジェットバスをその用途で案内してよいかを確認する"
+  },
+  {
+    "id": "a3201b78330d",
+    "topic": "幼児向け浴室備品",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "considering_issue",
+    "lastAction": "継続検討",
+    "note": "heartbeat seeded 2026-04-03",
+    "currentKb": "温泉の泉質説明あり",
+    "missing": "ベビーチェア, ベビーバス, 乳幼児向け注意点",
+    "verificationNeeded": "ベビーチェアとベビーバスの有無、乳幼児利用で案内すべき注意点があるかを確認する"
+  },
+  {
+    "id": "9a5b078ca291",
+    "topic": "大型犬可否",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "上限5匹, 1匹2,000円/泊, 立入可能エリア, 追加同伴時は同意書・追加決済",
+    "missing": "大型犬可否, 犬種やサイズ制限",
+    "verificationNeeded": "大型犬も宿泊可能か、犬種やサイズによる制限があるかを確認する"
+  },
+  {
+    "id": "58202c2ceca4",
+    "topic": "ペット備品の細目",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "ペット備品あり",
+    "missing": "備品一覧の追加欠落, サークルのサイズ感, 複数頭対応可否",
+    "verificationNeeded": "現在把握しているペット備品一覧に追加や欠落がないか、サークルのサイズ感や複数頭対応可否を確認する"
+  },
+  {
+    "id": "180b3366630f",
+    "topic": "子ども向け貸出品",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "considering_issue",
+    "lastAction": "継続検討",
+    "note": "heartbeat seeded 2026-04-03",
+    "currentKb": "child 用レンタル品の SoT なし",
+    "missing": "おむつゴミ箱, おもちゃ, その他 child 向け貸出品",
+    "verificationNeeded": "おむつゴミ箱、おもちゃ、そのほか子ども向け貸出品で案内すべきものがあるかを確認する"
+  },
+  {
+    "id": "7a15c7025c63",
+    "topic": "哺乳瓶消毒セット",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "SoT なし",
+    "missing": "哺乳瓶消毒セットの有無",
+    "verificationNeeded": "哺乳瓶の消毒セットがあるかを確認する"
+  },
+  {
+    "id": "8099f3d84c20",
+    "topic": "補助便座・踏み台",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "SoT なし",
+    "missing": "補助便座, 踏み台",
+    "verificationNeeded": "補助便座と踏み台があるかを確認する"
+  },
+  {
+    "id": "b8c185c828c6",
+    "topic": "テレビ",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "プロジェクターで地上波視聴可",
+    "missing": "テレビ有無, 台数, 設置場所",
+    "verificationNeeded": "テレビの有無、台数、設置場所、プロジェクターとは別設備かを確認する"
+  },
+  {
+    "id": "32310699e895",
+    "topic": "エレベーター",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "considering_issue",
+    "lastAction": "継続検討",
+    "note": "heartbeat seeded 2026-04-03",
+    "currentKb": "SoT なし",
+    "missing": "エレベーターの有無",
+    "verificationNeeded": "施設内にエレベーターがあるかを確認する"
+  },
+  {
+    "id": "d2d6515d19d8",
+    "topic": "コーヒーメーカー",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "considering_issue",
+    "lastAction": "継続検討",
+    "note": "heartbeat seeded 2026-04-03",
+    "currentKb": "古い履歴に「コーヒーメーカーはございません」あり",
+    "missing": "コーヒーメーカーの有無, 種類",
+    "verificationNeeded": "コーヒーメーカーの有無と、ある場合は種類を確認する"
+  },
+  {
+    "id": "0159ea4e1417",
+    "topic": "加湿器・空気清浄機",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "SoT なし",
+    "missing": "加湿器の有無, 空気清浄機の有無, 各部屋配置か共用か",
+    "verificationNeeded": "加湿器と空気清浄機の有無、各部屋配置か共用かを確認する"
+  },
+  {
+    "id": "5379b9d798b7",
+    "topic": "救急箱",
+    "adminDecision": "事実を運営へ確認する",
+    "reviewStatus": "pending_review",
+    "lastAction": "",
+    "note": "",
+    "currentKb": "SoT なし",
+    "missing": "救急箱の有無, 常備薬の扱い",
+    "verificationNeeded": "救急箱があるか、常備薬の案内をしてよいかを確認する"
+  }
+]

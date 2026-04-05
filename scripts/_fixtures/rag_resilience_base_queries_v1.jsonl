@@ -1,0 +1,23 @@
+{"id":"q001_early_checkin","category":"single","intent":"early_checkin","query":"アーリーチェックインはできますか？","notes":"アーリーチェックイン可否の基本確認"}
+{"id":"q002_late_checkout","category":"single","intent":"late_checkout","query":"レイトチェックアウトはできますか？","notes":"レイトチェックアウト可否の基本確認"}
+{"id":"q003_guest_count_fee","category":"single","intent":"guest_count_change_fee","query":"人数が1名増えるのですが、追加料金はいくらかかりますか？","notes":"10名から11名への人数変更に伴う追加料金の相談"}
+{"id":"q004_id_card_requirement","category":"single","intent":"id_card_requirement","query":"宿泊者全員の身分証提出は必須ですか？","notes":"会社や部活動での利用を含む身分証提出要件"}
+{"id":"q005_minor_group","category":"single","intent":"minor_group_stay","query":"高校生のみのグループで宿泊できますか？","notes":"高校生のみの宿泊可否"}
+{"id":"q006_pet_addition","category":"single","intent":"pet_addition","query":"ペットの犬を後から追加で同伴できますか？","notes":"犬の追加同伴手続き"}
+{"id":"q007_bbq_option","category":"single","intent":"bbq_option","query":"BBQはオプションですか？","notes":"BBQが標準利用かオプションか"}
+{"id":"q008_night_use_bbq_sauna","category":"single","intent":"night_use_bbq_sauna","query":"21時以降もサウナやBBQは使えますか？","notes":"夜間利用制限の確認"}
+{"id":"q009_winter_road_safety","category":"single","intent":"winter_road_safety","query":"凍結時の雪道の安全性について教えてください。","notes":"凍結時の安全性案内"}
+{"id":"q010_winter_tires","category":"single","intent":"winter_tires","query":"チェーンやスタッドレスタイヤは必要ですか？","notes":"冬タイヤ・チェーン要否"}
+{"id":"q011_food_delivery","category":"single","intent":"food_delivery","query":"Uber Eatsなどの食事デリバリーは配達エリアですか？","notes":"フードデリバリー配達可否"}
+{"id":"q012_bank_transfer","category":"single","intent":"bank_transfer","query":"銀行振込は可能ですか？","notes":"支払い方法確認"}
+{"id":"q013_receipt","category":"single","intent":"receipt","query":"領収書は発行できますか？","notes":"領収書発行可否"}
+{"id":"q014_taxi_arrangement","category":"single","intent":"taxi_arrangement","query":"タクシーの手配は可能ですか？","notes":"施設側のタクシー手配可否"}
+{"id":"q015_guest_count_deadline","category":"single","intent":"guest_count_change_deadline","query":"人数変更はいつまで対応できますか？","notes":"人数変更の受付期限"}
+{"id":"q016_cancel_policy","category":"single","intent":"cancel_policy","query":"キャンセルポリシーを教えてください。","notes":"キャンセル規定確認"}
+{"id":"q017_sauna_swimsuit","category":"single","intent":"sauna_swimsuit","query":"サウナは水着の着用が必要ですか？","notes":"サウナ利用時の服装ルール"}
+{"id":"q018_projector","category":"single","intent":"projector","query":"プロジェクターはありますか？","notes":"プロジェクター有無"}
+{"id":"q019_laundry_detergent","category":"single","intent":"laundry_detergent","query":"洗濯用の洗剤は付いていますか？","notes":"洗濯洗剤の有無"}
+{"id":"q020_kitchen_items","category":"single","intent":"kitchen_items","query":"キッチンの備品を教えてください。","notes":"キッチン備品一覧"}
+{"id":"q021_bath_count","category":"single","intent":"bath_count","query":"お風呂は何個ありますか？","notes":"浴室数"}
+{"id":"q022_nearby_supermarket","category":"single","intent":"nearby_supermarket","query":"周辺にスーパーはありますか？","notes":"周辺スーパー有無"}
+{"id":"q023_early_checkin_1hour","category":"single","intent":"early_checkin_one_hour","query":"1時間だけ早くチェックインできますか？","notes":"1時間早いアーリーチェックイン可否"}

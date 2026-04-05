@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin Home</title>
+    <link rel="stylesheet" href="styles.css?v=20260326b">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="hero">
+                <div>
+                    <p class="eyebrow">Admin Home</p>
+                    <h1 id="page-title">管理者メニュー</h1>
+                    <p class="hero-text">仕分け、承認前レビュー、反映前レビュー、通知をここから管理します。</p>
+                </div>
+                <div class="hero-actions">
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    <button id="notify-btn" class="primary" type="button">運営確認通知を送る</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <h2>admin-triage</h2>
+                    <p class="stat-value" id="triage-pending">-</p>
+                    <p class="stat-label">未仕分け件数</p>
+                    <p class="stat-meta" id="triage-total">総件数 -</p>
+                    <a id="triage-link" class="card-link" href="../admin-triage/index.html">開く</a>
+                </article>
+
+                <article class="stat-card">
+                    <h2>admin-review</h2>
+                    <p class="stat-value" id="review-actionable">-</p>
+                    <p class="stat-label">承認前件数</p>
+                    <p class="stat-meta" id="review-total">総件数 -</p>
+                    <a id="review-link" class="card-link" href="../admin-review/index.html">開く</a>
+                </article>
+
+                <article class="stat-card">
+                    <h2>admin-apply</h2>
+                    <p class="stat-value" id="apply-actionable">-</p>
+                    <p class="stat-label">反映前件数</p>
+                    <p class="stat-meta" id="apply-total">総件数 -</p>
+                    <a id="apply-link" class="card-link" href="../admin-apply/index.html">開く</a>
+                </article>
+            </section>
+
+            <section class="status-card">
+                <h2>通知状態</h2>
+                <dl class="status-list">
+                    <div>
+                        <dt>バッチ発火条件</dt>
+                        <dd id="batch-status">-</dd>
+                    </div>
+                    <div>
+                        <dt>最後の通知</dt>
+                        <dd id="notification-status">未通知</dd>
+                    </div>
+                </dl>
+                <p class="status-note">通知は Slack を判断の場にせず、Web アプリへの導線としてだけ送ります。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_HOME__ = {
+            apiBase: '../api/admin-home',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260326b"></script>
+</body>
+
+</html>

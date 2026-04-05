@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin KB Triage</title>
+    <link rel="stylesheet" href="../../triage/styles.css?v=20260404b">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin KB Triage</p>
+                    <h1 id="page-title">粗い候補の一次仕分け</h1>
+                    <p class="header-copy">ケース単位で論点を見ながら、あなたの判断で次アクションを確定します。Codex は補助提案のみです。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="kb-triage" data-section="kb" data-page="triage"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <section class="overview-grid">
+                <article class="overview-card">
+                    <span class="overview-label">総ケース</span>
+                    <strong id="count-total" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">新規</span>
+                    <strong id="count-new" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">方針検討</span>
+                    <strong id="count-policy" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">完了</span>
+                    <strong id="count-resolved" class="overview-value">0</strong>
+                </article>
+            </section>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="active">未対応</button>
+                        <button type="button" class="tab-btn" data-filter="new">新規</button>
+                        <button type="button" class="tab-btn" data-filter="policy">方針検討</button>
+                        <button type="button" class="tab-btn" data-filter="resolved">完了</button>
+                        <button type="button" class="tab-btn" data-filter="all">全件</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="question-card" class="detail-panel" hidden>
+                    <h2 id="question-topic" class="question-topic"></h2>
+                    <p class="question-body">このケースをどう扱うかをあなたが決めます。提案は補助です。決裁ではありません。</p>
+
+                    <dl class="meta-list">
+                        <div><dt>対象chunk</dt><dd id="chunks"></dd></div>
+                        <div><dt>chunk本文</dt><dd id="chunk-block"></dd></div>
+                        <div><dt>現在のKB記載</dt><dd id="current-kb"></dd></div>
+                        <div><dt>仮説上のリスク</dt><dd id="risk"></dd></div>
+                        <div><dt>不足している情報</dt><dd id="missing"></dd></div>
+                        <div><dt>運営に確認したいこと</dt><dd id="verification-needed"></dd></div>
+                    </dl>
+
+                    <section id="suggestion-card" class="suggestion-card" hidden>
+                        <p class="eyebrow">Codex 提案</p>
+                        <dl class="meta-list">
+                            <div><dt>提案更新</dt><dd id="proposal-meta"></dd></div>
+                            <div><dt>ケース要約</dt><dd id="case-summary"></dd></div>
+                            <div><dt>主アクション</dt><dd id="recommended-action"></dd></div>
+                            <div><dt>副アクション</dt><dd id="secondary-actions"></dd></div>
+                            <div><dt>KB修正案</dt><dd id="kb-edits"></dd></div>
+                            <div><dt>運営確認質問案</dt><dd id="operator-questions"></dd></div>
+                            <div><dt>未解決点</dt><dd id="open-issues"></dd></div>
+                            <div><dt>仮ラベル</dt><dd id="suggested-decision"></dd></div>
+                            <div><dt>提案理由</dt><dd id="suggested-reason"></dd></div>
+                            <div><dt>提案する不足情報</dt><dd id="suggested-missing"></dd></div>
+                            <div><dt>提案する確認事項</dt><dd id="suggested-verification-needed"></dd></div>
+                            <div><dt>補足</dt><dd id="suggested-note"></dd></div>
+                        </dl>
+                    </section>
+
+                    <section id="suggestion-status-card" class="suggestion-card" hidden>
+                        <p class="eyebrow">Codex 提案の状態</p>
+                        <dl class="meta-list">
+                            <div><dt>状態</dt><dd id="suggestion-status"></dd></div>
+                            <div><dt>補足</dt><dd id="suggestion-status-note"></dd></div>
+                        </dl>
+                    </section>
+
+                    <label class="answer-label" for="decision-select">判断</label>
+                    <select id="decision-select" class="select-input">
+                        <option value="">選択してください</option>
+                        <option value="事実を運営へ確認する">事実を運営へ確認する</option>
+                        <option value="チャンク自体の内容を検討すべき">チャンク自体の内容を検討すべき</option>
+                        <option value="低価値・不要">低価値・不要</option>
+                        <option value="方針検討">方針検討</option>
+                    </select>
+
+                    <label class="answer-label" for="note-input">メモ</label>
+                    <textarea id="note-input" rows="4" placeholder="判断理由や修正方針を残してください"></textarea>
+
+                    <div class="actions">
+                        <button id="save-next-btn" class="primary" type="button">保存して次へ</button>
+                        <button id="skip-btn" class="ghost" type="button">スキップ</button>
+                        <button id="show-resolved-btn" class="ghost" type="button">完了済みを表示</button>
+                        <button id="finish-btn" class="ghost" type="button">終了</button>
+                    </div>
+                </section>
+
+                <section id="done-card" class="detail-panel empty-panel" hidden>
+                    <h2>ケースがありません</h2>
+                    <p id="empty-copy">この条件に合うケースはありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_TRIAGE__ = {
+            apiBase: '../../../api/admin/kb/triage',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="../../triage/main.js?v=20260403b"></script>
+</body>
+
+</html>

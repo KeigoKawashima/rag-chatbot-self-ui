@@ -1,0 +1,421 @@
+{
+  "target": "https://rag.dreseo.com/chat",
+  "facility": "noel-hakone-gensen",
+  "passes": 1,
+  "results": [
+    {
+      "id": "single_bbq_explicit",
+      "label": "単発: BBQ明示",
+      "category": "single_explicit",
+      "turns": [
+        "BBQはできますか？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "BBQはできますか？",
+              "elapsed_ms": 6967,
+              "decision_type": "answer",
+              "normalized_query": "BBQはできますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "bbq"
+              ],
+              "subject_anchor": "bbq",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 22,
+              "rewrite_scope_ms": 24,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 4049,
+              "retrieval_normalization_ms": 47,
+              "total_mainline_ms": 6779
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single_wifi_explicit",
+      "label": "単発: Wi-Fi明示",
+      "category": "single_explicit",
+      "turns": [
+        "Wi-Fiは使えますか？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "Wi-Fiは使えますか？",
+              "elapsed_ms": 7062,
+              "decision_type": "answer",
+              "normalized_query": "Wi-Fiは使えますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "wifi"
+              ],
+              "subject_anchor": "",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 1,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3384,
+              "retrieval_normalization_ms": 3,
+              "total_mainline_ms": 7003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followup_bbq_free",
+      "label": "追撃: BBQ -> 無料？",
+      "category": "followup_conditionless",
+      "turns": [
+        "BBQはできますか？",
+        "無料？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "BBQはできますか？",
+              "elapsed_ms": 10450,
+              "decision_type": "answer",
+              "normalized_query": "BBQはできますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "bbq"
+              ],
+              "subject_anchor": "bbq",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 1,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3745,
+              "retrieval_normalization_ms": 2,
+              "total_mainline_ms": 10386
+            },
+            {
+              "query": "無料？",
+              "elapsed_ms": 6487,
+              "decision_type": "answer",
+              "normalized_query": "BBQの利用は無料ですか？",
+              "rewrite_scope_mode": "followup",
+              "heuristic_topic_keys": [],
+              "subject_anchor": "",
+              "followup_rewrite_topic": "BBQ",
+              "pre_rewrite_machine_ms": 1,
+              "query_completeness_ms": 2673,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 1172,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3667,
+              "retrieval_normalization_ms": 3847,
+              "total_mainline_ms": 6430
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followup_bbq_rain_short",
+      "label": "追撃: BBQ -> 雨の日は？",
+      "category": "followup_conditional_short",
+      "turns": [
+        "BBQはできますか？",
+        "雨の日は？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "BBQはできますか？",
+              "elapsed_ms": 7325,
+              "decision_type": "answer",
+              "normalized_query": "BBQはできますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "bbq"
+              ],
+              "subject_anchor": "bbq",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 1,
+              "query_completeness_ms": 1,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3936,
+              "retrieval_normalization_ms": 2,
+              "total_mainline_ms": 7178
+            },
+            {
+              "query": "雨の日は？",
+              "elapsed_ms": 5809,
+              "decision_type": "answer",
+              "normalized_query": "BBQは雨の日でもできますか？",
+              "rewrite_scope_mode": "followup",
+              "heuristic_topic_keys": [],
+              "subject_anchor": "bbq",
+              "followup_rewrite_topic": "bbq",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 2361,
+              "rewrite_scope_ms": 680,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3437,
+              "retrieval_normalization_ms": 3041,
+              "total_mainline_ms": 5736
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followup_bbq_rain_long",
+      "label": "追撃: BBQ -> 雨の日に気をつけることはありますか？",
+      "category": "followup_conditional_long",
+      "turns": [
+        "BBQはできますか？",
+        "雨の日に気をつけることはありますか？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "BBQはできますか？",
+              "elapsed_ms": 7232,
+              "decision_type": "answer",
+              "normalized_query": "BBQはできますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "bbq"
+              ],
+              "subject_anchor": "bbq",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 1,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3837,
+              "retrieval_normalization_ms": 1,
+              "total_mainline_ms": 7076
+            },
+            {
+              "query": "雨の日に気をつけることはありますか？",
+              "elapsed_ms": 5564,
+              "decision_type": "answer",
+              "normalized_query": "雨の日のバーベキューで気をつけることはありますか？",
+              "rewrite_scope_mode": "followup",
+              "heuristic_topic_keys": [],
+              "subject_anchor": "",
+              "followup_rewrite_topic": "バーベキュー",
+              "pre_rewrite_machine_ms": 1,
+              "query_completeness_ms": 0,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 1347,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 2909,
+              "retrieval_normalization_ms": 1348,
+              "total_mainline_ms": 5493
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followup_wifi_free",
+      "label": "追撃: Wi-Fi -> 無料？",
+      "category": "followup_conditionless",
+      "turns": [
+        "Wi-Fiは使えますか？",
+        "無料？"
+      ],
+      "passes": [
+        {
+          "pass": 1,
+          "turns": [
+            {
+              "query": "Wi-Fiは使えますか？",
+              "elapsed_ms": 7229,
+              "decision_type": "answer",
+              "normalized_query": "Wi-Fiは使えますか？",
+              "rewrite_scope_mode": "none",
+              "heuristic_topic_keys": [
+                "wifi"
+              ],
+              "subject_anchor": "",
+              "followup_rewrite_topic": "",
+              "pre_rewrite_machine_ms": 0,
+              "query_completeness_ms": 1,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 0,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 4219,
+              "retrieval_normalization_ms": 1,
+              "total_mainline_ms": 7157
+            },
+            {
+              "query": "無料？",
+              "elapsed_ms": 7018,
+              "decision_type": "answer",
+              "normalized_query": "Wi-Fiは無料ですか？",
+              "rewrite_scope_mode": "followup",
+              "heuristic_topic_keys": [],
+              "subject_anchor": "",
+              "followup_rewrite_topic": "Wi-Fi",
+              "pre_rewrite_machine_ms": 1,
+              "query_completeness_ms": 3481,
+              "rewrite_scope_ms": 0,
+              "rewrite_plan_ms": 1116,
+              "clarify_plan_ms": 0,
+              "natural_language_probe_ms": 3394,
+              "retrieval_normalization_ms": 4598,
+              "total_mainline_ms": 6953
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "id": "single_bbq_explicit",
+      "label": "単発: BBQ明示",
+      "category": "single_explicit",
+      "passes": 1,
+      "total_elapsed_avg_ms": 6967,
+      "total_elapsed_p90_ms": 6967,
+      "probe_avg_ms": 4049,
+      "retrieval_normalization_avg_ms": 47,
+      "rewrite_plan_avg_ms": 0,
+      "final_normalized_query_examples": [
+        "BBQはできますか？"
+      ],
+      "final_followup_topics": [],
+      "final_rewrite_scope_modes": [
+        "none"
+      ],
+      "final_subject_anchors": [
+        "bbq"
+      ]
+    },
+    {
+      "id": "single_wifi_explicit",
+      "label": "単発: Wi-Fi明示",
+      "category": "single_explicit",
+      "passes": 1,
+      "total_elapsed_avg_ms": 7062,
+      "total_elapsed_p90_ms": 7062,
+      "probe_avg_ms": 3384,
+      "retrieval_normalization_avg_ms": 3,
+      "rewrite_plan_avg_ms": 0,
+      "final_normalized_query_examples": [
+        "Wi-Fiは使えますか？"
+      ],
+      "final_followup_topics": [],
+      "final_rewrite_scope_modes": [
+        "none"
+      ],
+      "final_subject_anchors": []
+    },
+    {
+      "id": "followup_bbq_free",
+      "label": "追撃: BBQ -> 無料？",
+      "category": "followup_conditionless",
+      "passes": 1,
+      "total_elapsed_avg_ms": 6487,
+      "total_elapsed_p90_ms": 6487,
+      "probe_avg_ms": 3667,
+      "retrieval_normalization_avg_ms": 3847,
+      "rewrite_plan_avg_ms": 1172,
+      "final_normalized_query_examples": [
+        "BBQの利用は無料ですか？"
+      ],
+      "final_followup_topics": [
+        "BBQ"
+      ],
+      "final_rewrite_scope_modes": [
+        "followup"
+      ],
+      "final_subject_anchors": []
+    },
+    {
+      "id": "followup_bbq_rain_short",
+      "label": "追撃: BBQ -> 雨の日は？",
+      "category": "followup_conditional_short",
+      "passes": 1,
+      "total_elapsed_avg_ms": 5809,
+      "total_elapsed_p90_ms": 5809,
+      "probe_avg_ms": 3437,
+      "retrieval_normalization_avg_ms": 3041,
+      "rewrite_plan_avg_ms": 0,
+      "final_normalized_query_examples": [
+        "BBQは雨の日でもできますか？"
+      ],
+      "final_followup_topics": [
+        "bbq"
+      ],
+      "final_rewrite_scope_modes": [
+        "followup"
+      ],
+      "final_subject_anchors": [
+        "bbq"
+      ]
+    },
+    {
+      "id": "followup_bbq_rain_long",
+      "label": "追撃: BBQ -> 雨の日に気をつけることはありますか？",
+      "category": "followup_conditional_long",
+      "passes": 1,
+      "total_elapsed_avg_ms": 5564,
+      "total_elapsed_p90_ms": 5564,
+      "probe_avg_ms": 2909,
+      "retrieval_normalization_avg_ms": 1348,
+      "rewrite_plan_avg_ms": 1347,
+      "final_normalized_query_examples": [
+        "雨の日のバーベキューで気をつけることはありますか？"
+      ],
+      "final_followup_topics": [
+        "バーベキュー"
+      ],
+      "final_rewrite_scope_modes": [
+        "followup"
+      ],
+      "final_subject_anchors": []
+    },
+    {
+      "id": "followup_wifi_free",
+      "label": "追撃: Wi-Fi -> 無料？",
+      "category": "followup_conditionless",
+      "passes": 1,
+      "total_elapsed_avg_ms": 7018,
+      "total_elapsed_p90_ms": 7018,
+      "probe_avg_ms": 3394,
+      "retrieval_normalization_avg_ms": 4598,
+      "rewrite_plan_avg_ms": 1116,
+      "final_normalized_query_examples": [
+        "Wi-Fiは無料ですか？"
+      ],
+      "final_followup_topics": [
+        "Wi-Fi"
+      ],
+      "final_rewrite_scope_modes": [
+        "followup"
+      ],
+      "final_subject_anchors": []
+    }
+  ]
+}

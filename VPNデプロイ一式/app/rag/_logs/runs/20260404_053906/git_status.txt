@@ -1,0 +1,422 @@
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/README.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/ai/aiClient.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/index.html"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/logic/responses.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/main.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/styles.css"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/package.json"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/.env"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/README.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/processed/HKN001GNSN.dataset.jsonl"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/processed/chunkspec_editting.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/README.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/env/rag.env.example"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/nginx/rag-proxy-common.conf"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/nginx/rag.dreseo.com.conf"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/scripts/setup_rag_vps.sh"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/systemd/rag-api.service"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/chunkspec_jsonl_generation_spec.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/facility_rollout_guide.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/ops/deploy_runbook.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/ops/kb_update_runbook.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/rag_current_flow.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/rag_pre_optimization_flow.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/rag_tier_spec.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/index/HKN001GNSN.index.json"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/prepare_dataset.mjs"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/app.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/answerFormatting.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/answerer.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/clarificationPolicy.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/conditionalAnswer.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/decisionPolicy.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/evidenceConstraints.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/intentLayer.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/mockHarness.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/multiQuestion.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/multiQuestionFlow.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/permissionRisk.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/permissionSensitive.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/prompt.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/rewritePolicy.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/scopeGuards.js"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/retriever/indexBuilder.js"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_tmp/ambiguous_followup_eval.mjs"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_tmp/ambiguous_followup_eval.py"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_tmp/eval_condition_contract_10.mjs"
+ D "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_tmp/eval_contract_prompt_10.mjs"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_debug_query.mjs"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/rag_eval_report.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/rag_eval_report_answer_only.md"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/rag_eval_results.json"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_style_check.mjs"
+ M "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_regression_batch_20260304.mjs"
+ D analysis_report.md
+ M deprecated/README.md
+ M hotel-chatbot/frontend/admin/apply/styles.css
+ M hotel-chatbot/frontend/admin/faq/document/considering_issue/index.html
+ M hotel-chatbot/frontend/admin/faq/styles.css
+ M hotel-chatbot/frontend/admin/faq/triage/index.html
+ M hotel-chatbot/frontend/admin/kb/apply/index.html
+ M hotel-chatbot/frontend/admin/kb/apply/main.js
+ M hotel-chatbot/frontend/admin/kb/review/considering_issue/index.html
+ M hotel-chatbot/frontend/admin/kb/review/index.html
+ M hotel-chatbot/frontend/admin/kb/triage/index.html
+ M hotel-chatbot/frontend/ai/aiClient.js
+ M hotel-chatbot/frontend/index.html
+ M hotel-chatbot/frontend/logic/responses.js
+ M hotel-chatbot/frontend/main.js
+ M hotel-chatbot/frontend/operator/faq/index.html
+ M hotel-chatbot/frontend/operator/kb/review/index.html
+ M hotel-chatbot/frontend/operator/kb/review/main.js
+ M hotel-chatbot/frontend/operator/shared.css
+ M hotel-chatbot/frontend/styles.css
+ M rag/README.md
+ M rag/data/processed/HKN001GNSN.dataset.jsonl
+ D rag/data/processed/chunkspec_editting.md
+ M rag/deploy/vps/env/rag.env.example
+ M rag/deploy/vps/nginx/rag.dreseo.com.conf
+ M rag/docs/README.md
+ M rag/docs/chunkspec_jsonl_generation_spec.md
+ M rag/docs/facility_rollout_guide.md
+ M rag/docs/faq_tier1/README.md
+ M rag/docs/gensen_kb_incomplete_candidates.tsv
+ M rag/docs/ops/kb_update_runbook.md
+ M rag/docs/rag_pre_optimization_flow.md
+ M rag/docs/rag_tier_spec.md
+ M rag/docs/reorganization_open_decisions_2026-04-04.md
+ M rag/docs/repo_reorganization_backlog_2026-04-04.md
+ M rag/docs/repository_reorganization_master_plan_2026-04-04.md
+ M rag/domain/subject_anchors.json
+ M rag/domain/topic_keys.json
+ M rag/index/HKN001GNSN.index.json
+ M rag/scripts/test_faq_topic_precheck.mjs
+ M rag/scripts/test_heuristic_topic_adjudication_gate.mjs
+ M rag/scripts/test_modifier_derived_topic_keys.mjs
+ M rag/scripts/test_partial_unknown_append_regression.mjs
+ D rag/src/answerer/answerFormatting.js
+ M rag/src/answerer/answerer.js
+ D rag/src/answerer/clarificationPolicy.js
+ D rag/src/answerer/conditionalAnswer.js
+ D rag/src/answerer/decisionPolicy.js
+ D rag/src/answerer/entityQueryLayer.js
+ D rag/src/answerer/evidenceConstraints.js
+ M rag/src/answerer/intentLayer.js
+ M rag/src/answerer/isolatedResultFinalizer.js
+ D rag/src/answerer/mockHarness.js
+ D rag/src/answerer/multiQuestion.js
+ M rag/src/answerer/multiQuestionFlow.js
+ D rag/src/answerer/observabilityLayer.js
+ D rag/src/answerer/permissionDecisionLayer.js
+ D rag/src/answerer/permissionRisk.js
+ D rag/src/answerer/permissionSensitive.js
+ M rag/src/answerer/rewritePolicy.js
+ D rag/src/answerer/scopeGuards.js
+ D rag/src/answerer/semanticConsistencyLayer.js
+ M rag/src/faq_tier1/bridge/runFaqTopicPrecheck.js
+ M rag/src/faq_tier1/probe/runHeuristicTopicAdjudicationGate.js
+ M rag/src/faq_tier1/selector/canonicalizeFaqModifierKeys.js
+ M rag/src/faq_tier1/selector/deriveDerivedTopicKeys.js
+ M rag/src/retriever/indexBuilder.js
+ D run_tests.js
+ M scripts/rag_debug_query.mjs
+ M scripts/rag_eval/rag_eval_results.json
+ M scripts/rag_eval/run_and_log.sh
+ M scripts/rag_style_check.mjs
+ M scripts/run_regression_batch_20260304.mjs
+?? .claude/
+?? AGENTS.md
+?? CLAUDE.md
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/admin/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/examples/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/facility.web.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend/operator/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/hotel-chatbot/frontend_dist/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/_logs/faq_batch/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/archive/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/config/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/faq_tier1/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/processed/HKN000TIME.chunkspec.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/processed/HKN000TIME.dataset.jsonl"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/data/processed/HKN001GNSN.chunkspec.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/scripts/sync_deploy_bundle.sh"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/systemd/operator-review-worker.service"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/deploy/vps/systemd/operator-review-worker.timer"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/README.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/admin_triage_page_spec.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/answerer_legacy_freeze_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/chunkspec_authoring_policy.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/divergent_domain_alignment_note.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/domain_live_audit_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/facility_guide_hkn000time.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/facility_guide_noel_hakone_gensen.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_candidate_topics.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_gnsn_integrated_answer_drafts_20260328.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_gnsn_kb_consistency_20260327.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_gnsn_new_validation_20260327.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_gnsn_question_audit_20260328.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_information_inclusion_criteria.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_kb_rag_layer_alignment.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_model_answers.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_model_answers.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_model_answers_review.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_selection_design_memo.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_source/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/faq_tier1/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/flows/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/frontend_formal_legacy_map_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_candidate_triage.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_diff_plan.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_exception_policy.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_incomplete_candidates.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_incomplete_candidates_archived_2026-04-03.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_operator_answer_audit.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_reinspection_20260327.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_task_inventory.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/gensen_kb_user_intent_audit.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/goal_preference_contract_design.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/kb_review_flow_fix_backlog_2026-04-03.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/operator_alignment_explanation.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/operator_review_answer_remap/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/operator_review_candidate_criteria.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/operator_review_page_spec.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/rag_design_philosophy_flow.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/regression_responsibility_baseline.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/repo_reorganization_backlog_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/repo_responsibility_inventory_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/repository_reorganization_master_plan_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/responsibility_downstream_contract.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/runtime_artifact_policy_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/source_evidence/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/source_of_truth_definition_2026-04-04.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/webapp_backoffice_remaining_backlog_2026-04-03.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/webapp_backoffice_v1_2026-04-03.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/docs/webapp_consistency_rollout_backlog_2026-04-03.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/domain/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/index/HKN000TIME.index.json"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/benchmark_conditional_followup_latency.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/benchmark_faq_selector1_latency.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/eval_modifier_gate_c_coverage.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/eval_topic_key_path.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_admin_triage_case_agent.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_conditional_gate_probe.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_direct_answer_fit_gate.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_partial_handoff_regression.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_selector1_regression.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_topic_derivation.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_topic_precheck.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_faq_topic_selector.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_heuristic_topic_adjudication_gate.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_modifier_derived_topic_keys.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_modifier_gate_c_regression.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_partial_unknown_append_regression.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/scripts/test_semantic_normalization_gate.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminActionQueue.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminApplyStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminReviewStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminTriageReanalyzer.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminTriageReconsiderTask.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/adminTriageStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/faqConsideringIssueAgent.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/faqProposalIntake.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/faqReviewStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/kbApplyBranchStaging.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/kbApplyRegression.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/kbApplyReviewAgent.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/kbConsideringIssueAgent.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/kbReviewStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/officialSiteEvidence.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewBatchWorker.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewEvaluator.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewExecutor.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewNotifier.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewRegressionAnalyzer.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/server/operatorReviewStore.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/domainRelevanceGate.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/guardLane.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/isolatedMainlineFlow.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/isolatedResultFinalizer.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/mainlineAnswerFormatting.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/mainlineFallbacks.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/openaiJsonClient.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/answerer/probeSystemPrompt.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/faq_tier1/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/rag/src/kb/"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/run_tests.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_fixtures/manual260318.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/_fixtures/rag_population_300_v1.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/build_faq_population_analysis_sheet.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/build_faq_population_issue_register.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_answer_review_output_20260313.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_cassette_instruction.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_chunkspec_update_20260313.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_kb_prose_conversion_20260313.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_kb_update_20260313.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_tsv_stability_runner.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/codex_user_goal_architecture_20260313.md"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/import_faq_population_to_review.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/analyze_shadow_mismatch.js"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/merged_testset_20260310.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/rag_eval/tsv_only_20260311.tsv"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_answer_review_20260313.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_cwa_probe.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_faq_population_batch_from_tsv.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_faq_population_suite.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_goal_pref_nl_probe_batch.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_goal_pref_probe_batch.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_kb_prose_conversion_20260313.py"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_partial_analysis_loop.sh"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/run_tsv_stability_batch.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app/scripts/watch_partial_analysis_until_done.mjs"
+?? "VPN\343\203\207\343\203\227\343\203\255\343\202\244\344\270\200\345\274\217/app_archive_20260317_080319/"
+?? deprecated/legacy_analysis/root_misc/analysis_report.md
+?? deprecated/legacy_analysis/root_misc/run_tests.js
+?? hotel-chatbot/frontend/admin/faq/document/apply/
+?? hotel-chatbot/frontend/admin/faq/document/index.html
+?? hotel-chatbot/frontend/admin/faq/document/main.js
+?? hotel-chatbot/frontend/admin/faq/key/
+?? hotel-chatbot/frontend/admin/header-nav.js
+?? hotel-chatbot/frontend/admin/header-shell.js
+?? hotel-chatbot/frontend/admin/review/
+?? hotel-chatbot/frontend/admin/styles.css
+?? hotel-chatbot/frontend/admin/triage/
+?? hotel-chatbot/frontend/examples/
+?? hotel-chatbot/frontend/facility.web.js
+?? hotel-chatbot/frontend/operator/faq/main.js
+?? hotel-chatbot/frontend/operator/header-nav.js
+?? hotel-chatbot/frontend/operator/header-shell.js
+?? hotel-chatbot/frontend/operator/index.html
+?? hotel-chatbot/frontend/operator/kb/index.html
+?? rag/archive/
+?? rag/config/facilityConfig.js
+?? rag/data/processed/HKN000TIME.chunkspec.md
+?? rag/data/processed/HKN000TIME.dataset.jsonl
+?? rag/data/processed/HKN001GNSN.chunkspec.md
+?? rag/deploy/vps/systemd/operator-review-worker.service
+?? rag/deploy/vps/systemd/operator-review-worker.timer
+?? rag/docs/admin_triage_page_spec.md
+?? rag/docs/chunkspec_authoring_policy.md
+?? rag/docs/divergent_domain_alignment_note.md
+?? rag/docs/facility_guide_hkn000time.md
+?? rag/docs/facility_guide_noel_hakone_gensen.md
+?? rag/docs/faq_candidate_topics.md
+?? rag/docs/faq_gnsn_integrated_answer_drafts_20260328.md
+?? rag/docs/faq_gnsn_kb_consistency_20260327.md
+?? rag/docs/faq_gnsn_new_validation_20260327.md
+?? rag/docs/faq_gnsn_question_audit_20260328.md
+?? rag/docs/faq_information_inclusion_criteria.md
+?? rag/docs/faq_kb_rag_layer_alignment.md
+?? rag/docs/faq_model_answers.md
+?? rag/docs/faq_model_answers.tsv
+?? rag/docs/faq_model_answers_review.tsv
+?? rag/docs/faq_selection_design_memo.md
+?? rag/docs/faq_source/
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.before.json
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.before.md
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.json
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.md
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.rainy_only_after.json
+?? rag/docs/faq_tier1/conditional_followup_latency_2026-03-28.rainy_only_after.md
+?? rag/docs/faq_tier1/conditional_followup_latency_diff_2026-03-28.md
+?? rag/docs/faq_tier1/faq_admin_console_split_2026-03-29.md
+?? rag/docs/faq_tier1/faq_admin_page_spec_2026-03-29.md
+?? rag/docs/faq_tier1/faq_conditional_gate_probe_1_spec_2026-03-28.md
+?? rag/docs/faq_tier1/faq_main_topic_key_ownership_2026-03-28.md
+?? rag/docs/faq_tier1/faq_nohit_proposal_schema_2026-03-29.md
+?? rag/docs/faq_tier1/faq_normal_vs_derived_topics_2026-03-29.md
+?? rag/docs/faq_tier1/faq_precheck_bridge_spec_2026-03-28.md
+?? rag/docs/faq_tier1/faq_risk_register_2026-03-29.md
+?? rag/docs/faq_tier1/faq_selector1_latency_2026-03-28.json
+?? rag/docs/faq_tier1/faq_selector1_latency_2026-03-28.md
+?? rag/docs/faq_tier1/faq_selector1_regression_2026-03-28.json
+?? rag/docs/faq_tier1/faq_selector1_regression_2026-03-28.md
+?? rag/docs/faq_tier1/faq_selector_min_spec_2026-03-28.md
+?? rag/docs/faq_tier1/faq_semantic_normalization_gate_1prime_spec_2026-03-29.md
+?? rag/docs/faq_tier1/faq_tier1_ops_share_2026-03-29.md
+?? rag/docs/faq_tier1/faq_topic_key_alignment_2026-03-28.md
+?? rag/docs/faq_tier1/faq_webapp_decisions_2026-03-29.md
+?? rag/docs/faq_tier1/manual260318_faq_hit_validity_2026-03-29.md
+?? rag/docs/faq_tier1/manual260318_population_cut_2026-03-29.md
+?? rag/docs/faq_tier1/normal_query_condition_topic_audit_2026-03-29.md
+?? rag/docs/faq_tier1/population300_low_priority_nonessential_2026-03-31.md
+?? rag/docs/faq_tier1/topic_key_eval_2026-03-28.md
+?? rag/docs/flows/v0_pre_optimization_flow_20260304.md
+?? rag/docs/flows/v1_legacy_flow_snapshot_20260307.md
+?? rag/docs/flows/v2_1_isolated_guardlane_flow_20260316.md
+?? rag/docs/flows/v2_2_mainline_guardlane_flow_20260316.md
+?? rag/docs/flows/v2_2_multi_facility_url_routed_flow_20260318.md
+?? rag/docs/flows/v2_3_mainline_full_transplant_flow_20260317.md
+?? rag/docs/flows/v2_goal_preference_handoff_flow_20260316.md
+?? rag/docs/flows/v3_faq_tier1_multichance_flow_20260329.md
+?? rag/docs/gensen_kb_candidate_triage.tsv
+?? rag/docs/gensen_kb_diff_plan.md
+?? rag/docs/gensen_kb_exception_policy.md
+?? rag/docs/gensen_kb_incomplete_candidates_archived_2026-04-03.tsv
+?? rag/docs/gensen_kb_operator_answer_audit.md
+?? rag/docs/gensen_kb_reinspection_20260327.md
+?? rag/docs/gensen_kb_task_inventory.md
+?? rag/docs/gensen_kb_user_intent_audit.md
+?? rag/docs/goal_preference_contract_design.md
+?? rag/docs/operator_alignment_explanation.md
+?? rag/docs/operator_review_answer_remap/
+?? rag/docs/operator_review_candidate_criteria.md
+?? rag/docs/rag_design_philosophy_flow.md
+?? rag/docs/regression_responsibility_baseline.md
+?? rag/docs/responsibility_downstream_contract.md
+?? rag/docs/source_evidence/
+?? rag/docs/webapp_consistency_rollout_backlog_2026-04-03.md
+?? rag/domain/how_contract_spec.md
+?? rag/domain/multi_question.json
+?? rag/domain/policy_rule_chunk_tokens.json
+?? rag/domain/prompt_config.json
+?? rag/domain/topic_coverage_templates.json
+?? rag/domain/topic_trigger_map.json
+?? rag/scripts/benchmark_conditional_followup_latency.mjs
+?? rag/scripts/benchmark_faq_selector1_latency.mjs
+?? rag/scripts/eval_modifier_gate_c_coverage.mjs
+?? rag/scripts/eval_topic_key_path.mjs
+?? rag/scripts/test_admin_triage_case_agent.js
+?? rag/scripts/test_conditional_gate_probe.mjs
+?? rag/scripts/test_faq_selector1_regression.mjs
+?? rag/scripts/test_faq_topic_derivation.mjs
+?? rag/scripts/test_faq_topic_selector.mjs
+?? rag/scripts/test_modifier_gate_c_regression.mjs
+?? rag/scripts/test_semantic_normalization_gate.mjs
+?? rag/server/adminTriageReanalyzer.js
+?? rag/server/adminTriageReconsiderTask.js
+?? rag/server/faqConsideringIssueAgent.js
+?? rag/server/faqProposalIntake.js
+?? rag/server/officialSiteEvidence.js
+?? rag/server/operatorReviewBatchWorker.js
+?? rag/server/operatorReviewEvaluator.js
+?? rag/server/operatorReviewNotifier.js
+?? rag/server/operatorReviewRegressionAnalyzer.js
+?? rag/src/answerer/domainRelevanceGate.js
+?? rag/src/answerer/guardLane.js
+?? rag/src/answerer/mainlineAnswerFormatting.js
+?? rag/src/answerer/mainlineFallbacks.js
+?? scripts/_codex/
+?? scripts/_fixtures/manual260318.tsv
+?? scripts/_fixtures/rag_population_300_v1.tsv
+?? scripts/build_faq_population_analysis_sheet.mjs
+?? scripts/build_faq_population_issue_register.mjs
+?? scripts/codex_answer_review_output_20260313.md
+?? scripts/codex_cassette_instruction.md
+?? scripts/codex_chunkspec_update_20260313.md
+?? scripts/codex_kb_prose_conversion_20260313.md
+?? scripts/codex_kb_update_20260313.md
+?? scripts/codex_tsv_stability_runner.md
+?? scripts/codex_user_goal_architecture_20260313.md
+?? scripts/import_faq_population_to_review.mjs
+?? scripts/rag_eval/analyze_shadow_mismatch.js
+?? scripts/rag_eval/merged_testset_20260310.tsv
+?? scripts/rag_eval/run_tests.js
+?? scripts/rag_eval/tsv_only_20260311.tsv
+?? scripts/run_answer_review_20260313.mjs
+?? scripts/run_cwa_probe.mjs
+?? scripts/run_goal_pref_nl_probe_batch.mjs
+?? scripts/run_goal_pref_probe_batch.mjs
+?? scripts/run_kb_prose_conversion_20260313.py
+?? scripts/run_partial_analysis_loop.sh
+?? scripts/run_tsv_stability_batch.mjs
+?? scripts/watch_partial_analysis_until_done.mjs

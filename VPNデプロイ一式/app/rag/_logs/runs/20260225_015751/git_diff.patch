@@ -1,0 +1,73 @@
+diff --git a/run_tests.js b/run_tests.js
+index f258d0f..1c8aace 100644
+--- a/run_tests.js
++++ b/run_tests.js
+@@ -1,5 +1,6 @@
+ #!/usr/bin/env node
+ const { spawnSync } = require("child_process");
++const path = require("path");
+ 
+ const steps = [
+   "scripts/rag_eval/test_topk.js",
+@@ -7,8 +8,9 @@ const steps = [
+ ];
+ 
+ for (const script of steps) {
+-  console.log(`running: node ${script}`);
+-  const r = spawnSync("node", [script], { stdio: "inherit" });
++  const scriptPath = path.resolve(__dirname, script);
++  console.log(`running: node ${scriptPath}`);
++  const r = spawnSync("node", [scriptPath], { stdio: "inherit" });
+   if (r.error) {
+     console.error(`failed to start ${script}: ${r.error.message}`);
+     process.exit(1);
+diff --git a/scripts/rag_eval/rag_eval_report.md b/scripts/rag_eval/rag_eval_report.md
+index 0affab1..97d56dd 100644
+--- a/scripts/rag_eval/rag_eval_report.md
++++ b/scripts/rag_eval/rag_eval_report.md
+@@ -1,6 +1,6 @@
+ # RAG Eval Report (TopK)
+ 
+-- generated_at_utc: 2026-02-24T16:46:30.336Z
++- generated_at_utc: 2026-02-24T16:57:46.137Z
+ - input: scripts/rag_eval/rag_eval_results.json
+ - output: scripts/rag_eval/rag_eval_report.md
+ 
+diff --git a/scripts/rag_eval/rag_eval_report_answer_only.md b/scripts/rag_eval/rag_eval_report_answer_only.md
+index baa4b28..0d55a74 100644
+--- a/scripts/rag_eval/rag_eval_report_answer_only.md
++++ b/scripts/rag_eval/rag_eval_report_answer_only.md
+@@ -1,6 +1,6 @@
+ # RAG Eval Report (Answer Only)
+ 
+-- generated_at_utc: 2026-02-24T16:46:30.370Z
++- generated_at_utc: 2026-02-24T16:57:46.170Z
+ - input: scripts/rag_eval/rag_eval_results.json
+ - output: scripts/rag_eval/rag_eval_report_answer_only.md
+ 
+diff --git a/scripts/rag_eval/test_answer_only.js b/scripts/rag_eval/test_answer_only.js
+index 8d92724..497df1a 100644
+--- a/scripts/rag_eval/test_answer_only.js
++++ b/scripts/rag_eval/test_answer_only.js
+@@ -2,7 +2,7 @@
+ const fs = require("fs");
+ const path = require("path");
+ 
+-const ROOT = process.cwd();
++const ROOT = path.resolve(__dirname, "../..");
+ const INPUT_PATH = path.join(ROOT, "scripts/rag_eval/rag_eval_results.json");
+ const OUTPUT_PATH = path.join(ROOT, "scripts/rag_eval/rag_eval_report_answer_only.md");
+ 
+diff --git a/scripts/rag_eval/test_topk.js b/scripts/rag_eval/test_topk.js
+index 05ee0a5..ab18f37 100644
+--- a/scripts/rag_eval/test_topk.js
++++ b/scripts/rag_eval/test_topk.js
+@@ -2,7 +2,7 @@
+ const fs = require("fs");
+ const path = require("path");
+ 
+-const ROOT = process.cwd();
++const ROOT = path.resolve(__dirname, "../..");
+ const INPUT_PATH = path.join(ROOT, "scripts/rag_eval/rag_eval_results.json");
+ const OUTPUT_PATH = path.join(ROOT, "scripts/rag_eval/rag_eval_report.md");
+ 

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN FAQ Admin</title>
+    <link rel="stylesheet" href="styles.css?v=20260329a">
+</head>
+<body>
+    <main class="page narrow">
+        <section class="panel">
+            <header class="hero">
+                <div>
+                    <p class="eyebrow">Admin FAQ</p>
+                    <h1 id="page-title">FAQ 管理</h1>
+                    <p class="hero-text">まず triage で仮判定と推奨 lane を見て、key と document に分岐します。</p>
+                </div>
+                <div class="actions">
+                    <a class="pill-link secondary" href="../">admin top</a>
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <h2>triage</h2>
+                    <p id="triage-total" class="stat-value">0</p>
+                    <p class="helper-text">仮判定</p>
+                    <p class="helper-text">推奨 lane を確認</p>
+                    <a id="triage-link" class="card-link" href="./triage/">開く</a>
+                </article>
+                <article class="stat-card">
+                    <h2>key</h2>
+                    <p id="key-pending" class="stat-value">0</p>
+                    <p class="helper-text">要承認</p>
+                    <p id="key-apply" class="helper-text">反映待ち 0</p>
+                    <a id="key-link" class="card-link" href="./key/">開く</a>
+                </article>
+                <article class="stat-card">
+                    <h2>document</h2>
+                    <p id="doc-considering" class="stat-value">0</p>
+                    <p class="helper-text">considering issue</p>
+                    <p id="doc-apply" class="helper-text">apply 待ち 0</p>
+                    <a id="document-link" class="card-link" href="./document/">開く</a>
+                </article>
+                <article class="stat-card">
+                    <h2>operator</h2>
+                    <p id="doc-operator" class="stat-value">0</p>
+                    <p class="helper-text">運営待ち</p>
+                    <p class="helper-text">FAQ 文面のみ</p>
+                    <a id="operator-link" class="card-link" href="../../operator/faq/">開く</a>
+                </article>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_HOME__ = {
+            apiBase: '../../api/admin/faq',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260330b"></script>
+</body>
+</html>

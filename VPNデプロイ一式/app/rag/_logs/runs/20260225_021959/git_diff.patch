@@ -1,0 +1,24 @@
+diff --git a/scripts/rag_eval/rag_eval_report.md b/scripts/rag_eval/rag_eval_report.md
+index 0affab1..f7d4ce2 100644
+--- a/scripts/rag_eval/rag_eval_report.md
++++ b/scripts/rag_eval/rag_eval_report.md
+@@ -1,6 +1,6 @@
+ # RAG Eval Report (TopK)
+ 
+-- generated_at_utc: 2026-02-24T16:46:30.336Z
++- generated_at_utc: 2026-02-24T17:19:59.255Z
+ - input: scripts/rag_eval/rag_eval_results.json
+ - output: scripts/rag_eval/rag_eval_report.md
+ 
+diff --git a/scripts/rag_eval/rag_eval_report_answer_only.md b/scripts/rag_eval/rag_eval_report_answer_only.md
+index baa4b28..a8f6594 100644
+--- a/scripts/rag_eval/rag_eval_report_answer_only.md
++++ b/scripts/rag_eval/rag_eval_report_answer_only.md
+@@ -1,6 +1,6 @@
+ # RAG Eval Report (Answer Only)
+ 
+-- generated_at_utc: 2026-02-24T16:46:30.370Z
++- generated_at_utc: 2026-02-24T17:19:59.287Z
+ - input: scripts/rag_eval/rag_eval_results.json
+ - output: scripts/rag_eval/rag_eval_report_answer_only.md
+ 

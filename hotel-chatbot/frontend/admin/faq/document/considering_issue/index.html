@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Considering Issue</title>
+    <link rel="stylesheet" href="../../styles.css?v=20260404b">
+    <style>
+        .section-note {
+            margin: 8px 0 14px;
+            color: #5b6b86;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+        .op-status {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            align-items: flex-end;
+        }
+        .op-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1;
+        }
+        .op-badge.idle {
+            background: #eef3fb;
+            color: #39527a;
+        }
+        .op-badge.loading {
+            background: #fff3d6;
+            color: #8a5a00;
+        }
+        .op-badge.waiting {
+            background: #e8f2ff;
+            color: #1f5fa8;
+        }
+        .op-badge.success {
+            background: #e7f7ee;
+            color: #1e6b43;
+        }
+        .op-badge.error {
+            background: #fdecec;
+            color: #a12626;
+        }
+        .op-detail {
+            margin: 0;
+            color: #5b6b86;
+            font-size: 13px;
+            line-height: 1.5;
+            text-align: right;
+        }
+        .split-grid.faq-two-pane {
+            grid-template-columns: 360px minmax(0, 1fr);
+            align-items: start;
+        }
+        .work-card {
+            display: grid;
+            gap: 14px;
+        }
+        .work-card .thread-box {
+            min-height: 0;
+            margin: 0;
+        }
+        .draft-box {
+            background: #f8fafc;
+            border: 1px solid #d8e1ec;
+            border-radius: 16px;
+            padding: 16px;
+        }
+        .draft-box h2,
+        .thread-box h2 {
+            margin: 0 0 8px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">FAQ Considering Issue</p>
+                    <h1 id="page-title">問題検討</h1>
+                    <p class="header-copy">固定情報を見ながら Codex と会話し、operator に渡す確認文を詰めます。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-document-considering" data-section="faq" data-page="document"></div>
+                    <p id="session-text" class="status-text"></p>
+                    <div class="op-status">
+                        <span id="status-badge" class="op-badge loading">読込中</span>
+                        <p id="status-text" class="op-detail">初期データを取得しています。</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="split-grid faq-two-pane">
+                <article class="context-card">
+                    <h2>固定情報</h2>
+                    <dl class="meta-list">
+                        <div><dt>実際のクエリ</dt><dd id="current-query"></dd></div>
+                        <div><dt>現時点での回答</dt><dd id="current-answer"></dd></div>
+                        <div><dt>target faq</dt><dd id="target-faq-id"></dd></div>
+                        <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                        <div><dt>同一テーマ FAQ 一覧</dt><dd id="faq-family"></dd></div>
+                    </dl>
+                </article>
+                <article class="work-card">
+                    <section class="thread-box">
+                        <h2>継続検討ログ</h2>
+                        <p class="section-note">Codex に相談した内容と応答はここに残ります。右下の入力欄の内容が、そのまま相談内容にも operator 送信文にもなります。</p>
+                        <div id="thread-log" class="thread-log"></div>
+                    </section>
+                    <section class="draft-box">
+                        <h2>検討メモ / operator確認文の下書き</h2>
+                        <p class="section-note">入力欄は 1 つです。ここに書いた内容を、Codex に相談する・下書きとして保存する・そのまま operator へ送る、の3通りで使います。</p>
+                        <label class="answer-label" for="draft-input">下書き（任意）</label>
+                        <textarea id="draft-input" rows="10" placeholder="空欄可。論点整理、仮説、operator に渡す確認文の下書きまで、ここにまとめて書いてください。"></textarea>
+                        <div class="actions">
+                            <button id="ask-codex-btn" class="primary" type="button">Codexに相談</button>
+                            <button id="save-problem-btn" class="secondary" type="button">下書きとして保存</button>
+                            <button id="send-operator-btn" class="secondary" type="button">この文面でoperatorへ送る</button>
+                            <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                            <a id="apply-link" class="ghost pill-link" href="../apply/">apply へ</a>
+                            <a class="ghost pill-link" href="../">document review へ戻る</a>
+                        </div>
+                    </section>
+                </article>
+            </section>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_CONSIDERING__ = {
+            apiBase: '../../../../api/admin/faq/document/considering_issue',
+        };
+    </script>
+    <script type="module" src="../../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260403a"></script>
+</body>
+</html>

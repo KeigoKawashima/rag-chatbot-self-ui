@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin Review</title>
+    <link rel="stylesheet" href="styles.css?v=20260326d">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin Review</p>
+                    <h1 id="page-title">承認前レビュー</h1>
+                </div>
+                <div id="progress" class="progress">0 / 0</div>
+            </header>
+
+            <section id="review-card" class="review-card" hidden>
+                <h2 id="chunk-id" class="question-topic"></h2>
+                <p id="topic-text" class="question-body"></p>
+
+                <dl class="meta-list">
+                    <div>
+                        <dt>現在のchunk</dt>
+                        <dd id="chunk-block"></dd>
+                    </div>
+                    <div>
+                        <dt>現在のKB記載</dt>
+                        <dd id="current-kb"></dd>
+                    </div>
+                    <div>
+                        <dt>今回追加された回答</dt>
+                        <dd id="answer-summary"></dd>
+                    </div>
+                    <div>
+                        <dt>未完成として残っている点</dt>
+                        <dd id="remaining-missing"></dd>
+                    </div>
+                    <div>
+                        <dt>公式サイト根拠</dt>
+                        <dd id="website-evidence"></dd>
+                    </div>
+                    <div>
+                        <dt>追加候補</dt>
+                        <dd id="proposed-additions"></dd>
+                    </div>
+                    <div>
+                        <dt>追加質問候補</dt>
+                        <dd id="followup-questions"></dd>
+                    </div>
+                    <div>
+                        <dt>現在状態</dt>
+                        <dd id="review-status"></dd>
+                    </div>
+                </dl>
+
+                <label class="answer-label" for="action-select">処理</label>
+                <select id="action-select">
+                    <option value="">選択してください</option>
+                    <option value="承認">承認</option>
+                    <option value="追記">追記</option>
+                    <option value="差し戻し">差し戻し</option>
+                    <option value="却下">却下</option>
+                </select>
+
+                <label class="answer-label" for="note-input">メモ / 指示</label>
+                <textarea id="note-input" rows="4" placeholder="追記や差し戻し時の指示を入力してください"></textarea>
+
+                <div class="actions">
+                    <button id="confirm-btn" class="primary" type="button">確定</button>
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    <button id="finish-btn" class="ghost" type="button">終了</button>
+                </div>
+            </section>
+
+            <section id="done-card" class="done-card" hidden>
+                <h2>対象はありません</h2>
+                <p>レビュー待ちの chunk はありません。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_REVIEW__ = {
+            apiBase: '../api/admin-review',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260326d"></script>
+</body>
+
+</html>

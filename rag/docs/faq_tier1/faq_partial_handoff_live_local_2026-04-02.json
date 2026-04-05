@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-04-02T00:44:00.756Z",
+  "results": [
+    {
+      "query": "プロジェクターやスクリーン、音響設備はありますか？",
+      "answer": "当施設にはプロジェクターが2台あり、2階リビングではスクリーンをご利用いただけます。\n寝室では壁に投影する形式です。\nなお、2階リビングのプロジェクターはシーリング一体型のため移動はできません。",
+      "answered_by": "",
+      "route": "miss_or_blocked_to_tier2",
+      "selected_faq_id": "projector",
+      "direct_faq_fit": false,
+      "fit_gap_type": "missing_subpart",
+      "missing_focus_noun_phrases": [
+        "音響設備"
+      ],
+      "direct_fit_reasoning_brief": "FAQはプロジェクターとスクリーンについては答えているが、音響設備については言及がなく、質問の主眼の一部を閉じられていないため。",
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "プロジェクター",
+        "スクリーン",
+        "音響設備"
+      ],
+      "partial_faq_answer": "プロジェクターは2台ございます。\n2階リビングではスクリーンをご利用いただけます。寝室は壁に投影する形式です。\n2階リビングのプロジェクターはシーリング一体型のため、別の部屋へ移動することはできません。\nご利用人数や使い方によって台数が不足する場合は、外部プロジェクターのお持ち込みも可能です。",
+      "partial_faq_missing_focus_noun_phrases": [
+        "音響設備"
+      ],
+      "unsupported_items": [
+        "音響設備"
+      ],
+      "used_chunk_ids": [],
+      "escalation_mode": "partial_answer_with_contact",
+      "debug_decision_type": ""
+    },
+    {
+      "query": "赤ちゃんのベビーチェアやベビー食器はありますか？",
+      "answer": "キッチンはご利用いただけます。\n食器・カトラリー20セット、子ども用食器・カトラリー4セットのほか、子ども用のプラスチックコップを4つ備えています。\nまた、1階と2階それぞれに冷蔵庫があり、いずれも冷凍庫一体型です。\n正確な容量は確認できていませんが、家族利用からグループ利用に耐える程度の大きさです。\nそのほか、鍋、フライパン、電子レンジ、電気ポット、炊飯器、コンロなどを備えています。",
+      "answered_by": "",
+      "route": "selector_1",
+      "selected_faq_id": "kitchen",
+      "direct_faq_fit": true,
+      "fit_gap_type": "unknown",
+      "missing_focus_noun_phrases": [],
+      "direct_fit_reasoning_brief": "質問は赤ちゃん用のベビーチェアやベビー食器の有無についてであり、FAQ文面に子ども用食器・カトラリー4セットや子ども用プラスチックコップ4つがあると明記されているため、質問の主眼がFAQの文面で直接答えられる。",
+      "audience_modifiers": [
+        "child"
+      ],
+      "subject_modifiers": [
+        "ベビーチェア",
+        "ベビー食器"
+      ],
+      "partial_faq_answer": "",
+      "partial_faq_missing_focus_noun_phrases": [],
+      "unsupported_items": [],
+      "used_chunk_ids": [],
+      "escalation_mode": "none",
+      "debug_decision_type": ""
+    },
+    {
+      "query": "温泉は24時間入れますか？",
+      "answer": "温泉は1階と2階にそれぞれ浴室が1つずつあり、各浴室に浴槽が1つございます。\nお湯は給湯スイッチを入れてから2〜3分ほどで出ますが、1階と2階で同時にお湯や水を多く使うと水停止の原因になるためご注意ください。\nただし、温泉の利用時間について24時間利用可能かどうかの明確な情報はありません。",
+      "answered_by": "",
+      "route": "miss_or_blocked_to_tier2",
+      "selected_faq_id": "hot_spring_usage",
+      "direct_faq_fit": false,
+      "fit_gap_type": "missing_condition",
+      "missing_focus_noun_phrases": [
+        "利用時間",
+        "24時間利用可否"
+      ],
+      "direct_fit_reasoning_brief": "質問は温泉の利用可能時間、特に24時間利用できるかを尋ねているが、FAQは浴室の場所や給湯時間など設備の説明にとどまり、利用時間についての情報が含まれていないため直接答えられない。",
+      "audience_modifiers": [],
+      "subject_modifiers": [],
+      "partial_faq_answer": "温泉は1階と2階にそれぞれ浴室が1つずつあり、各浴室に浴槽が1つございます。\nお湯は給湯スイッチを入れてから出るまでに2〜3分ほどかかる場合があります。\n1階と2階で同時にお湯や水を多く使うと水停止の原因になるため、ご利用時はご注意ください。",
+      "partial_faq_missing_focus_noun_phrases": [
+        "利用時間",
+        "24時間利用可否"
+      ],
+      "unsupported_items": [
+        "利用時間",
+        "24時間利用可否"
+      ],
+      "used_chunk_ids": [],
+      "escalation_mode": "partial_answer_with_contact",
+      "debug_decision_type": ""
+    }
+  ]
+}

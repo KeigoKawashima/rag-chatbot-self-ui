@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Key Apply</title>
+    <link rel="stylesheet" href="../../styles.css?v=20260404b">
+</head>
+<body>
+    <main class="page narrow">
+        <section class="panel">
+            <header class="hero">
+                <div>
+                    <p class="eyebrow">FAQ Key Apply</p>
+                    <h1 id="page-title">FAQ key apply</h1>
+                    <p class="hero-text">承認済み key 提案を catalog に反映します。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-key-apply" data-section="faq" data-page="key"></div>
+                    <div class="actions">
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    <a class="pill-link secondary" href="../">review へ戻る</a>
+                    </div>
+                </div>
+            </header>
+            <div id="case-list" class="case-list"></div>
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_KEY_APPLY__ = {
+            apiBase: '../../../../api/admin/faq/key/apply',
+        };
+    </script>
+    <script type="module" src="../../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260329a"></script>
+</body>
+</html>

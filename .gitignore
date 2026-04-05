@@ -1,0 +1,39 @@
+.DS_Store
+node_modules/
+*.log
+/tmp/
+rag/index/*.index.json
+rag/index/*.bak*
+
+# secrets
+rag/.env
+
+# logs
+rag/_logs/**
+!rag/_logs/spec/
+!rag/_logs/spec/**
+
+!rag/_logs/pending/
+!rag/_logs/pending/**
+
+# run logs
+rag/_logs/runs/**
+
+# generated eval reports
+scripts/rag_eval/rag_eval_report.md
+scripts/rag_eval/rag_eval_report_answer_only.md
+
+# local test artifacts
+scripts/_logs/
+scripts/_tmp/
+scripts/_runtime/
+rag/docs/runtime_logs/
+logs/
+
+# local deployment/review bundles
+VPNデプロイ一式_backup_*/
+
+# generated backups
+rag/data/processed/*.bak*
+rag/data/processed/archive/*.bak*
+rag/index/*.bak*

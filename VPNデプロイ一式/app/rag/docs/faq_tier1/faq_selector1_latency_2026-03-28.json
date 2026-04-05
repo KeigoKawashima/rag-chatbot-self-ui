@@ -1,0 +1,75 @@
+{
+  "query": "プロジェクターはありますか？",
+  "passes": 3,
+  "before": {
+    "mode": "selector1_disabled_control",
+    "avg_elapsed_ms": 1300.6666666666667,
+    "avg_probe_ms": 660.6666666666666,
+    "avg_gate_ms": 128.33333333333334
+  },
+  "after": {
+    "mode": "selector1_enabled",
+    "avg_elapsed_ms": 140.66666666666666,
+    "avg_probe_ms": 0,
+    "avg_gate_ms": 135.33333333333334
+  },
+  "delta_ms": 1160,
+  "before_runs": [
+    {
+      "elapsed_ms": 1313,
+      "fallback_path": "isolated_mainline",
+      "natural_language_probe_ms": 658,
+      "faq_conditional_gate_ms": 123,
+      "faq_precheck_ms": 1,
+      "retrieval_ms": null,
+      "answer_generation_ms": null
+    },
+    {
+      "elapsed_ms": 1307,
+      "fallback_path": "isolated_mainline",
+      "natural_language_probe_ms": 662,
+      "faq_conditional_gate_ms": 141,
+      "faq_precheck_ms": 3,
+      "retrieval_ms": null,
+      "answer_generation_ms": null
+    },
+    {
+      "elapsed_ms": 1282,
+      "fallback_path": "isolated_mainline",
+      "natural_language_probe_ms": 662,
+      "faq_conditional_gate_ms": 121,
+      "faq_precheck_ms": 1,
+      "retrieval_ms": null,
+      "answer_generation_ms": null
+    }
+  ],
+  "after_runs": [
+    {
+      "elapsed_ms": 133,
+      "fallback_path": "faq_tier1_selector_1",
+      "natural_language_probe_ms": 0,
+      "faq_conditional_gate_ms": 122,
+      "faq_precheck_ms": 8,
+      "retrieval_ms": 0,
+      "answer_generation_ms": 0
+    },
+    {
+      "elapsed_ms": 164,
+      "fallback_path": "faq_tier1_selector_1",
+      "natural_language_probe_ms": 0,
+      "faq_conditional_gate_ms": 160,
+      "faq_precheck_ms": 4,
+      "retrieval_ms": 0,
+      "answer_generation_ms": 0
+    },
+    {
+      "elapsed_ms": 125,
+      "fallback_path": "faq_tier1_selector_1",
+      "natural_language_probe_ms": 0,
+      "faq_conditional_gate_ms": 124,
+      "faq_precheck_ms": 1,
+      "retrieval_ms": 0,
+      "answer_generation_ms": 0
+    }
+  ]
+}

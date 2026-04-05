@@ -1,0 +1,5 @@
+old_bundles/
+codex_instructions/
+screenshots/
+legacy_analysis/rag_eval/
+review_artifacts/*/*.jsonl

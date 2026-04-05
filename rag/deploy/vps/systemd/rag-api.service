@@ -1,0 +1,27 @@
+[Unit]
+Description=RAG Node API for rag.dreseo.com
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/rag-app
+EnvironmentFile=/etc/rag/rag.env
+Environment=HOME=/opt/rag-app/scripts/_codex
+Environment=CODEX_HOME=/opt/rag-app/scripts/_codex
+Environment=XDG_CONFIG_HOME=/opt/rag-app/scripts/_codex
+Environment=XDG_CACHE_HOME=/opt/rag-app/scripts/_codex/cache
+Environment=XDG_STATE_HOME=/opt/rag-app/scripts/_codex/state
+Environment=TMPDIR=/var/tmp
+ExecStart=/usr/bin/env node rag/server/app.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/rag-app/scripts/_logs /opt/rag-app/scripts/_codex /opt/rag-app/rag/data/processed /opt/rag-app/rag/index /opt/rag-app/rag/docs /opt/rag-app/.git /opt/rag-app/.gitignore /opt/rag-app/.backoffice-worktrees /var/tmp
+
+[Install]
+WantedBy=multi-user.target

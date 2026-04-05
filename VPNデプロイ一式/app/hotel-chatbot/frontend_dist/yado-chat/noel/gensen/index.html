@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>AI Operator Chat</title>
+    <link rel="stylesheet" href="styles.css?v=20260317a">
+    <!-- Google Fonts for a premium feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Chat Icon (FAB) -->
+    <button id="chat-fab" class="chat-fab" aria-label="チャットを開く">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <!-- Chat Container -->
+    <div class="chat-container" id="chat-container">
+        <header class="chat-header">
+            <div class="header-info">
+                <h1>やどチャット</h1>
+                <span class="status-badge"><span class="status-dot"></span>Online</span>
+            </div>
+            <button id="close-chat-btn" class="close-chat-btn" aria-label="チャットを閉じる">&times;</button>
+        </header>
+
+        <div id="chat-log" class="chat-log">
+            <!-- Messages will appear here -->
+            <div class="message bot-message">
+                <div class="message-content welcome">こんにちは、Noël HAKONE
+                    GENSENのやどチャットです。<br>眺望が美しい箱根の静かな高台で、天然温泉・バレルサウナ・BBQなどを楽しめる一棟貸し別荘を提供しております。<br>ご不明点、ご不安な点などなんでもご相談ください。
+                </div>
+                <div class="message-time">Just now</div>
+            </div>
+        </div>
+
+        <div class="quick-actions-container">
+            <div class="quick-actions-label">
+                <span>よくあるご質問</span>
+                <button id="toggle-grid-btn" class="toggle-grid-btn" aria-label="縮小する">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <div class="quick-actions-grid">
+                <button class="action-card" data-label="チェックイン／チェックアウトの時間">
+                    <span class="action-text">チェックイン/アウト</span>
+                </button>
+                <button class="action-card" data-label="アーリーチェックイン">
+                    <span class="action-text">アーリーチェックイン</span>
+                </button>
+                <button class="action-card" data-label="アメニティ">
+                    <span class="action-text">アメニティ・設備</span>
+                </button>
+                <button class="action-card" data-label="駐車場の台数">
+                    <span class="action-text">駐車場について</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <textarea id="user-input" placeholder="ご質問を入力してください..." autocomplete="off" rows="1"
+                enterkeyhint="send" aria-label="ご質問入力"></textarea>
+            <button id="send-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        window.__RAG_API_BASE__ = '/yado-chat/noel/gensen';
+    </script>
+    <script type="module" src="main.js?v=20260317a"></script>
+</body>
+
+</html>

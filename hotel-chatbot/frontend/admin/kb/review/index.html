@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin KB Review</title>
+    <link rel="stylesheet" href="../../review/styles.css?v=20260404a">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin KB Review</p>
+                    <h1 id="page-title">承認前レビュー</h1>
+                    <p class="header-copy">ケースごとに現状と不足事実を見ながら、継続検討・運営確認・却下をあなたが確定します。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="kb-review" data-section="kb" data-page="review"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <section class="overview-grid">
+                <article class="overview-card">
+                    <span class="overview-label">総ケース</span>
+                    <strong id="count-total" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">要レビュー</span>
+                    <strong id="count-actionable" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">継続検討</span>
+                    <strong id="count-considering" class="overview-value">0</strong>
+                </article>
+            </section>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="active">要レビュー</button>
+                        <button type="button" class="tab-btn" data-filter="considering">継続検討</button>
+                        <button type="button" class="tab-btn" data-filter="all">全件</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="review-card" class="detail-panel" hidden>
+                    <h2 id="chunk-id" class="question-topic"></h2>
+                    <p id="topic-text" class="question-body"></p>
+
+                    <dl class="meta-list">
+                        <div><dt>現在のchunk</dt><dd id="chunk-block"></dd></div>
+                        <div><dt>提案更新</dt><dd id="proposal-meta"></dd></div>
+                        <div><dt>ケース要約</dt><dd id="case-summary"></dd></div>
+                        <div><dt>主アクション</dt><dd id="recommended-action"></dd></div>
+                        <div><dt>副アクション</dt><dd id="secondary-actions"></dd></div>
+                        <div><dt>KB修正案</dt><dd id="kb-edits"></dd></div>
+                        <div><dt>運営確認質問案</dt><dd id="operator-questions"></dd></div>
+                        <div><dt>未解決点</dt><dd id="open-issues"></dd></div>
+                        <div><dt>提案理由</dt><dd id="proposal-reasons"></dd></div>
+                        <div><dt>現在のKB記載</dt><dd id="current-kb"></dd></div>
+                        <div><dt>今回追加された回答</dt><dd id="answer-summary"></dd></div>
+                        <div><dt>未完成として残っている点</dt><dd id="remaining-missing"></dd></div>
+                        <div><dt>公式サイト根拠</dt><dd id="website-evidence"></dd></div>
+                        <div><dt>追加候補</dt><dd id="proposed-additions"></dd></div>
+                        <div><dt>追加質問候補</dt><dd id="followup-questions"></dd></div>
+                        <div><dt>現在状態</dt><dd id="review-status"></dd></div>
+                    </dl>
+
+                    <label class="answer-label" for="action-select">処理</label>
+                    <select id="action-select" class="select-input">
+                        <option value="">選択してください</option>
+                        <option value="運営確認へ回す">運営確認へ回す</option>
+                        <option value="継続検討">継続検討</option>
+                        <option value="却下">却下</option>
+                    </select>
+
+                    <label class="answer-label" for="note-input">メモ / 指示</label>
+                    <textarea id="note-input" rows="4" placeholder="継続検討や運営確認へ渡したい論点を入力してください"></textarea>
+
+                    <div class="actions">
+                        <button id="confirm-btn" class="primary" type="button">確定</button>
+                        <button id="skip-btn" class="ghost" type="button">スキップ</button>
+                        <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                        <button id="finish-btn" class="ghost" type="button">終了</button>
+                    </div>
+                </section>
+
+                <section id="done-card" class="detail-panel empty-panel" hidden>
+                    <h2>ケースがありません</h2>
+                    <p id="empty-copy">この条件に合うケースはありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_REVIEW__ = {
+            apiBase: '../../../api/admin/kb/review',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260403f"></script>
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+{"id":"oq001_pet_colloquial","category":"colloquial_unclear","query":"犬っころ一匹連れてっていいの？","notes":"ペット同伴可否を口語で確認"}
+{"id":"oq002_early_checkin_colloquial","category":"colloquial_unclear","query":"ちょい早めに入れてもらえたりする？","notes":"アーリーチェックインを曖昧表現で確認"}
+{"id":"oq003_late_checkout_colloquial","category":"colloquial_unclear","query":"朝ゆっくりしたいんだけど、ちょっと延ばせる？","notes":"レイトチェックアウトを婉曲表現で確認"}
+{"id":"oq004_guest_count_colloquial","category":"colloquial_unclear","query":"1人増えるんだけど、いくら増し？","notes":"人数変更の追加料金を口語で確認"}
+{"id":"oq005_id_card_colloquial","category":"colloquial_unclear","query":"身分証って全員分いるやつ？","notes":"宿泊者全員の身分証要否"}
+{"id":"oq006_minor_group_colloquial","category":"colloquial_unclear","query":"高校生だけで行っても泊まれる？","notes":"高校生のみ宿泊可否"}
+{"id":"oq007_bbq_night_colloquial","category":"colloquial_unclear","query":"夜遅くなってもバーベキューとかサウナいける？","notes":"21時以降利用可否の口語確認"}
+{"id":"oq008_winter_tire_colloquial","category":"colloquial_unclear","query":"雪ん時ってノーマルタイヤだとまずい？","notes":"冬タイヤ要否を砕けた表現で確認"}
+{"id":"oq009_delivery_colloquial","category":"colloquial_unclear","query":"ウーバーとか来るエリア？","notes":"デリバリー配達可否"}
+{"id":"oq010_taxi_colloquial","category":"colloquial_unclear","query":"タクシーってそっちで呼んでもらえる感じ？","notes":"施設側手配可否を口語で確認"}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Operator Review batch worker every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Unit=operator-review-worker.service
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator FAQ Proposal</title>
+    <link rel="stylesheet" href="../shared.css?v=20260404a">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Operator FAQ</p>
+                    <h1 id="page-title">FAQ 文面提案</h1>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-operator-header-shell data-shell-id="operator-faq-top" data-section="faq" data-page="top"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                </div>
+            </header>
+
+            <section id="question-card" class="question-card" hidden>
+                <h2 id="question-topic" class="question-topic"></h2>
+                <p id="question-body" class="question-body"></p>
+
+                <dl class="meta-list">
+                    <div><dt>現在の回答</dt><dd id="current-answer"></dd></div>
+                    <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                    <div><dt>同一テーマ FAQ 一覧</dt><dd id="faq-family"></dd></div>
+                </dl>
+
+                <label class="answer-label" for="answer-input">文面案</label>
+                <textarea id="answer-input" rows="8" placeholder="ここに文面を作成してください"></textarea>
+
+                <div class="actions">
+                    <button id="save-next-btn" class="primary" type="button">保存して次へ</button>
+                    <button id="skip-btn" class="secondary" type="button">スキップ</button>
+                    <button id="finish-btn" class="ghost" type="button">終了</button>
+                </div>
+            </section>
+
+            <section id="done-card" class="done-card" hidden>
+                <h2>対象がありません</h2>
+                <p>必要な案件が入るまでお待ちください。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__OPERATOR_FAQ__ = {
+            apiBase: '../../api/operator/faq',
+        };
+    </script>
+    <script type="module" src="../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260329a"></script>
+</body>
+</html>

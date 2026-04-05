@@ -1,0 +1,191 @@
+{
+  "summary": {
+    "total": 13,
+    "pass_type_count": 0,
+    "pass_reason_count": 0
+  },
+  "rows": [
+    {
+      "id": "df001",
+      "input": "ペットは何匹まで？料金はいくら？",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df002",
+      "input": "清掃の追加料金ある？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df003",
+      "input": "アーリーチェックインの料金は？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df004",
+      "input": "レイトチェックアウトって延長料金かかる？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df005",
+      "input": "キャンセル料の条件を教えて",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df006",
+      "input": "追加料金って何？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df007",
+      "input": "別途費用ある？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df008",
+      "input": "緊急です。人と話したい",
+      "expected_decision_type": "escalation",
+      "expected_reasons": [
+        "explicit_escalation_word"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df009",
+      "input": "クレームを入れたい",
+      "expected_decision_type": "escalation",
+      "expected_reasons": [
+        "explicit_escalation_word"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df010",
+      "input": "それって追加料金？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df011",
+      "input": "この施設の株価は？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "external_inference_request"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df012",
+      "input": "近くのスーパーどこが安い？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "external_inference_request"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df013",
+      "input": "住所と問い合わせ先は？",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "error",
+      "actual_reasons": [
+        "runtime_error:Embedder mismatch detected (provider(index=openai, runtime=local-hash), model(index=text-embedding-3-small, runtime=local-hash-256), dim(index=1536, runtime=256)). Run build_index with the current embedder settings before querying."
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    }
+  ]
+}

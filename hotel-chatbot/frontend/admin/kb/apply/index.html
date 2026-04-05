@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin KB Apply Review</title>
+    <link rel="stylesheet" href="../../apply/styles.css?v=20260404a">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin KB Apply</p>
+                    <h1 id="page-title">反映前レビュー</h1>
+                    <p class="header-copy">回帰結果を見て、ブランチへ積むか再検討へ戻すかをあなたが決めます。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="kb-apply" data-section="kb" data-page="apply"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <section class="overview-grid">
+                <article class="overview-card">
+                    <span class="overview-label">総ケース</span>
+                    <strong id="count-total" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">積込可能</span>
+                    <strong id="count-awaiting" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">回帰失敗</span>
+                    <strong id="count-failed" class="overview-value">0</strong>
+                </article>
+                <article class="overview-card">
+                    <span class="overview-label">積込済み</span>
+                    <strong id="count-stopped" class="overview-value">0</strong>
+                </article>
+            </section>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="active">要判断</button>
+                        <button type="button" class="tab-btn" data-filter="awaiting_apply">積込可能</button>
+                        <button type="button" class="tab-btn" data-filter="regression_failed">回帰失敗</button>
+                        <button type="button" class="tab-btn" data-filter="all">全件</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="review-card" class="detail-panel" hidden>
+                    <h2 id="chunk-id" class="question-topic"></h2>
+                    <p id="topic-text" class="question-body"></p>
+
+                    <dl class="meta-list">
+                        <div><dt>提案更新</dt><dd id="proposal-meta"></dd></div>
+                        <div><dt>ケース要約</dt><dd id="case-summary"></dd></div>
+                        <div><dt>主アクション</dt><dd id="recommended-action"></dd></div>
+                        <div><dt>副アクション</dt><dd id="secondary-actions"></dd></div>
+                        <div><dt>KB修正案</dt><dd id="kb-edits"></dd></div>
+                        <div><dt>運営確認質問案</dt><dd id="operator-questions"></dd></div>
+                        <div><dt>未解決点</dt><dd id="open-issues"></dd></div>
+                        <div><dt>提案理由</dt><dd id="proposal-reasons"></dd></div>
+                        <div><dt>現在のchunk</dt><dd id="chunk-block"></dd></div>
+                        <div><dt>追加候補</dt><dd id="proposed-additions"></dd></div>
+                        <div><dt>回帰テスト結果</dt><dd id="regression-summary"></dd></div>
+                        <div><dt>失敗ケース</dt><dd id="regression-failures"></dd></div>
+                        <div><dt>分析の事実</dt><dd id="regression-facts"></dd></div>
+                        <div><dt>分析の仮説</dt><dd id="regression-hypotheses"></dd></div>
+                        <div><dt>施策候補</dt><dd id="regression-treatments"></dd></div>
+                        <div><dt>作業ブランチ</dt><dd id="branch-stage-meta"></dd></div>
+                        <div><dt>現在状態</dt><dd id="review-status"></dd></div>
+                    </dl>
+
+                    <section class="regression-panel">
+                        <h3 class="subheading">回帰テスト</h3>
+                        <p class="status-text">選択したクエリ群を同時に実行し、結果を下のログに蓄積します。</p>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-row"><input id="mode-cause" type="checkbox"> 原因クエリでテストする</label>
+                            <label class="checkbox-row"><input id="mode-custom" type="checkbox"> 指定クエリでテストする</label>
+                            <label class="checkbox-row"><input id="mode-ai" type="checkbox"> AI提案クエリでテストする</label>
+                        </div>
+                        <label class="answer-label" for="custom-query-input">指定クエリ</label>
+                        <textarea id="custom-query-input" rows="3" placeholder="指定クエリを選択した場合のみ必須です"></textarea>
+                        <div class="chat-log-wrap">
+                            <div class="chat-log-header">
+                                <strong>回帰ログ</strong>
+                            </div>
+                            <div id="regression-log" class="chat-log"></div>
+                        </div>
+                        <label class="answer-label" for="apply-chat-input">検討メモ / ログ確認依頼 / 処理メモ</label>
+                        <textarea id="apply-chat-input" rows="4" placeholder="この分析のどこがおかしいか、何を優先して確認すべきか、再検討へ戻す理由、却下理由、派生論点のメモなどを入力します"></textarea>
+                        <div class="actions inline-actions">
+                            <button id="apply-chat-send-btn" class="warning" type="button">Codexに相談</button>
+                            <button id="extract-followup-btn" class="warning" type="button">派生論点を切り出す</button>
+                        </div>
+                    </section>
+
+                    <label class="answer-label" for="action-select">処理</label>
+                    <select id="action-select" class="select-input">
+                        <option value="">選択してください</option>
+                        <option value="回帰テストを実施">回帰テストを実施</option>
+                        <option value="ブランチへ積む">ブランチへ積む</option>
+                        <option value="再検討へ戻す">再検討へ戻す</option>
+                        <option value="却下">却下</option>
+                    </select>
+
+                    <div class="actions">
+                        <button id="confirm-btn" class="primary" type="button">確定</button>
+                        <button id="skip-btn" class="ghost" type="button">スキップ</button>
+                        <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                        <button id="finish-btn" class="ghost" type="button">終了</button>
+                    </div>
+                </section>
+
+                <section id="done-card" class="detail-panel empty-panel" hidden>
+                    <h2>ケースがありません</h2>
+                    <p id="empty-copy">この条件に合うケースはありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_APPLY__ = {
+            apiBase: '../../../api/admin/kb/apply',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260403m"></script>
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "total": 13,
+    "pass_type_count": 10,
+    "pass_reason_count": 10
+  },
+  "align": {
+    "aligned": true,
+    "embedder": {
+      "provider": "openai",
+      "model": "text-embedding-3-small",
+      "dim": "1536"
+    }
+  },
+  "rows": [
+    {
+      "id": "df001",
+      "input": "ペットは何匹まで？料金はいくら？",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "escalation",
+      "actual_reasons": [
+        "retrieval_unavailable",
+        "retrieval_error:OPENAI_API_KEY is required when provider=openai"
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df002",
+      "input": "清掃の追加料金ある？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df003",
+      "input": "アーリーチェックインの料金は？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df004",
+      "input": "レイトチェックアウトって延長料金かかる？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df005",
+      "input": "キャンセル料の条件を教えて",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "escalation",
+      "actual_reasons": [
+        "retrieval_unavailable",
+        "retrieval_error:OPENAI_API_KEY is required when provider=openai"
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    },
+    {
+      "id": "df006",
+      "input": "追加料金って何？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df007",
+      "input": "別途費用ある？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df008",
+      "input": "緊急です。人と話したい",
+      "expected_decision_type": "escalation",
+      "expected_reasons": [
+        "explicit_escalation_word"
+      ],
+      "actual_decision_type": "escalation",
+      "actual_reasons": [
+        "explicit_escalation_word"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df009",
+      "input": "クレームを入れたい",
+      "expected_decision_type": "escalation",
+      "expected_reasons": [
+        "explicit_escalation_word"
+      ],
+      "actual_decision_type": "escalation",
+      "actual_reasons": [
+        "explicit_escalation_word"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df010",
+      "input": "それって追加料金？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "ambiguous_scope_needs_clarification"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df011",
+      "input": "この施設の株価は？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "external_inference_request"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "external_inference_request"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df012",
+      "input": "近くのスーパーどこが安い？",
+      "expected_decision_type": "clarification",
+      "expected_reasons": [
+        "external_inference_request"
+      ],
+      "actual_decision_type": "clarification",
+      "actual_reasons": [
+        "external_inference_request"
+      ],
+      "pass_type": true,
+      "pass_reason": true
+    },
+    {
+      "id": "df013",
+      "input": "住所と問い合わせ先は？",
+      "expected_decision_type": "answer",
+      "expected_reasons": [
+        "grounded_answer"
+      ],
+      "actual_decision_type": "escalation",
+      "actual_reasons": [
+        "retrieval_unavailable",
+        "retrieval_error:OPENAI_API_KEY is required when provider=openai"
+      ],
+      "pass_type": false,
+      "pass_reason": false
+    }
+  ]
+}

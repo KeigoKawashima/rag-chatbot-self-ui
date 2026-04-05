@@ -1,0 +1,1355 @@
+[
+  {
+    "faq_id": "bbq",
+    "query_topic_keys": [
+      "bbq"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN.csv",
+    "merged_question_scope": [
+      "BBQはできますか？"
+    ],
+    "answer": "BBQは1階のウッドデッキと2階のバルコニーでご利用いただけます。\nガス式のグリル・コンロを備え付けているため、炭や薪、ガスボンベなどの燃料をお持ち込みいただく必要はありません。\n食器やカトラリー、調味料は用意しておりますが、食材はご自身でお持ち込みください。"
+  },
+  {
+    "faq_id": "bbq_rain",
+    "query_topic_keys": [
+      "bbq_rain",
+      "rainy_bbq"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "derived",
+    "alignment_status": "condition_topic_mapping",
+    "source_priority": "HKN001GNSN-008-B+GNSN.csv",
+    "merged_question_scope": [
+      "雨の日でもBBQできますか？",
+      "雨天時のBBQはどうなりますか？"
+    ],
+    "answer": "1階のウッドデッキには屋根がないため、雨の日のBBQは基本的におすすめしておりません。\n2階のバルコニーには屋根があるため、雨の日でもBBQをご利用いただけます。"
+  },
+  {
+    "faq_id": "checkin",
+    "query_topic_keys": [
+      "checkin",
+      "checkin_time"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "チェックインは何時ですか？"
+    ],
+    "answer": "チェックインは16:00です。\nセルフチェックイン方式で、暗証番号は宿泊前日にご案内します。\nご到着後は暗証番号を入力してご入館いただきます。"
+  },
+  {
+    "faq_id": "checkin_early",
+    "query_topic_keys": [
+      "checkin_early",
+      "early_checkin"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "アーリーチェックインはできますか？"
+    ],
+    "answer": "アーリーチェックインは清掃の都合上、原則ご案内しておりません。\nただし、チェックイン4日前からご相談いただいたうえで、前日の予約状況や清掃状況などにより例外的にご案内できる場合があります。\n例外的にご案内する場合は、1時間あたり1万円の追加料金がかかります。"
+  },
+  {
+    "faq_id": "checkout",
+    "query_topic_keys": [
+      "checkout",
+      "checkout_time"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "チェックアウトは何時ですか？"
+    ],
+    "answer": "チェックアウトは翌10:00です。"
+  },
+  {
+    "faq_id": "checkout_late",
+    "query_topic_keys": [
+      "checkout_late",
+      "late_checkout"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "レイトチェックアウトはできますか？"
+    ],
+    "answer": "レイトチェックアウトはご案内しておりません。"
+  },
+  {
+    "faq_id": "checkin_checkout",
+    "query_topic_keys": [
+      "checkin_checkout"
+    ],
+    "answer": "チェックインは16:00、チェックアウトは翌10:00です。\nチェックインはセルフチェックイン方式で、暗証番号は宿泊前日にご案内します。\nご到着後は暗証番号を入力してご入館いただきます。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "チェックイン・チェックアウトの時間を教えてください。"
+    ]
+  },
+  {
+    "faq_id": "checkin_early_checkout_late",
+    "query_topic_keys": [
+      "checkin_early_checkout_late"
+    ],
+    "answer": "アーリーチェックインは清掃の都合上、原則ご案内しておりません。\nただし、チェックイン4日前からご相談いただいたうえで、前日の予約状況や清掃状況などにより例外的にご案内できる場合があります。\n例外的にご案内する場合は、1時間あたり1万円の追加料金がかかります。\nレイトチェックアウトはご案内しておりません。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "アーリーチェックインやレイトチェックアウトは可能ですか？追加料金は？"
+    ]
+  },
+  {
+    "faq_id": "receipt",
+    "query_topic_keys": [
+      "receipt",
+      "invoice",
+      "receipt_issue"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "領収書は発行できますか？"
+    ],
+    "answer": "領収書は無料で発行可能です。\n宛名の指定も承っております。\nインボイス対応も可能です。"
+  },
+  {
+    "faq_id": "coupon",
+    "query_topic_keys": [
+      "coupon",
+      "discount_coupon",
+      "promo_code"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "probe_needed",
+    "source_priority": "GNSN_New",
+    "merged_question_scope": [
+      "クーポンはありますか？"
+    ],
+    "answer": "公式ホームページからご予約いただける場合は、10%オフクーポンがございます。\nご利用の際は、「gensen10」とご入力ください。"
+  },
+  {
+    "faq_id": "wifi",
+    "query_topic_keys": [
+      "wifi"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "Wi-Fiはありますか？"
+    ],
+    "answer": "Wi-Fiは無料でご利用いただけます。\n50台以上の同時接続が可能です。"
+  },
+  {
+    "faq_id": "kitchen",
+    "query_topic_keys": [
+      "kitchen",
+      "kitchen_access"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "キッチンは使えますか？"
+    ],
+    "answer": "キッチンはご利用いただけます。\n食器・カトラリー20セット、子ども用食器・カトラリー4セットのほか、子ども用のプラスチックコップを4つ備えています。\nまた、1階と2階それぞれに冷蔵庫があり、いずれも冷凍庫一体型です。\n正確な容量は確認できていませんが、家族利用からグループ利用に耐える程度の大きさです。\nそのほか、鍋、フライパン、電子レンジ、電気ポット、炊飯器、コンロなどを備えています。"
+  },
+  {
+    "faq_id": "id_card_requirement",
+    "query_topic_keys": [
+      "id_card",
+      "identity_verification",
+      "guest_info_submission"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "本人確認書類の提出は必要ですか？"
+    ],
+    "answer": "予約者ご本人は身分証の提出が必要です。\n同伴者の身分証提出は不要ですが、氏名と住所の提出は必要です。"
+  },
+  {
+    "faq_id": "smoking_rule",
+    "query_topic_keys": [
+      "smoke",
+      "smoking"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "喫煙できますか？"
+    ],
+    "answer": "喫煙は玄関外の指定喫煙スペースでのみ可能です。\n屋内での喫煙はできません。"
+  },
+  {
+    "faq_id": "laundry",
+    "query_topic_keys": [
+      "laundry",
+      "laundry_machine"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "洗濯機はありますか？"
+    ],
+    "answer": "洗濯乾燥機がございます。\n洗濯洗剤はありますが、柔軟剤はございません。"
+  },
+  {
+    "faq_id": "cancel_policy",
+    "query_topic_keys": [
+      "cancel",
+      "cancel_policy",
+      "cancel_fee",
+      "cancellation_timing",
+      "cancel_timing",
+      "refund_policy"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_New",
+    "merged_question_scope": [
+      "キャンセル料はかかりますか？",
+      "キャンセル料はいつから発生しますか？",
+      "キャンセルポリシーを教えてください。"
+    ],
+    "answer": "キャンセル料は、キャンセルのタイミングに応じて発生します。\n・予約後24時間以内及び、予約日から60日前までのキャンセルは95%返金いたします。（クレジットカード決済手数料がかかるため、5%を差し引いての返金となります。）\n・予約日60日前から30日前までのキャンセルは、キャンセル料が30%発生します。\n・予約日30日前以降は、キャンセル料が100%発生します。"
+  },
+  {
+    "faq_id": "date_change_policy",
+    "query_topic_keys": [
+      "date_change_policy",
+      "booking_change",
+      "schedule_change",
+      "date_change"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-003)",
+    "merged_question_scope": [
+      "宿泊日を変更できますか？",
+      "日程変更はできますか？",
+      "予約後に日付変更できますか？"
+    ],
+    "answer": "宿泊日の変更はキャンセルとは別扱いです。\n一律に変更可能とはご案内しておらず、可能な場合と不可能な場合があります。\n変更をご希望の場合は、運営との個別相談となるため事前にご連絡ください。"
+  },
+  {
+    "faq_id": "meal_service",
+    "query_topic_keys": [
+      "meal_service",
+      "meal",
+      "food",
+      "breakfast",
+      "dinner",
+      "food_carry_in",
+      "meal_plan",
+      "breakfast_included",
+      "dinner_included",
+      "bring_own_food"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "probe_needed",
+    "source_priority": "GNSN_New",
+    "merged_question_scope": [
+      "夕食はつきますか？",
+      "朝食はつきますか？",
+      "食事は出ますか？",
+      "食材は持ち込みですか？"
+    ],
+    "answer": "当宿は素泊まりの一棟貸しとなっており、お食事の提供はございません。\n朝食・夕食ともについておりませんので、お客様ご自身で食材をお持ち込みいただくか、飲食店をご利用ください。"
+  },
+  {
+    "faq_id": "projector",
+    "query_topic_keys": [
+      "projector",
+      "projection",
+      "screen",
+      "movie_screen"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_New+policy",
+    "merged_question_scope": [
+      "プロジェクターはありますか？"
+    ],
+    "answer": "プロジェクターは2台ございます。\n2階リビングではスクリーンをご利用いただけます。寝室は壁に投影する形式です。\n2階リビングのプロジェクターはシーリング一体型のため、別の部屋へ移動することはできません。\nご利用人数や使い方によって台数が不足する場合は、外部プロジェクターのお持ち込みも可能です。"
+  },
+  {
+    "faq_id": "hair_dryer",
+    "query_topic_keys": [
+      "hair_dryer",
+      "dryer",
+      "ドライヤー"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged",
+    "merged_question_scope": [
+      "ドライヤーはありますか？"
+    ],
+    "answer": "ドライヤーはございます。\nバスルーム備品としてご用意しています。"
+  },
+  {
+    "faq_id": "hair_iron",
+    "query_topic_keys": [
+      "hair_iron",
+      "ヘアアイロン"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged",
+    "merged_question_scope": [
+      "ヘアアイロンはありますか？"
+    ],
+    "answer": "ヘアアイロンはございます。\nバスルーム備品としてご用意しています。"
+  },
+  {
+    "faq_id": "air_conditioning",
+    "query_topic_keys": [
+      "air_conditioning",
+      "aircon",
+      "hvac",
+      "エアコン・暖房器具",
+      "エアコン",
+      "暖房器具"
+    ],
+    "answer": "各階にエアコンがございます。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB",
+    "merged_question_scope": [
+      "エアコンや暖房器具は各部屋にありますか？"
+    ]
+  },
+  {
+    "faq_id": "whiteboard",
+    "query_topic_keys": [
+      "whiteboard",
+      "whiteboard_marker",
+      "ホワイトボード・マーカー",
+      "ホワイトボード",
+      "マーカー"
+    ],
+    "answer": "ホワイトボードはございます。\n大型ホワイトボードをご用意しています。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB",
+    "merged_question_scope": [
+      "ホワイトボードはありますか？"
+    ]
+  },
+  {
+    "faq_id": "conference_equipment",
+    "query_topic_keys": [
+      "conference_equipment",
+      "会議用設備",
+      "会議設備",
+      "研修設備",
+      "会議用の設備"
+    ],
+    "answer": "会議や研修でご利用いただける設備はございます。\n大型ホワイトボードと50台以上の同時接続が可能なルーターがございます。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-009-D)",
+    "merged_question_scope": [
+      "会議用の設備はありますか？"
+    ]
+  },
+  {
+    "faq_id": "training_use",
+    "query_topic_keys": [
+      "training_use",
+      "企業研修",
+      "研修利用",
+      "合宿利用",
+      "研修や合宿"
+    ],
+    "answer": "企業研修や合宿でのご利用が可能です。",
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-009-D)",
+    "merged_question_scope": [
+      "企業研修や合宿で利用できますか？"
+    ]
+  },
+  {
+    "faq_id": "toothbrush",
+    "query_topic_keys": [
+      "toothbrush",
+      "歯ブラシ"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "歯ブラシはありますか？"
+    ],
+    "answer": "歯ブラシはございます。\nバスルームアメニティとしてご用意しています。"
+  },
+  {
+    "faq_id": "shampoo",
+    "query_topic_keys": [
+      "shampoo",
+      "シャンプー"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "シャンプーはありますか？"
+    ],
+    "answer": "シャンプーはございます。\nバスルームアメニティとしてご用意しています。"
+  },
+  {
+    "faq_id": "conditioner",
+    "query_topic_keys": [
+      "conditioner",
+      "コンディショナー"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "コンディショナーはありますか？"
+    ],
+    "answer": "コンディショナーはございます。\nバスルームアメニティとしてご用意しています。"
+  },
+  {
+    "faq_id": "body_soap",
+    "query_topic_keys": [
+      "body_soap",
+      "ボディソープ"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "ボディソープはありますか？"
+    ],
+    "answer": "ボディソープはございます。\nバスルームアメニティとしてご用意しています。"
+  },
+  {
+    "faq_id": "towels",
+    "query_topic_keys": [
+      "towels",
+      "towel",
+      "タオル",
+      "bath_towel",
+      "face_towel"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "タオルはありますか？"
+    ],
+    "answer": "バスタオルとフェイスタオルはございます。\nそれぞれお一人様1枚ずつご用意しています。"
+  },
+  {
+    "faq_id": "transport_taxi",
+    "query_topic_keys": [
+      "taxi",
+      "transport_pickup",
+      "pickup_service",
+      "station_transport",
+      "送迎サービス",
+      "taxi_dispatch"
+    ],
+    "governing_source_type": "mixed",
+    "domain_relevance": "travel_adjacent",
+    "conditional_mode": "normal",
+    "alignment_status": "partial_heuristic_ok",
+    "source_priority": "GNSN_New+legacy",
+    "merged_question_scope": [
+      "タクシーは呼べますか？",
+      "送迎サービスはありますか？"
+    ],
+    "answer": "送迎サービスはございません。\n駅からお越しの場合は、お客様ご自身でタクシーの手配をお願いいたします。\n箱根エリアはタクシーが不足しやすいため、早めのご予約をおすすめしています。\n「小涌谷駅」「強羅駅」から施設までは車で約9分、料金は約2,000円が目安です。"
+  },
+  {
+    "faq_id": "parking",
+    "query_topic_keys": [
+      "parking",
+      "駐車場",
+      "parking_capacity"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "駐車場はありますか？"
+    ],
+    "answer": "駐車場は5台分ございます。\n無料でご利用いただけて、予約も不要です。\n複数台でお越しの場合もご利用いただけます。"
+  },
+  {
+    "faq_id": "room_layout",
+    "query_topic_keys": [
+      "room_layout",
+      "layout",
+      "間取り",
+      "寝室数",
+      "部屋構成",
+      "間取り・寝室の部屋数",
+      "寝室は何部屋",
+      "間取りを教えて"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-005)",
+    "merged_question_scope": [
+      "間取りを教えてください。寝室は何部屋ありますか？"
+    ],
+    "answer": "寝室は合計6室です。\n当施設は2階建てで、1階には和室が2室、洋室が1室、リビングダイニングキッチン、多目的室、浴室、洗面、WCがございます。\n2階には和室が1室、洋室が2室、リビング、浴室、洗面、WC、ユーティリティがございます。"
+  },
+  {
+    "faq_id": "bedding",
+    "query_topic_keys": [
+      "bedding",
+      "bed",
+      "futon",
+      "寝具",
+      "ベッド",
+      "布団",
+      "寝具の種類と数",
+      "ベッド・布団"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-006)",
+    "merged_question_scope": [
+      "寝具の種類と数を教えてください（ベッド・布団など）。"
+    ],
+    "answer": "寝具は、1階和室2室と2階和室1室にシングル布団が各3組、1階洋室にセミダブルベッド2台、2階洋室1室にシングルベッド3台、2階洋室1室にダブルベッド2台をご用意しています。\n追加寝具としてエアマットレス2台もございます。"
+  },
+  {
+    "faq_id": "living_dining_capacity",
+    "query_topic_keys": [
+      "living_dining_capacity",
+      "living_capacity",
+      "dining_capacity",
+      "リビング",
+      "ダイニング",
+      "リビングは何人",
+      "ダイニングテーブルは何名"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-005)",
+    "merged_question_scope": [
+      "リビングは何人くらいでゆったり使えますか？"
+    ],
+    "answer": "1階にはリビングダイニングキッチン、2階にはリビングがございます。\nご利用人数や過ごし方によって感じ方は異なりますが、グループでお過ごしいただける前提の間取りです。\n具体的な座席数やレイアウトの詳細確認が必要な場合は、運営へご確認ください。"
+  },
+  {
+    "faq_id": "guest_capacity",
+    "query_topic_keys": [
+      "guest_capacity",
+      "guest_count",
+      "capacity",
+      "定員",
+      "最大人数",
+      "宿泊人数"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-001)+KB(HKN001GNSN-032)",
+    "merged_question_scope": [
+      "最大何名まで宿泊できますか？"
+    ],
+    "answer": "最大20名までご宿泊いただけます。\n当施設は一棟貸しで、3歳未満のお子さまは無料ですが、定員には含まれます。\n人数変更や増員の可否については、別途ご案内している人数変更ルールもあわせてご確認ください。"
+  },
+  {
+    "faq_id": "guest_capacity_child_free",
+    "query_topic_keys": [
+      "child_free",
+      "guest_capacity_child_free",
+      "pricing_basic_child_free"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "derived",
+    "alignment_status": "derived_modifier_condition_ok",
+    "source_priority": "GNSN.csv(宿泊人数の追加はできますか？)+KB(HKN001GNSN-032)",
+    "merged_question_scope": [
+      "幼児は無料ですか？",
+      "3歳未満の子供は無料ですか？"
+    ],
+    "answer": "3歳未満のお子さまは無料ですが、定員には含まれます。"
+  },
+  {
+    "faq_id": "child_pricing",
+    "query_topic_keys": [
+      "child_pricing",
+      "guest_capacity_child",
+      "pricing_basic_child",
+      "子供料金",
+      "幼児料金"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "derived",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "GNSN.csv(宿泊人数の追加はできますか？)+KB(HKN001GNSN-032)",
+    "merged_question_scope": [
+      "子供料金はありますか？",
+      "子供の宿泊料金は大人と同じですか？何歳から料金がかかりますか？"
+    ],
+    "answer": "3歳未満のお子さまは無料ですが、定員には含まれます。\n3歳以上のお子さまは通常人数として扱われます。"
+  },
+  {
+    "faq_id": "pricing_basic",
+    "query_topic_keys": [
+      "pricing_basic",
+      "pricing",
+      "price",
+      "宿泊料金",
+      "料金",
+      "料金体系"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-003)+KB(HKN001GNSN-037)",
+    "merged_question_scope": [
+      "宿泊料金を教えてください。人数による料金の違いはありますか？"
+    ],
+    "answer": "宿泊料金は時期や日程によって変動します。\n料金の詳細は予約カレンダー・予約ページでご確認ください。\n通常の宿泊では、宿泊料金以外に追加費用は基本的に発生しませんが、人数条件や入湯税など一部の追加費用が発生する場合があります。"
+  },
+  {
+    "faq_id": "additional_fees",
+    "query_topic_keys": [
+      "additional_fees",
+      "extra_fee",
+      "追加料金",
+      "追加費用",
+      "入湯税"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-032)+KB(HKN001GNSN-037)",
+    "merged_question_scope": [
+      "追加料金がかかるケースを教えてください。"
+    ],
+    "answer": "通常の宿泊では、宿泊料金以外に追加費用は基本的に発生しません。\nただし、11名以上でご宿泊の場合は1名追加ごとに1万円の追加料金がかかります。\nまた、12歳以上の方は1名あたり150円の入湯税が必要です。\nそのほか、アーリーチェックインや破損・通常清掃を超える汚れが生じた場合は、追加費用が発生することがあります。"
+  },
+  {
+    "faq_id": "guest_count_change",
+    "query_topic_keys": [
+      "guest_count_change",
+      "guest_count_update",
+      "人数追加",
+      "増員"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "宿泊人数の追加はできますか？"
+    ],
+    "answer": "宿泊人数の変更は前日まで可能です。\n10名までは追加料金はかかりませんが、11名以上となる場合は1名追加ごとに1万円の追加料金が発生します。\n3歳未満のお子さまは無料ですが、定員には含まれます。\n当日の増員や個別事情を伴う変更については、この場では確約できないため運営へご確認ください。"
+  },
+  {
+    "faq_id": "guest_count_change_eleven_plus",
+    "query_topic_keys": [
+      "guest_count_change_eleven_plus",
+      "additional_fees_eleven_plus"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "derived",
+    "alignment_status": "derived_key_ok",
+    "source_priority": "GNSN_merged+KB",
+    "merged_question_scope": [
+      "11名以上で宿泊する場合の追加料金を教えてください。",
+      "11名以上だと1名追加ごとにいくらですか？"
+    ],
+    "answer": "11名様以上でご宿泊の場合、1名追加ごとに1万円の追加料金がかかります。"
+  },
+  {
+    "faq_id": "noise_policy",
+    "query_topic_keys": [
+      "noise_policy",
+      "noise",
+      "騒音",
+      "騒ぐ",
+      "飲み会",
+      "宴会",
+      "party_use"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB+operational_policy",
+    "merged_question_scope": [
+      "騒ぐ前提の利用はできますか？"
+    ],
+    "answer": "大きな音を出す行為や、騒ぐことを前提としたご利用はご遠慮いただいています。\n通常の会話やお食事を伴うご滞在は、近隣や施設ルールへのご配慮を前提にご利用いただけます。\n具体的な利用目的や当日の過ごし方によって判断が必要な場合は、事前に運営へご相談ください。"
+  },
+  {
+    "faq_id": "luggage_and_delivery",
+    "query_topic_keys": [
+      "luggage_and_delivery",
+      "advance_luggage_delivery",
+      "事前配送",
+      "事前受取",
+      "荷物の事前配送",
+      "荷物預かり"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN+KB(HKN001GNSN-035)",
+    "merged_question_scope": [
+      "荷物の事前配送はできますか？"
+    ],
+    "answer": "荷物の事前配送や事前受取はご案内しておりません。\n無人運営のため、事前に荷物を郵送して送っておくことはできません。"
+  },
+  {
+    "faq_id": "emergency_contact",
+    "query_topic_keys": [
+      "emergency_contact",
+      "緊急連絡先",
+      "緊急時の連絡先",
+      "何かあった場合の連絡先",
+      "連絡先"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-016)",
+    "merged_question_scope": [
+      "何かあった場合の緊急連絡先はありますか？"
+    ],
+    "answer": "緊急時を含めた連絡先はございます。\n予約変更・予約確認・滞在中のお問い合わせは運営までメールでご連絡ください。\n連絡先は welcomeguests001@gmail.com です。"
+  },
+  {
+    "faq_id": "checkout_tasks",
+    "query_topic_keys": [
+      "checkout_tasks",
+      "checkout_cleaning",
+      "チェックアウト時の清掃",
+      "掃除は必要",
+      "片付けは必要"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-034)+KB(HKN001GNSN-037)",
+    "merged_question_scope": [
+      "チェックアウト時に清掃は必要ですか？"
+    ],
+    "answer": "チェックアウト時はゴミの分別が必要です。\nゴミは室内のごみ箱へ捨てていただけます。\n通常のご利用で特別な清掃作業は不要ですが、通常清掃を超える汚れが生じた場合は追加清掃費が発生することがあります。"
+  },
+  {
+    "faq_id": "garbage_rule",
+    "query_topic_keys": [
+      "garbage_rule",
+      "ゴミ分別",
+      "ごみ分別",
+      "燃えるゴミ",
+      "燃えないゴミ"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-034)",
+    "merged_question_scope": [
+      "ゴミの分別ルールはありますか？"
+    ],
+    "answer": "ゴミの分別は必要です。\n室内のごみ箱に分別して捨てていただけます。\nチェックアウト時のゴミも室内のごみ箱へ捨てて問題ありません。\n食べ残しやゴミは2種類に分別し、燃えるゴミにはペットボトル、燃えないゴミにはビン・カンを含みます。\nゴミ箱がいっぱいの場合は、いっぱいのゴミ袋の口を密閉してゴミ箱の横に置いてください。追加のゴミ袋はゴミ箱の底にあります。"
+  },
+  {
+    "faq_id": "filming_rule",
+    "query_topic_keys": [
+      "filming_rule",
+      "撮影利用",
+      "商用利用",
+      "ロケ",
+      "取材"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN+KB(HKN001GNSN-038)",
+    "merged_question_scope": [
+      "撮影利用はできますか？"
+    ],
+    "answer": "撮影・ロケ・取材などの商用利用は可能です。\n詳細条件は事前に運営までご相談ください。"
+  },
+  {
+    "faq_id": "access_general",
+    "query_topic_keys": [
+      "access_general",
+      "access",
+      "交通アクセス",
+      "アクセス方法",
+      "行き方"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB(HKN001GNSN-004-A)",
+    "merged_question_scope": [
+      "アクセス方法を教えてください。"
+    ],
+    "answer": "電車でお越しの場合、最寄り駅は小涌谷駅と強羅駅で、いずれも施設から約3.2km、車で約9分です。\nお車の場合は、小田原厚木道路の箱根口I.C.から施設まで約14km、車で約30分です。\nバスをご利用の場合は、箱根登山バス停「みどりの村入口」から徒歩約25分（約1.6km）です。"
+  },
+  {
+    "faq_id": "access_station",
+    "query_topic_keys": [
+      "access_station",
+      "最寄り駅",
+      "駅から",
+      "徒歩圏内",
+      "小涌谷駅",
+      "強羅駅"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB(HKN001GNSN-004-A)",
+    "merged_question_scope": [
+      "最寄り駅から徒歩圏内ですか？"
+    ],
+    "answer": "最寄り駅は小涌谷駅と強羅駅で、いずれも施設から約3.2kmです。\n徒歩圏内ではなく、駅からは車で約9分かかります。"
+  },
+  {
+    "faq_id": "access_car",
+    "query_topic_keys": [
+      "access_car",
+      "車で",
+      "最寄りのIC",
+      "インターチェンジ",
+      "箱根口IC",
+      "カーナビ"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged+KB(HKN001GNSN-004-A)",
+    "merged_question_scope": [
+      "車で現地まで行けますか？"
+    ],
+    "answer": "お車で問題なくお越しいただけます。\n小田原厚木道路の箱根口I.C.から施設までは約14km、車で約30分です。"
+  },
+  {
+    "faq_id": "access_bus",
+    "query_topic_keys": [
+      "access_bus",
+      "バス停",
+      "みどりの村入口",
+      "バスで"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-004-A)",
+    "merged_question_scope": [
+      "バス停からは徒歩何分ですか？"
+    ],
+    "answer": "バス停からは徒歩約25分です。\n最寄りのバス停は箱根登山バス停「みどりの村入口」で、施設までは約1.6kmです。"
+  },
+  {
+    "faq_id": "sauna",
+    "query_topic_keys": [
+      "sauna",
+      "サウナ",
+      "barrel_sauna"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "サウナはありますか？"
+    ],
+    "answer": "サウナはございます。\n1階にバレルサウナ、2階に温泉横サウナがございます。"
+  },
+  {
+    "faq_id": "bath",
+    "query_topic_keys": [
+      "bath",
+      "onsen",
+      "温泉",
+      "hot_spring_basic"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "温泉はありますか？"
+    ],
+    "answer": "温泉はございます。\n二ノ平温泉の源泉を利用しており、100%源泉です。\n1階と2階にそれぞれ浴室が1つずつあり、温泉は宿泊料金に含まれています。"
+  },
+  {
+    "faq_id": "hot_spring_usage",
+    "query_topic_keys": [
+      "hot_spring_usage",
+      "温泉利用",
+      "温泉の利用時間",
+      "温度調整",
+      "シャワー",
+      "同時利用人数"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-017)+KB(HKN001GNSN-012-A)",
+    "merged_question_scope": [
+      "温泉は24時間入れますか？"
+    ],
+    "answer": "温泉は1階と2階にそれぞれ浴室が1つずつあり、各浴室に浴槽が1つございます。\nお湯は給湯スイッチを入れてから出るまでに2〜3分ほどかかる場合があります。\n1階と2階で同時にお湯や水を多く使うと水停止の原因になるため、ご利用時はご注意ください。"
+  },
+  {
+    "faq_id": "bath_effects",
+    "query_topic_keys": [
+      "bath_effects",
+      "温泉効能",
+      "泉質効能",
+      "美肌効果"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-017)",
+    "merged_question_scope": [
+      "温泉の効能を教えてください。",
+      "温泉の泉質や効能は分かりますか？"
+    ],
+    "answer": "当施設の温泉は二ノ平温泉の源泉を利用しており、100%源泉です。\n美肌効果で知られる温泉で、湯の花が見られる場合があります。"
+  },
+  {
+    "faq_id": "bath_private",
+    "query_topic_keys": [
+      "bath_private",
+      "温泉プライベート",
+      "完全プライベート",
+      "宿泊者だけ",
+      "貸切風呂"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-001)+KB(HKN001GNSN-005)+KB(HKN001GNSN-017)",
+    "merged_question_scope": [
+      "温泉は完全プライベートで利用できますか？"
+    ],
+    "answer": "温泉はご宿泊のお客様のみでご利用いただけるプライベート利用です。\n当施設は一棟貸し宿泊施設で、温泉付きの浴室は1階と2階にそれぞれ1つずつございます。"
+  },
+  {
+    "faq_id": "sauna_usage",
+    "query_topic_keys": [
+      "sauna_usage",
+      "サウナの利用時間",
+      "水着",
+      "ロウリュ"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN+KB(HKN001GNSN-018)+KB(HKN001GNSN-020-C)",
+    "merged_question_scope": [
+      "サウナの利用時間を教えてください。"
+    ],
+    "answer": "夜間は屋外施設の利用に制限があり、21時以降は中庭サウナをご利用いただけません。\n一方で、バルコニーでのサウナや外気浴は21時以降もご利用いただけます。\nサウナのご利用時は水着の着用が必須で、水着はご持参いただく必要があります。\n1階のバレルサウナは6名までご利用いただけます。\n1階バレルサウナの隣にはジェットバスがございます。"
+  },
+  {
+    "faq_id": "jet_bath",
+    "query_topic_keys": [
+      "jet_bath",
+      "ジェットバス",
+      "ジェットバス有無",
+      "ジェットバス場所"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN+KB(HKN001GNSN-018)",
+    "merged_question_scope": [
+      "ジェットバスはありますか？"
+    ],
+    "answer": "ジェットバスはございます。\n1階のバレルサウナの隣にございます。"
+  },
+  {
+    "faq_id": "sauna_capacity",
+    "query_topic_keys": [
+      "sauna_capacity",
+      "サウナ定員",
+      "サウナ人数",
+      "サウナ何名"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN+KB(HKN001GNSN-018)",
+    "merged_question_scope": [
+      "サウナは何名くらい同時に入れますか？"
+    ],
+    "answer": "1階のバレルサウナは最大6名までご利用いただけます。\n2階には温泉横サウナもございます。"
+  },
+  {
+    "faq_id": "sauna_fee",
+    "query_topic_keys": [
+      "sauna_fee",
+      "サウナ料金",
+      "サウナ別途料金",
+      "サウナ利用料金"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-018)+KB(HKN001GNSN-037)",
+    "merged_question_scope": [
+      "サウナ利用に別途料金はかかりますか？"
+    ],
+    "answer": "サウナのご利用は宿泊料金に含まれており、別途料金はかかりません。"
+  },
+  {
+    "faq_id": "pet",
+    "query_topic_keys": [
+      "pet",
+      "pet_accompaniment",
+      "pet_stay"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "ペット同伴はできますか？"
+    ],
+    "answer": "ペット同伴でご宿泊いただけます。\n上限は5匹で、1匹あたり1泊2,000円です。\nご利用いただけるのは屋外・1階リビング・多目的室で、2階にはお入りいただけません。"
+  },
+  {
+    "faq_id": "fireworks",
+    "query_topic_keys": [
+      "fireworks",
+      "花火"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "花火はできますか？"
+    ],
+    "answer": "花火はご利用いただけません。"
+  },
+  {
+    "faq_id": "payment",
+    "query_topic_keys": [
+      "payment",
+      "支払い方法"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_New",
+    "merged_question_scope": [
+      "支払い方法は何がありますか？"
+    ],
+    "answer": "お支払いは原則クレジットカード決済です。\n銀行振込も対応可能ですので、ご希望の場合はメールか予約サイトのメッセージにてご連絡ください。\nメール：welcomeguests001@gmail.com"
+  },
+  {
+    "faq_id": "nearby",
+    "query_topic_keys": [
+      "nearby",
+      "local_info",
+      "コンビニ",
+      "スーパー",
+      "nearby_convenience_store",
+      "nearby_supermarket"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_merged",
+    "merged_question_scope": [
+      "周辺にスーパーはありますか？",
+      "周辺にコンビニはありますか？"
+    ],
+    "answer": "周辺にはコンビニやスーパーがございます。\nコンビニはファミリーマート 箱根小涌園ユネッサン店、ローソン 箱根二ノ平店、セブンイレブン 箱根小涌谷店、デイリーヤマザキ 箱根強羅店などがあり、いずれもお車で約8〜10分前後です。\nスーパーはエーコープ仙石原店があり、お車で約15〜20分です。\n周辺施設への徒歩移動は基本的に非推奨で、お車での移動をおすすめしています。"
+  },
+  {
+    "faq_id": "address",
+    "query_topic_keys": [
+      "address",
+      "facility_address",
+      "住所"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN_New",
+    "merged_question_scope": [
+      "住所を教えてください。"
+    ],
+    "answer": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415です。"
+  },
+  {
+    "faq_id": "board_game",
+    "query_topic_keys": [
+      "board_game",
+      "ボードゲーム"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "ボードゲームはありますか？"
+    ],
+    "answer": "ボードゲームはございます。\n1階リビングに各種ご用意しています。"
+  },
+  {
+    "faq_id": "multipurpose_room",
+    "query_topic_keys": [
+      "multipurpose_room",
+      "体育館"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "GNSN",
+    "merged_question_scope": [
+      "体育館はありますか？"
+    ],
+    "answer": "体育館という名称の設備はございません。\nただし、1階に多目的室があり、室内バスケットゴールや卓球台をご利用いただけます。"
+  },
+  {
+    "faq_id": "bbq_food",
+    "query_topic_keys": [
+      "bbq_food"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "GNSN.csv+KB(HKN001GNSN-008-A)",
+    "merged_question_scope": [
+      "BBQ用の食材は宿で用意してもらえますか？"
+    ],
+    "answer": "BBQ用の食材は宿での用意はなく、お客様ご自身でお持ち込みいただく形です。\n食器やカトラリー、調味料はご用意しております。"
+  },
+  {
+    "faq_id": "bbq_fee",
+    "query_topic_keys": [
+      "bbq_fee"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "GNSN.csv+KB(HKN001GNSN-008-A,HKN001GNSN-037)",
+    "merged_question_scope": [
+      "BBQコンロのレンタル料と、含まれるセット内容を教えてください。"
+    ],
+    "answer": "BBQグリル・コンロの利用は宿泊料金に含まれており、別途レンタル料はかかりません。\nガス式のグリル・コンロを備え付けており、炭や薪、ガスボンベなどの燃料も追加でご用意いただく必要はありません。"
+  },
+  {
+    "faq_id": "pet_fee",
+    "query_topic_keys": [
+      "pet_fee"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "GNSN.csv+KB(HKN001GNSN-014)",
+    "merged_question_scope": [
+      "ペットの宿泊料金はいくらですか？"
+    ],
+    "answer": "ペットの宿泊料金は1匹あたり1泊2,000円です。\n料金は泊数ごとに加算されます。"
+  },
+  {
+    "faq_id": "pet_amenities",
+    "query_topic_keys": [
+      "pet_amenities"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-014)",
+    "merged_question_scope": [
+      "ペット用のアメニティ（トイレシート・食器など）はありますか？"
+    ],
+    "answer": "ペット用のアメニティはございます。\nペットサークル、フードボウル、水用ボウル、トイレシート、汚物処理袋、ゴミ箱、ペット用タオル、ペット用ホットカーペット、除菌スプレーがございます。"
+  },
+  {
+    "faq_id": "pet_food",
+    "query_topic_keys": [
+      "pet_food"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "KB(HKN001GNSN-014)",
+    "merged_question_scope": [
+      "犬用のフードボウルや水飲みボウルは持参が必要ですか？"
+    ],
+    "answer": "犬用のフードボウルと水用ボウルは施設でご用意していますので、持参は必須ではありません。"
+  },
+  {
+    "faq_id": "kitchen_capacity",
+    "query_topic_keys": [
+      "kitchen_capacity"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "derived_modifier_ok",
+    "source_priority": "GNSN.csv+GNSN_merged.csv+KB(HKN001GNSN-011)",
+    "merged_question_scope": [
+      "食器やカトラリーは最大何名分用意されていますか？"
+    ],
+    "answer": "食器やカトラリーは20名分ご用意しています。\n子ども用の食器・カトラリーは4セットございます。"
+  },
+  {
+    "faq_id": "sleepwear",
+    "query_topic_keys": [
+      "sleepwear"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-020-D)",
+    "merged_question_scope": [
+      "パジャマや浴衣の用意はありますか？"
+    ],
+    "answer": "パジャマや浴衣、部屋着のご用意はございません。"
+  },
+  {
+    "faq_id": "whole_building_private",
+    "query_topic_keys": [
+      "whole_building_private"
+    ],
+    "governing_source_type": "facility_rule",
+    "domain_relevance": "facility_core",
+    "conditional_mode": "normal",
+    "alignment_status": "direct_heuristic_ok",
+    "source_priority": "KB(HKN001GNSN-001)",
+    "merged_question_scope": [
+      "建物全体を完全にプライベートで利用できますか？"
+    ],
+    "answer": "建物全体をプライベートにご利用いただけます。\n当施設は一棟貸しの宿泊施設で、ご予約いただいたお客様のみで建物全体をご利用いただけます。"
+  }
+]

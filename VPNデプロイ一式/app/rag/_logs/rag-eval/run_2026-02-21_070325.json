@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-02-20T22:03:25.358Z",
+  "facility": "HKN001GNSN",
+  "facility_id": "HKN001GNSN",
+  "top_k": 5,
+  "index_path": "rag/index/HKN001GNSN.index.json",
+  "index_path_abs": "/Users/keigokawashima/Desktop/Cursor/作業用/チャットbot/自前UI/rag/index/HKN001GNSN.index.json",
+  "index_sha256": "efbfbf5ae4fdf808c10be90543dc2337c502c8ed18430fa9f8623f921321ccaf",
+  "eval_path": "rag/_logs/rag-eval/eval_snapshot_2026-02-21_070325.json",
+  "eval_path_abs": "/Users/keigokawashima/Desktop/Cursor/作業用/チャットbot/自前UI/rag/_logs/rag-eval/eval_snapshot_2026-02-21_070325.json",
+  "eval_sha256": "a1c482c36b8b02b47eaa59c86adbc184e7af2e79368b0c623dd3f6e729b995bf",
+  "eval_result_path": "/tmp/rag_eval_result.json",
+  "kb_version": "mtime:2026-02-18T15:37:46.381Z|sha256:efbfbf5ae4fd|records:22",
+  "retrieval_params": {
+    "topK": 5,
+    "vec_threshold": "",
+    "rerank": true
+  },
+  "model": {
+    "embedding": "",
+    "answer": ""
+  },
+  "summary": {
+    "count": 26,
+    "avg_score": 88.85,
+    "min_score": 80,
+    "citation_hit_rate": 100
+  },
+  "observations": {
+    "eval_json_shape": "object(results+summary)",
+    "result_count": 26,
+    "unique_used_chunks": 20,
+    "missing_chunks_in_index": [],
+    "min_score_case": {
+      "id": "q015_amenities",
+      "score": 80,
+      "citations": [
+        "HKN001GNSN-011",
+        "HKN001GNSN-013",
+        "HKN001GNSN-010"
+      ]
+    },
+    "q025_fee_policy": {
+      "score": 80,
+      "citations": [
+        "HKN001GNSN-003"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        }
+      ],
+      "errors": [],
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 0,
+        "must_include_hit": 0,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 80
+      }
+    },
+    "eval_snapshot_note": "eval input was copied into rag/_logs/rag-eval to avoid /tmp loss"
+  }
+}

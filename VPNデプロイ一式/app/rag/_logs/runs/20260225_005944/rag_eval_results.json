@@ -1,0 +1,2222 @@
+{
+  "5": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 2,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.260725,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.721095,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.676537,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.488249,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.377046,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 4,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 1.408287,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-012",
+            "score": 0.478042,
+            "title": "キッチン設備",
+            "section": "amenities",
+            "text_head": "キッチン・自炊設備が充実している。冷蔵庫、冷凍庫、電子レンジ、炊飯器、電気ポット、コンロ、鍋、フライパンなど基本的な調理器具が揃っている。食器・カトラリーは20"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.457791,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.314661,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.204598,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.4294,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.494303,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.487404,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.363944,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.356494,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 1.21866,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.365913,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.337257,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.311701,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.280918,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.777634,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.238223,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.198511,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.19173,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.185123,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.726582,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.363972,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.273006,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.26489,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.26391,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 5,
+        "hits": []
+      }
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか 車で行けますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.520147,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.207997,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.206026,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.179291,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.178289,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.239066,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.224118,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.216608,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.19846,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.185047,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 5,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.308947,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.302247,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-019",
+            "score": 0.274886,
+            "title": "2階の設備まとめ",
+            "section": "floor_2f",
+            "text_head": "2階の設備と特徴。3LDK（洋室2、和室1）で寝具は計12名分。浴室・温泉は2階に設置されており、二ノ平温泉の源泉100％にそのまま入浴できる。湯船から別荘地頂"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.27237,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.249991,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          }
+        ]
+      }
+    }
+  ],
+  "8": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 2,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.260725,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.721095,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.676537,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.488249,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.377046,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.346316,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.323322,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.299188,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 3,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 1.408287,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-012",
+            "score": 0.478042,
+            "title": "キッチン設備",
+            "section": "amenities",
+            "text_head": "キッチン・自炊設備が充実している。冷蔵庫、冷凍庫、電子レンジ、炊飯器、電気ポット、コンロ、鍋、フライパンなど基本的な調理器具が揃っている。食器・カトラリーは20"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.457791,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.314661,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.204598,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.201321,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.195182,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.192899,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.4294,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.494303,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.487404,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.363944,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.356494,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.253531,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.247865,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.199684,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 1.21866,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.365913,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.337257,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.311701,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.280918,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.274224,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-005",
+            "score": 0.268427,
+            "title": "間取り・部屋構成",
+            "section": "rooms",
+            "text_head": "建物は鉄筋コンクリート造の2階建て。1階は3LDK（洋室1、和室2）＋多目的室で計8名分の寝具。2階は3LDK（洋室2、和室1）で計12名分の寝具。合計で洋室3"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.249973,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.777634,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.238223,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.198511,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.19173,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.185123,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.184731,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.172062,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 0.169664,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.726582,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.363972,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.273006,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.26489,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.26391,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.259969,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.245961,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.233886,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 8,
+        "hits": []
+      }
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか 車で行けますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.520147,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.207997,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.206026,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.179291,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.178289,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.166704,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.162436,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.156809,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.239066,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.224118,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.216608,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.19846,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.185047,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.174931,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.167175,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.165497,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 8,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.308947,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.302247,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-019",
+            "score": 0.274886,
+            "title": "2階の設備まとめ",
+            "section": "floor_2f",
+            "text_head": "2階の設備と特徴。3LDK（洋室2、和室1）で寝具は計12名分。浴室・温泉は2階に設置されており、二ノ平温泉の源泉100％にそのまま入浴できる。湯船から別荘地頂"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.27237,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.249991,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-005",
+            "score": 0.239916,
+            "title": "間取り・部屋構成",
+            "section": "rooms",
+            "text_head": "建物は鉄筋コンクリート造の2階建て。1階は3LDK（洋室1、和室2）＋多目的室で計8名分の寝具。2階は3LDK（洋室2、和室1）で計12名分の寝具。合計で洋室3"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.237201,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-012",
+            "score": 0.229944,
+            "title": "キッチン設備",
+            "section": "amenities",
+            "text_head": "キッチン・自炊設備が充実している。冷蔵庫、冷凍庫、電子レンジ、炊飯器、電気ポット、コンロ、鍋、フライパンなど基本的な調理器具が揃っている。食器・カトラリーは20"
+          }
+        ]
+      }
+    }
+  ],
+  "12": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 2,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.260725,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.721095,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.676537,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.488249,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.377046,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.346316,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.323322,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.299188,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.265072,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.251346,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.243706,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.235269,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 3,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 1.408287,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-012",
+            "score": 0.478042,
+            "title": "キッチン設備",
+            "section": "amenities",
+            "text_head": "キッチン・自炊設備が充実している。冷蔵庫、冷凍庫、電子レンジ、炊飯器、電気ポット、コンロ、鍋、フライパンなど基本的な調理器具が揃っている。食器・カトラリーは20"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.457791,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.314661,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.204598,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.201321,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.195182,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.192899,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-009",
+            "score": 0.187015,
+            "title": "レクリエーション・娯楽",
+            "section": "features",
+            "text_head": "室内にバスケットゴールと卓球台があり、1階の多目的室で利用可能。プロジェクターは1階寝室と2階リビングの2箇所に設置されている。Netflix・Amazon P"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.182289,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-021",
+            "score": 0.177777,
+            "title": "子連れ・ファミリー・大人数・研修向け",
+            "section": "family_group",
+            "text_head": "子連れ・ファミリー利用に関する情報。子供用食器4セットあり。多目的室に室内バスケットゴール・卓球台があり、プロジェクターで動画視聴も可能。建物は鉄筋コンクリート"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.173305,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 1.4294,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.494303,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.487404,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.363944,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.356494,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.253531,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.247865,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.199684,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.171806,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.170295,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.168054,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.165764,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 1.21866,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.365913,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.337257,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.311701,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.280918,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.274224,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-005",
+            "score": 0.268427,
+            "title": "間取り・部屋構成",
+            "section": "rooms",
+            "text_head": "建物は鉄筋コンクリート造の2階建て。1階は3LDK（洋室1、和室2）＋多目的室で計8名分の寝具。2階は3LDK（洋室2、和室1）で計12名分の寝具。合計で洋室3"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.249973,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.247908,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.244675,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-021",
+            "score": 0.243561,
+            "title": "子連れ・ファミリー・大人数・研修向け",
+            "section": "family_group",
+            "text_head": "子連れ・ファミリー利用に関する情報。子供用食器4セットあり。多目的室に室内バスケットゴール・卓球台があり、プロジェクターで動画視聴も可能。建物は鉄筋コンクリート"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.235831,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "clarification",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.777634,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.238223,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.198511,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.19173,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.185123,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.184731,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.172062,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 0.169664,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.163561,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-021",
+            "score": 0.157468,
+            "title": "子連れ・ファミリー・大人数・研修向け",
+            "section": "family_group",
+            "text_head": "子連れ・ファミリー利用に関する情報。子供用食器4セットあり。多目的室に室内バスケットゴール・卓球台があり、プロジェクターで動画視聴も可能。建物は鉄筋コンクリート"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.143479,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.135435,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.726582,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.363972,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.273006,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.26489,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.26391,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.259969,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-022",
+            "score": 0.245961,
+            "title": "予約してからチェックインまでの流れ",
+            "section": "booking_flow",
+            "text_head": "予約後から宿泊当日までのステップ・段取りは以下の通り。 ①予約：予約カレンダー（https://beds24.com/booking2.php?propid=1"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.233886,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.216072,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.214511,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-009",
+            "score": 0.209857,
+            "title": "レクリエーション・娯楽",
+            "section": "features",
+            "text_head": "室内にバスケットゴールと卓球台があり、1階の多目的室で利用可能。プロジェクターは1階寝室と2階リビングの2箇所に設置されている。Netflix・Amazon P"
+          },
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 0.204234,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          }
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "citations_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 12,
+        "hits": []
+      }
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか 車で行けますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.520147,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.207997,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.206026,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.179291,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.178289,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.166704,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.162436,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.156809,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.127489,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-008",
+            "score": 0.126262,
+            "title": "BBQ",
+            "section": "features",
+            "text_head": "BBQ・バーベキューは1階ウッドデッキと2階バルコニーの2箇所で利用可能。いずれも屋外での利用となる。BBQグリルはキッチン設備に含まれており、追加のレンタルや"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.123309,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          },
+          {
+            "chunk_id": "HKN001GNSN-009",
+            "score": 0.123304,
+            "title": "レクリエーション・娯楽",
+            "section": "features",
+            "text_head": "室内にバスケットゴールと卓球台があり、1階の多目的室で利用可能。プロジェクターは1階寝室と2階リビングの2箇所に設置されている。Netflix・Amazon P"
+          }
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-004",
+            "score": 0.239066,
+            "title": "アクセス・所在地・駐車場",
+            "section": "access",
+            "text_head": "住所は〒250-0407 神奈川県足柄下郡箱根町二ノ平1297-415。行き方・交通手段は以下の通り。 最寄駅は小涌谷駅・強羅駅（各約3.2km、車で約9分）。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-014",
+            "score": 0.224118,
+            "title": "ペット同伴",
+            "section": "pets",
+            "text_head": "ペット同伴は可能。上限は5匹まで、料金は1匹あたり2,000円／泊。ペット立入可能エリアは屋外、1階リビング、多目的室に限定（2階は立入不可）。ペット備品として"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.216608,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.19846,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.185047,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-015",
+            "score": 0.174931,
+            "title": "宿泊ルール・制限",
+            "section": "stay_rules",
+            "text_head": "室内は全面禁煙。喫煙・タバコは玄関外に設置された灰皿のある場所でのみ可能となっている。宿泊の年齢制限として、高校生のみ・大学生のみでの宿泊は認められていない。必"
+          },
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.167175,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-011",
+            "score": 0.165497,
+            "title": "アメニティ",
+            "section": "amenities",
+            "text_head": "バス・洗面アメニティとして、シャンプー、コンディショナー、ボディソープ、洗顔クリーム、化粧水、乳液、フェイスパックが用意されている。ドライヤー、ヘアアイロン、歯"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.161812,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-016",
+            "score": 0.156971,
+            "title": "連絡先・問い合わせ",
+            "section": "contact",
+            "text_head": "お問い合わせ・ご質問はメール（welcomeguests001@gmail.com）で受け付けている。予約内容の変更・確認、アーリーチェックインの相談、ペットに"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.140486,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-002",
+            "score": 0.134552,
+            "title": "チェックイン・チェックアウト",
+            "section": "stay_rules",
+            "text_head": "チェックインは16:00、チェックアウトは翌10:00。チェックイン方法はセルフチェックインで、暗証番号は宿泊前日に通知される。到着後は暗証番号を入力して入館す"
+          }
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "citations_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 12,
+        "hits": [
+          {
+            "chunk_id": "HKN001GNSN-017",
+            "score": 0.308947,
+            "title": "温泉・サウナ・浴室",
+            "section": "onsen_sauna",
+            "text_head": "お風呂まわりの全体像。温泉は二ノ平温泉の100％源泉で利用可能。湯の花が出ることがある。浴室は2階に設置されており、温泉にそのまま入浴できる。2階の湯船から別荘"
+          },
+          {
+            "chunk_id": "HKN001GNSN-018",
+            "score": 0.302247,
+            "title": "1階の設備まとめ",
+            "section": "floor_1f",
+            "text_head": "1階の設備と動線まとめ。部屋は3LDK（洋室1、和室2）＋多目的室で寝具は計8名分。水回りはトイレ2箇所のみで、浴室・温泉は2階にあり1階に浴室はない。サウナ後"
+          },
+          {
+            "chunk_id": "HKN001GNSN-019",
+            "score": 0.274886,
+            "title": "2階の設備まとめ",
+            "section": "floor_2f",
+            "text_head": "2階の設備と特徴。3LDK（洋室2、和室1）で寝具は計12名分。浴室・温泉は2階に設置されており、二ノ平温泉の源泉100％にそのまま入浴できる。湯船から別荘地頂"
+          },
+          {
+            "chunk_id": "HKN001GNSN-001",
+            "score": 0.27237,
+            "title": "施設概要",
+            "section": "basic_info",
+            "text_head": "Noël HAKONE GENSEN（ノエル箱根源泉）は、箱根・二ノ平の別荘地頂上に位置する一棟貸し宿泊施設です。定員は20名。眺望に優れた静かな環境と、温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-013",
+            "score": 0.249991,
+            "title": "洗濯・トイレ・その他設備",
+            "section": "amenities",
+            "text_head": "洗濯乾燥機が設置されており、連泊時はセルフで利用可能。洗剤の備え付けの有無は要確認のため持参を推奨。トイレは1階に2箇所、2階に1箇所の計3箇所設置されている。"
+          },
+          {
+            "chunk_id": "HKN001GNSN-005",
+            "score": 0.239916,
+            "title": "間取り・部屋構成",
+            "section": "rooms",
+            "text_head": "建物は鉄筋コンクリート造の2階建て。1階は3LDK（洋室1、和室2）＋多目的室で計8名分の寝具。2階は3LDK（洋室2、和室1）で計12名分の寝具。合計で洋室3"
+          },
+          {
+            "chunk_id": "HKN001GNSN-007",
+            "score": 0.237201,
+            "title": "眺望・ロケーション",
+            "section": "features",
+            "text_head": "別荘地の頂上に位置しており、眺望・見晴らしに優れた立地。リビング・温泉・バルコニーから景色を楽しめる。眺望を重視する場合は2階がおすすめで、2階リビング・温泉・"
+          },
+          {
+            "chunk_id": "HKN001GNSN-012",
+            "score": 0.229944,
+            "title": "キッチン設備",
+            "section": "amenities",
+            "text_head": "キッチン・自炊設備が充実している。冷蔵庫、冷凍庫、電子レンジ、炊飯器、電気ポット、コンロ、鍋、フライパンなど基本的な調理器具が揃っている。食器・カトラリーは20"
+          },
+          {
+            "chunk_id": "HKN001GNSN-006",
+            "score": 0.213664,
+            "title": "寝室・寝具",
+            "section": "rooms",
+            "text_head": "寝具構成は以下の通りです。【1階】和室A：シングル布団×3（西川）、和室B：シングル布団×3（西川）、洋室A：セミダブルベッド×2（コアラマットレス）。【2階】"
+          },
+          {
+            "chunk_id": "HKN001GNSN-020",
+            "score": 0.210528,
+            "title": "禁止事項・制限・注意事項",
+            "section": "rules_restrictions",
+            "text_head": "【禁止（絶対NG）】 室内での喫煙・タバコは禁止。高校生のみ・大学生のみでの宿泊は不可（未成年だけの利用は認めていない）。 【制限（条件付きOK）】 ペットは同"
+          },
+          {
+            "chunk_id": "HKN001GNSN-010",
+            "score": 0.206993,
+            "title": "Wi-Fi・通信環境",
+            "section": "amenities",
+            "text_head": "Wi-Fi（ワイファイ・無線LAN）は無料で利用可能。50台以上の端末が同時接続できるため、大人数のグループ旅行や企業研修・リモートワーク・ワーケーションでも通"
+          },
+          {
+            "chunk_id": "HKN001GNSN-003",
+            "score": 0.19983,
+            "title": "予約・支払い・キャンセル",
+            "section": "booking",
+            "text_head": "宿泊料金は時期・日程により変動。最新の値段と空き状況は予約カレンダー（https://beds24.com/booking2.php?propid=193558"
+          }
+        ]
+      }
+    }
+  ]
+}

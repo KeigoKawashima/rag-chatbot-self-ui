@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Document Review</title>
+    <link rel="stylesheet" href="../styles.css?v=20260404b">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">FAQ Document</p>
+                    <h1 id="page-title">FAQ document review</h1>
+                    <p class="header-copy">文面不足かどうかを見極め、considering issue から operator へ流します。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-document" data-section="faq" data-page="document"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="considering_issue">considering</button>
+                        <button type="button" class="tab-btn" data-filter="sent_to_operator">operator 待ち</button>
+                        <button type="button" class="tab-btn" data-filter="operator_submitted">apply 待ち</button>
+                        <button type="button" class="tab-btn" data-filter="all">全件</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="detail-card" class="detail-panel" hidden>
+                    <h2 id="proposal-id" class="question-topic"></h2>
+                    <p id="query-text" class="question-body"></p>
+                    <dl class="meta-list">
+                        <div><dt>現時点での回答</dt><dd id="current-answer"></dd></div>
+                        <div><dt>実際に選ばれた FAQ</dt><dd id="actual-selected-faq"></dd></div>
+                        <div><dt>target faq</dt><dd id="target-faq-id"></dd></div>
+                        <div><dt>target の決め方</dt><dd id="target-resolution"></dd></div>
+                        <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                        <div><dt>problem statement</dt><dd id="problem-statement"></dd></div>
+                        <div><dt>同テーマ FAQ 一覧</dt><dd id="faq-family"></dd></div>
+                    </dl>
+                    <div class="actions">
+                        <a id="consider-link" class="primary card-link" href="./considering_issue/">considering issue</a>
+                        <a id="apply-link" class="secondary card-link" href="./apply/">document apply</a>
+                        <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                        <a class="ghost pill-link" href="../">戻る</a>
+                    </div>
+                </section>
+
+                <section id="empty-card" class="detail-panel" hidden>
+                    <h2>案件がありません</h2>
+                    <p class="helper-text">現在表示できる document 案件はありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_DOCUMENT__ = {
+            apiBase: '../../../api/admin/faq/document',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js"></script>
+    <script type="module" src="../../header-nav.js"></script>
+    <script type="module" src="main.js?v=20260329a"></script>
+</body>
+</html>

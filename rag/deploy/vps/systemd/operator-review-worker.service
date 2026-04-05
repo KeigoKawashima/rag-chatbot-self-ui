@@ -1,0 +1,22 @@
+[Unit]
+Description=Operator Review batch worker for rag.dreseo.com
+After=network.target rag-api.service
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/rag-app
+EnvironmentFile=/etc/rag/rag.env
+Environment=HOME=/opt/rag-app/scripts/_codex
+Environment=CODEX_HOME=/opt/rag-app/scripts/_codex
+Environment=XDG_CONFIG_HOME=/opt/rag-app/scripts/_codex
+Environment=XDG_CACHE_HOME=/opt/rag-app/scripts/_codex/cache
+Environment=XDG_STATE_HOME=/opt/rag-app/scripts/_codex/state
+Environment=TMPDIR=/var/tmp
+ExecStart=/usr/bin/env node rag/server/operatorReviewBatchWorker.js
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/rag-app/scripts/_logs /opt/rag-app/scripts/_codex /opt/rag-app/rag/data/processed /opt/rag-app/rag/index /var/tmp

@@ -1,0 +1,6 @@
+{
+  "test_queries_file": "rag/eval/queries.jsonl",
+  "test_queries_sha256": "f0ba6228bf8c8b6dd49f1ab8fdd4ba4fed199c756369c9d38e3aa1b7e9acb918",
+  "lockfile_sha256": "6646f6420869a90782bc1ab2a0fc62a41bd7747cfdc74fc470d99f3dc55bf085",
+  "run_tests_sha256": "8dba3d264b22b18da7c3417e3111f788f0495c8f865506a2f452e43adff1e726"
+}

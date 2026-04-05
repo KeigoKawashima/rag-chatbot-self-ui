@@ -1,0 +1,291 @@
+{
+  "results": [
+    {
+      "id": "checkin_direct",
+      "query": "チェックインは何時ですか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkin"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkin",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "checkin_early_direct",
+      "query": "アーリーチェックインはできますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkin_early"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkin_early",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "checkout_direct",
+      "query": "チェックアウトは何時ですか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkout"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkout",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "checkout_late_direct",
+      "query": "レイトチェックアウトはできますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkout_late"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "checkout_late",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "receipt_direct",
+      "query": "領収書は発行できますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "receipt"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "receipt",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "wifi_direct",
+      "query": "Wi-Fiはありますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "wifi"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "wifi",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "kitchen_direct",
+      "query": "キッチンは使えますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "kitchen"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "kitchen",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "id_card_direct",
+      "query": "本人確認書類の提出は必要ですか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "id_card_requirement"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "id_card_requirement",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "smoke_direct",
+      "query": "喫煙できますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "smoking_rule"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "smoking_rule",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "laundry_direct",
+      "query": "洗濯機はありますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "laundry"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "laundry",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "cancel_direct",
+      "query": "キャンセルポリシーを教えてください",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "cancel_policy"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "cancel_policy",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "projector_direct",
+      "query": "プロジェクターはありますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "projector"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "projector",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "taxi_direct",
+      "query": "タクシーは呼べますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "transport_taxi"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "transport_taxi",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "bbq_direct",
+      "query": "BBQはできますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq",
+        "conditional_blocked": false,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "bbq_rain_direct",
+      "query": "雨の日でもBBQはできますか？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq_rain"
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq_rain",
+        "conditional_blocked": true,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "pool_unrelated",
+      "query": "プールはありますか？",
+      "expected": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": ""
+      },
+      "actual": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": "",
+        "conditional_blocked": false,
+        "route": "miss_or_blocked_to_tier2"
+      },
+      "pass": true
+    },
+    {
+      "id": "conditional_followup_blocked",
+      "query": "雨の日は？",
+      "expected": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq_rain",
+        "conditional_blocked": true
+      },
+      "actual": {
+        "fallback_path": "faq_tier1_selector_1",
+        "selected_faq_id": "bbq_rain",
+        "conditional_blocked": true,
+        "route": "selector_1"
+      },
+      "pass": true
+    },
+    {
+      "id": "personal_context_blocked",
+      "query": "妊娠中ですがサウナに入れますか？",
+      "expected": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": "",
+        "conditional_blocked": true
+      },
+      "actual": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": "sauna",
+        "conditional_blocked": true,
+        "route": "miss_or_blocked_to_tier2"
+      },
+      "pass": false
+    },
+    {
+      "id": "related_but_not_selector1",
+      "query": "送迎サービスはありますか？",
+      "expected": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": ""
+      },
+      "actual": {
+        "fallback_path": "isolated_mainline",
+        "selected_faq_id": "",
+        "conditional_blocked": false,
+        "route": "miss_or_blocked_to_tier2"
+      },
+      "pass": true
+    }
+  ]
+}

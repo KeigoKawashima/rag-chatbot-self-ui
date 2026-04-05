@@ -1,0 +1,4 @@
+{
+  "availability_check:payment_method": "payment",
+  "procedure_check:cancellation_policy": "cancel"
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Operator Chat v3</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts: Noto Sans JP for clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Chat Icon (Floating Action Button) -->
+    <button id="chat-fab" class="chat-fab" aria-label="チャットを開く">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <!-- Main Chat Container -->
+    <div class="chat-container" id="chat-container">
+        <!-- Header: Minimalist & White -->
+        <header class="chat-header">
+            <div class="header-content">
+                <h1 class="chat-title">AIオペレーター</h1>
+                <span class="status-indicator"></span>
+            </div>
+            <button id="close-chat-btn" class="close-btn" aria-label="閉じる">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </header>
+
+        <!-- Chat Log Area -->
+        <div id="chat-log" class="chat-log">
+            <!-- Welcome Message -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    こんにちは、Noël HAKONE GENSENのAIオペレーターです。<br>
+                    静寂な森に佇む、プライベートな空間で心安らぐひとときを。<br>
+                    ご滞在に関するご質問にお答えします。
+                </div>
+                <span class="message-time">Just now</span>
+            </div>
+        </div>
+
+        <!-- Quick Actions (FAQ) Area -->
+        <div class="quick-actions-section">
+            <div class="section-header">
+                <span class="section-title">よくあるご質問</span>
+                <button id="toggle-faq-btn" class="toggle-btn" aria-label="縮小する">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6" />
+                    </svg>
+                </button>
+            </div>
+            <div class="faq-grid" id="faq-grid">
+                <button class="faq-chip" data-label="チェックインについて">チェックイン/アウト</button>
+                <button class="faq-chip" data-label="アーリーチェックイン">アーリーチェックイン</button>
+                <button class="faq-chip" data-label="アメニティ">アメニティ・設備</button>
+                <button class="faq-chip" data-label="アクセス">アクセス・駐車場</button>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="メッセージを入力..." autocomplete="off">
+            <button id="send-btn" class="send-btn" disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>

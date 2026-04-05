@@ -1,0 +1,37 @@
+section	key	status_or_count	details	source
+live_backlog	admin_review_total	16	HKN001GNSN admin/review backlog total	scripts/_logs/operator_review/HKN001GNSN.admin-triage.json
+live_backlog	admin_review_pending	11	pending_review count	scripts/_logs/operator_review/HKN001GNSN.execution.json
+live_backlog	admin_review_considering_issue	4	considering_issue count	scripts/_logs/operator_review/HKN001GNSN.execution.json
+live_backlog	operator_review_awaiting	1	awaiting_operator_review count	scripts/_logs/operator_review/HKN001GNSN.execution.json
+historical_corpus	operator_answer_total	33	legacy operator-review answers remapped	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_corpus	operator_topic_total	30	unique topics in remap	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	眺望・景観	4	793a2498eb2d,d54117690f26,72c8f347f54b,0749cf55fe83	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	BBQ雨天・夜間	1	44b3e335df61	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	Wi-Fi品質	1	84e6c884fc89	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	アーリーチェックイン条件	1	c729c7453cc0	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	キッチン詳細	1	30f84ba0555a	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	ゴミ分別	1	49bc4f41a51f	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	ジェットバス	1	23f52d255117	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	タクシー詳細	1	3a63b1aa00ba	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	フードデリバリー	1	134966ca8c25	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	ペット同伴条件	1	c7bd9a8a4df3	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	温泉特徴と運用	1	0687ae6b47fd	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	家電備品の個数・場所	1	21fe6fd12186	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	外部温浴施設	1	580c1242f4a7	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	間取り・部屋配置	1	a82c237ef704	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	研修設備	1	2b53e9256aa3	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	娯楽設備の具体内容	1	561bb4103a2e	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	周辺スーパー・コンビニ	1	8cf3a5a8a382	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	宿泊者情報提出	1	020364a4dfc2	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	宿泊人数変更	1	66312a4e65d6	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	商用利用・撮影用途	1	efef1496b8b8	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	寝室・寝具構成	1	9e0e98de9fe6	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	多目的室	1	26899c4efb4f	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	滞在中清掃・タオル交換	1	799600de13bf	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	大型車駐車	1	4a22cf9e59e8	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	追加費用の概則	1	5f6dcf19d41d	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	冬季道路凍結	1	85a22c6cdd1a	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	動画サービス	1	a8e8f27b6c0c	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	夜間利用制限	1	4f67e79e9abb	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	予約変更	1	dceb8cbd6c28	rag/docs/operator_review_answer_remap/HKN001GNSN.json
+historical_topic	浴室詳細	1	2e565cb19765	rag/docs/operator_review_answer_remap/HKN001GNSN.json

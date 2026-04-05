@@ -1,0 +1,831 @@
+{
+  "results": [
+    {
+      "id": "q001_checkin_time",
+      "query": "チェックインとチェックアウトの時間は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-002",
+          "source_chunk_id": "HKN001-002",
+          "title": "チェックイン・チェックアウト",
+          "section": "stay_rules"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q002_checkin_method",
+      "query": "入館方法は？暗証番号はいつ届く？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-002",
+        "HKN001GNSN-022"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-002",
+          "source_chunk_id": "HKN001-002",
+          "title": "チェックイン・チェックアウト",
+          "section": "stay_rules"
+        },
+        {
+          "chunk_id": "HKN001GNSN-022",
+          "source_chunk_id": "HKN001-NEW-I",
+          "title": "予約してからチェックインまでの流れ",
+          "section": "booking_flow"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q003_early_late",
+      "query": "アーリーチェックインやレイトチェックアウトはできますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-002",
+        "HKN001GNSN-020"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-002",
+          "source_chunk_id": "HKN001-002",
+          "title": "チェックイン・チェックアウト",
+          "section": "stay_rules"
+        },
+        {
+          "chunk_id": "HKN001GNSN-020",
+          "source_chunk_id": "HKN001-NEW-G",
+          "title": "禁止事項・制限・注意事項",
+          "section": "rules_restrictions"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q004_coupon",
+      "query": "クーポンgensen10は使えますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-003"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q005_booking_url",
+      "query": "予約はどこからできますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-003"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q006_cancel_policy",
+      "query": "キャンセル料の条件を教えて",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-003"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q007_address",
+      "query": "住所を教えてください",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-004",
+          "source_chunk_id": "HKN001-006R",
+          "title": "アクセス・所在地・駐車場",
+          "section": "access"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q008_parking",
+      "query": "駐車場は何台停められますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-004",
+          "source_chunk_id": "HKN001-006R",
+          "title": "アクセス・所在地・駐車場",
+          "section": "access"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q009_access_station",
+      "query": "最寄り駅と所要時間は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-004",
+          "source_chunk_id": "HKN001-006R",
+          "title": "アクセス・所在地・駐車場",
+          "section": "access"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q010_room_layout",
+      "query": "間取りは？1階と2階の構成を知りたい",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-018",
+        "HKN001GNSN-005",
+        "HKN001GNSN-019"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-018",
+          "source_chunk_id": "HKN001-NEW-E",
+          "title": "1階の設備まとめ",
+          "section": "floor_1f"
+        },
+        {
+          "chunk_id": "HKN001GNSN-005",
+          "source_chunk_id": "HKN001-008",
+          "title": "間取り・部屋構成",
+          "section": "rooms"
+        },
+        {
+          "chunk_id": "HKN001GNSN-019",
+          "source_chunk_id": "HKN001-NEW-F",
+          "title": "2階の設備まとめ",
+          "section": "floor_2f"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q011_bedding",
+      "query": "寝具の内訳は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-006"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-006",
+          "source_chunk_id": "HKN001-009",
+          "title": "寝室・寝具",
+          "section": "rooms"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q012_view",
+      "query": "景色は良いですか？どの階がおすすめ？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-007"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-007",
+          "source_chunk_id": "HKN001-012",
+          "title": "眺望・ロケーション",
+          "section": "features"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q013_bbq",
+      "query": "BBQはできますか？場所は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-008"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-008",
+          "source_chunk_id": "HKN001-013",
+          "title": "BBQ",
+          "section": "features"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q014_wifi",
+      "query": "Wi-Fiは使えますか？同時接続台数は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-010",
+        "HKN001GNSN-021"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-010",
+          "source_chunk_id": "HKN001-015",
+          "title": "Wi-Fi・通信環境",
+          "section": "amenities"
+        },
+        {
+          "chunk_id": "HKN001GNSN-021",
+          "source_chunk_id": "HKN001-NEW-H",
+          "title": "子連れ・ファミリー・大人数・研修向け",
+          "section": "family_group"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q015_amenities",
+      "query": "アメニティは何がありますか？",
+      "score": 80,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 0,
+        "must_include_hit": 0,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 80
+      },
+      "citations": [
+        "HKN001GNSN-011",
+        "HKN001GNSN-013",
+        "HKN001GNSN-010"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-011",
+          "source_chunk_id": "HKN001-016",
+          "title": "アメニティ",
+          "section": "amenities"
+        },
+        {
+          "chunk_id": "HKN001GNSN-013",
+          "source_chunk_id": "HKN001-018",
+          "title": "洗濯・トイレ・その他設備",
+          "section": "amenities"
+        },
+        {
+          "chunk_id": "HKN001GNSN-010",
+          "source_chunk_id": "HKN001-015",
+          "title": "Wi-Fi・通信環境",
+          "section": "amenities"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q016_kitchen",
+      "query": "キッチン設備と調味料はありますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 3,
+        "must_include_total": 3,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-012",
+        "HKN001GNSN-008"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-012",
+          "source_chunk_id": "HKN001-017",
+          "title": "キッチン設備",
+          "section": "amenities"
+        },
+        {
+          "chunk_id": "HKN001GNSN-008",
+          "source_chunk_id": "HKN001-013",
+          "title": "BBQ",
+          "section": "features"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q017_laundry_toilet",
+      "query": "洗濯機とトイレ数、部屋着の有無を教えて",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-013"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-013",
+          "source_chunk_id": "HKN001-018",
+          "title": "洗濯・トイレ・その他設備",
+          "section": "amenities"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q018_pet_policy",
+      "query": "ペットは何匹まで？料金と立入範囲は？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-014"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-014",
+          "source_chunk_id": "HKN001-019",
+          "title": "ペット同伴",
+          "section": "pets"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q019_smoking_rule",
+      "query": "喫煙ルールを教えて",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 2,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-015",
+        "HKN001GNSN-020"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-015",
+          "source_chunk_id": "HKN001-020",
+          "title": "宿泊ルール・制限",
+          "section": "stay_rules"
+        },
+        {
+          "chunk_id": "HKN001GNSN-020",
+          "source_chunk_id": "HKN001-NEW-G",
+          "title": "禁止事項・制限・注意事項",
+          "section": "rules_restrictions"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q020_age_rule",
+      "query": "高校生だけで泊まれますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-015",
+        "HKN001GNSN-021",
+        "HKN001GNSN-020"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-015",
+          "source_chunk_id": "HKN001-020",
+          "title": "宿泊ルール・制限",
+          "section": "stay_rules"
+        },
+        {
+          "chunk_id": "HKN001GNSN-021",
+          "source_chunk_id": "HKN001-NEW-H",
+          "title": "子連れ・ファミリー・大人数・研修向け",
+          "section": "family_group"
+        },
+        {
+          "chunk_id": "HKN001GNSN-020",
+          "source_chunk_id": "HKN001-NEW-G",
+          "title": "禁止事項・制限・注意事項",
+          "section": "rules_restrictions"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q021_contact",
+      "query": "問い合わせ先メールアドレスは？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-016"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-016",
+          "source_chunk_id": "HKN001-021",
+          "title": "連絡先・問い合わせ",
+          "section": "contact"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q022_onsen_sauna",
+      "query": "温泉とサウナはどこにありますか？",
+      "score": 80,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 0,
+        "must_include_hit": 0,
+        "must_include_total": 2,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 80
+      },
+      "citations": [
+        "HKN001GNSN-017",
+        "HKN001GNSN-018"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-017",
+          "source_chunk_id": "HKN001-NEW-B",
+          "title": "温泉・サウナ・浴室",
+          "section": "onsen_sauna"
+        },
+        {
+          "chunk_id": "HKN001GNSN-018",
+          "source_chunk_id": "HKN001-NEW-E",
+          "title": "1階の設備まとめ",
+          "section": "floor_1f"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q023_shower_confirm",
+      "query": "1階にシャワーはありますか？",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-018",
+        "HKN001GNSN-017"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-018",
+          "source_chunk_id": "HKN001-NEW-E",
+          "title": "1階の設備まとめ",
+          "section": "floor_1f"
+        },
+        {
+          "chunk_id": "HKN001GNSN-017",
+          "source_chunk_id": "HKN001-NEW-B",
+          "title": "温泉・サウナ・浴室",
+          "section": "onsen_sauna"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q024_booking_flow",
+      "query": "予約してから当日までの流れを教えて",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 4,
+        "must_include_total": 4,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-022",
+        "HKN001GNSN-003",
+        "HKN001GNSN-002"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-022",
+          "source_chunk_id": "HKN001-NEW-I",
+          "title": "予約してからチェックインまでの流れ",
+          "section": "booking_flow"
+        },
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        },
+        {
+          "chunk_id": "HKN001GNSN-002",
+          "source_chunk_id": "HKN001-002",
+          "title": "チェックイン・チェックアウト",
+          "section": "stay_rules"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q025_fee_policy",
+      "query": "追加料金の対象と金額を教えてください",
+      "score": 80,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 0,
+        "must_include_hit": 0,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 80
+      },
+      "citations": [
+        "HKN001GNSN-003"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-003",
+          "source_chunk_id": "HKN001-003R",
+          "title": "予約・支払い・キャンセル",
+          "section": "booking"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "id": "q026_prohibited_rules",
+      "query": "禁止事項を教えてください",
+      "score": 90,
+      "breakdown": {
+        "citation_hit": 60,
+        "inline_marker": 20,
+        "must_include": 10,
+        "must_include_hit": 1,
+        "must_include_total": 1,
+        "must_not_include": 0,
+        "must_not_include_violated": [],
+        "total": 90
+      },
+      "citations": [
+        "HKN001GNSN-020",
+        "HKN001GNSN-021",
+        "HKN001GNSN-015"
+      ],
+      "used_chunks": [
+        {
+          "chunk_id": "HKN001GNSN-020",
+          "source_chunk_id": "HKN001-NEW-G",
+          "title": "禁止事項・制限・注意事項",
+          "section": "rules_restrictions"
+        },
+        {
+          "chunk_id": "HKN001GNSN-021",
+          "source_chunk_id": "HKN001-NEW-H",
+          "title": "子連れ・ファミリー・大人数・研修向け",
+          "section": "family_group"
+        },
+        {
+          "chunk_id": "HKN001GNSN-015",
+          "source_chunk_id": "HKN001-020",
+          "title": "宿泊ルール・制限",
+          "section": "stay_rules"
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "summary": {
+    "count": 26,
+    "avg_score": 88.85,
+    "min_score": 80,
+    "citation_hit_rate": 100
+  }
+}

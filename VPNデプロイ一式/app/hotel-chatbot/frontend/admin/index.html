@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin Home</title>
+    <link rel="stylesheet" href="styles.css?v=20260327a">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="hero">
+                <div>
+                    <p class="eyebrow">Admin Home</p>
+                    <h1 id="page-title">管理者メニュー</h1>
+                    <p class="hero-text">最初に KB と FAQ の責務を選び、その先の review/apply へ進みます。</p>
+                </div>
+                <div class="hero-actions">
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    <button id="notify-btn" class="primary" type="button">運営確認通知を送る</button>
+                </div>
+            </header>
+
+            <section class="split-grid">
+                <article class="group-card">
+                    <div class="group-head">
+                        <div>
+                            <p class="group-label">KB</p>
+                            <h2>KB 管理</h2>
+                            <p class="group-copy">triage / review / apply と運営 KB 確認をここで扱います。</p>
+                        </div>
+                        <div class="group-metric">
+                            <span class="metric-value" id="kb-actionable">-</span>
+                            <span class="metric-label">actionable</span>
+                        </div>
+                    </div>
+                    <div class="subcard-grid">
+                        <article class="stat-card">
+                            <h3>triage</h3>
+                            <p class="stat-value" id="triage-pending">-</p>
+                            <p class="stat-label">未仕分け件数</p>
+                            <p class="stat-meta" id="triage-total">総件数 -</p>
+                            <a id="triage-link" class="card-link" href="./kb/triage/">開く</a>
+                        </article>
+                        <article class="stat-card">
+                            <h3>review</h3>
+                            <p class="stat-value" id="review-actionable">-</p>
+                            <p class="stat-label">承認前件数</p>
+                            <p class="stat-meta" id="review-total">総件数 -</p>
+                            <a id="review-link" class="card-link" href="./kb/review/">開く</a>
+                        </article>
+                        <article class="stat-card">
+                            <h3>apply</h3>
+                            <p class="stat-value" id="apply-actionable">-</p>
+                            <p class="stat-label">反映前件数</p>
+                            <p class="stat-meta" id="apply-total">総件数 -</p>
+                            <a id="apply-link" class="card-link" href="./kb/apply/">開く</a>
+                        </article>
+                        <article class="stat-card">
+                            <h3>operator kb</h3>
+                            <p class="stat-value" id="operator-kb-pending">-</p>
+                            <p class="stat-label">運営確認件数</p>
+                            <p class="stat-meta" id="operator-kb-meta">KB review</p>
+                            <a id="operator-kb-link" class="card-link" href="../operator/kb/review/">開く</a>
+                        </article>
+                    </div>
+                </article>
+
+                <article class="group-card accent">
+                    <div class="group-head">
+                        <div>
+                            <p class="group-label">FAQ</p>
+                            <h2>FAQ 管理</h2>
+                            <p class="group-copy">key と document の review、operator 依頼、apply をここで扱います。</p>
+                        </div>
+                        <div class="group-metric">
+                            <span class="metric-value" id="faq-pending">-</span>
+                            <span class="metric-label">actionable</span>
+                        </div>
+                    </div>
+                    <div class="subcard-grid faq-subgrid">
+                        <article class="stat-card">
+                            <h3>faq home</h3>
+                            <p class="stat-value" id="faq-total">-</p>
+                            <p class="stat-label">FAQ 総件数</p>
+                            <p class="stat-meta">key + document</p>
+                            <a id="faq-link" class="card-link" href="./faq/">開く</a>
+                        </article>
+                        <article class="stat-card">
+                            <h3>operator faq</h3>
+                            <p class="stat-value" id="operator-faq-pending">-</p>
+                            <p class="stat-label">文面依頼件数</p>
+                            <p class="stat-meta" id="operator-faq-meta">FAQ review</p>
+                            <a id="operator-faq-link" class="card-link" href="../operator/faq/">開く</a>
+                        </article>
+                    </div>
+                </article>
+            </section>
+
+            <section class="status-card">
+                <h2>通知状態</h2>
+                <dl class="status-list">
+                    <div>
+                        <dt>バッチ発火条件</dt>
+                        <dd id="batch-status">-</dd>
+                    </div>
+                    <div>
+                        <dt>最後の通知</dt>
+                        <dd id="notification-status">未通知</dd>
+                    </div>
+                </dl>
+                <p class="status-note">通知は Slack を判断の場にせず、Web アプリへの導線としてだけ送ります。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_HOME__ = {
+            apiBase: '../api/admin/home',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260327a"></script>
+</body>
+
+</html>

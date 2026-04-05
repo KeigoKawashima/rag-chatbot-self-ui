@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Document Apply</title>
+    <link rel="stylesheet" href="../../styles.css?v=20260404b">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">FAQ Document Apply</p>
+                    <h1 id="page-title">document apply</h1>
+                    <p class="header-copy">operator の文面提案を受諾・差し戻しし、必要な key を管理者側で設定します。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-document-apply" data-section="faq" data-page="document"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="status-text" class="status-text">読み込み中...</p>
+                </div>
+            </header>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="detail-card" class="detail-panel" hidden>
+                    <h2 id="proposal-id" class="question-topic"></h2>
+                    <p id="query-text" class="question-body"></p>
+
+                    <dl class="meta-list">
+                        <div><dt>現時点での回答</dt><dd id="current-answer"></dd></div>
+                        <div><dt>同一テーマ FAQ 一覧</dt><dd id="faq-family"></dd></div>
+                        <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                    </dl>
+
+                    <label class="answer-label" for="answer-input">operator 提案文面</label>
+                    <textarea id="answer-input" rows="8"></textarea>
+
+                    <div class="split-grid">
+                        <article class="composer-card">
+                            <h2>key</h2>
+                            <div id="key-list" class="key-list"></div>
+                            <div class="actions">
+                                <button id="add-key-btn" class="secondary" type="button">+ keyを追加</button>
+                            </div>
+                        </article>
+                        <article class="composer-card">
+                            <h2>derived key</h2>
+                            <div id="derived-key-list" class="key-list"></div>
+                            <div class="actions">
+                                <button id="add-derived-key-btn" class="secondary" type="button">+ derived keyを追加</button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <label class="answer-label" for="note-input">メモ / 差し戻し指示</label>
+                    <textarea id="note-input" rows="4" placeholder="差し戻し理由や管理メモ"></textarea>
+
+                    <div class="actions">
+                        <button id="accept-btn" class="primary" type="button">受諾</button>
+                        <button id="hold-btn" class="secondary" type="button">保留</button>
+                        <button id="return-btn" class="secondary" type="button">差し戻し</button>
+                        <button id="reject-btn" class="ghost" type="button">却下</button>
+                        <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    </div>
+                </section>
+
+                <section id="empty-card" class="detail-panel" hidden>
+                    <h2>apply 待ちはありません</h2>
+                    <p class="helper-text">operator から戻った案件がありません。</p>
+                </section>
+            </div>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_DOCUMENT_APPLY__ = {
+            apiBase: '../../../../api/admin/faq/document/apply',
+        };
+    </script>
+    <script type="module" src="../../../header-shell.js"></script>
+    <script type="module" src="../../../header-nav.js"></script>
+    <script type="module" src="main.js?v=20260329a"></script>
+</body>
+</html>

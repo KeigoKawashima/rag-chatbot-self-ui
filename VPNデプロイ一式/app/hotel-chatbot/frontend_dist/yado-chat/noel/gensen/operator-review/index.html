@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN 運営確認</title>
+    <link rel="stylesheet" href="styles.css?v=20260325a">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Operator Review</p>
+                    <h1 id="page-title">運営確認</h1>
+                </div>
+                <div id="progress" class="progress">0 / 0</div>
+            </header>
+
+            <section id="question-card" class="question-card" hidden>
+                <h2 id="question-topic" class="question-topic"></h2>
+                <p id="question-body" class="question-body"></p>
+
+                <dl class="meta-list">
+                    <div>
+                        <dt>現在のKB</dt>
+                        <dd id="current-kb"></dd>
+                    </div>
+                    <div>
+                        <dt>確認したいこと</dt>
+                        <dd id="verification-needed"></dd>
+                    </div>
+                    <div>
+                        <dt>誤答リスク</dt>
+                        <dd id="risk"></dd>
+                    </div>
+                </dl>
+
+                <label class="answer-label" for="answer-input">回答</label>
+                <textarea id="answer-input" rows="3" placeholder="分かる範囲で短くご回答ください"></textarea>
+
+                <div class="actions">
+                    <button id="save-next-btn" class="primary" type="button">保存して次へ</button>
+                    <button id="skip-btn" class="secondary" type="button">スキップ</button>
+                    <button id="finish-btn" class="ghost" type="button">終了</button>
+                </div>
+            </section>
+
+            <section id="done-card" class="done-card" hidden>
+                <h2>確認を終了しました</h2>
+                <p>このタブを閉じてください。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__OPERATOR_REVIEW__ = {
+            apiBase: './api',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260325a"></script>
+</body>
+
+</html>

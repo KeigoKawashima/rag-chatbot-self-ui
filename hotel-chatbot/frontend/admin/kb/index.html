@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin KB</title>
+    <link rel="stylesheet" href="../../operator/shared.css?v=20260405c">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin KB</p>
+                    <h1>KB 管理</h1>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="kb-top" data-section="kb" data-page="top"></div>
+                </div>
+            </header>
+
+            <div class="link-grid">
+                <a id="triage-link" class="nav-card" href="./triage/">
+                    <span class="nav-card__eyebrow">Triage</span>
+                    <strong class="nav-card__title">KB triage</strong>
+                    <span id="triage-body" class="nav-card__body">未仕分け 0 / 総件数 0</span>
+                </a>
+                <a id="review-link" class="nav-card" href="./review/">
+                    <span class="nav-card__eyebrow">Review</span>
+                    <strong class="nav-card__title">KB review</strong>
+                    <span id="review-body" class="nav-card__body">承認前 0 / 総件数 0</span>
+                </a>
+                <a id="apply-link" class="nav-card" href="./apply/">
+                    <span class="nav-card__eyebrow">Apply</span>
+                    <strong class="nav-card__title">KB apply</strong>
+                    <span id="apply-body" class="nav-card__body">反映前 0 / 総件数 0</span>
+                </a>
+                <a id="operator-link" class="nav-card" href="../../operator/kb/review/">
+                    <span class="nav-card__eyebrow">Operator</span>
+                    <strong class="nav-card__title">運営確認</strong>
+                    <span id="operator-body" class="nav-card__body">確認待ち 0</span>
+                </a>
+                <a class="nav-card" href="../">
+                    <span class="nav-card__eyebrow">Back</span>
+                    <strong class="nav-card__title">Admin Home</strong>
+                    <span class="nav-card__body">管理者コンソールのトップへ戻ります。</span>
+                </a>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_KB_HOME__ = {
+            apiBase: '../../api/admin/home',
+        };
+    </script>
+    <script type="module" src="../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260405a"></script>
+</body>
+</html>

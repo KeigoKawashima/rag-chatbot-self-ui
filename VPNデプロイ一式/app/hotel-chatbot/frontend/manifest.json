@@ -1,0 +1,6 @@
+{
+  "app_id": "hotel-chat-v2-frontend",
+  "app_version": "v2.0.0",
+  "expected_rag_base": "http://127.0.0.1:8787",
+  "build_sha": "local-dev"
+}

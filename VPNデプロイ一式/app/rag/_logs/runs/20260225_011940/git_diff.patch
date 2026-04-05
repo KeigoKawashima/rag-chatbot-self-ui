@@ -1,0 +1,11 @@
+diff --git a/.gitignore b/.gitignore
+index c440499..88a1868 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -14,3 +14,6 @@ rag/_logs/**
+ 
+ !rag/_logs/pending/
+ !rag/_logs/pending/**
++
++# run logs
++rag/_logs/runs/**

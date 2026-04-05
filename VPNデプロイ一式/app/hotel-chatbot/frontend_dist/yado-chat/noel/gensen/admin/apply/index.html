@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin Apply Review</title>
+    <link rel="stylesheet" href="styles.css?v=20260326c">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin Apply</p>
+                    <h1 id="page-title">反映前レビュー</h1>
+                </div>
+                <div id="progress" class="progress">0 / 0</div>
+            </header>
+
+            <section id="review-card" class="review-card" hidden>
+                <h2 id="chunk-id" class="question-topic"></h2>
+                <p id="topic-text" class="question-body"></p>
+
+                <dl class="meta-list">
+                    <div><dt>現在のchunk</dt><dd id="chunk-block"></dd></div>
+                    <div><dt>追加候補</dt><dd id="proposed-additions"></dd></div>
+                    <div><dt>回帰テスト結果</dt><dd id="regression-summary"></dd></div>
+                    <div><dt>失敗ケース</dt><dd id="regression-failures"></dd></div>
+                    <div><dt>分析の事実</dt><dd id="regression-facts"></dd></div>
+                    <div><dt>分析の仮説</dt><dd id="regression-hypotheses"></dd></div>
+                    <div><dt>施策候補</dt><dd id="regression-treatments"></dd></div>
+                    <div><dt>現在状態</dt><dd id="review-status"></dd></div>
+                </dl>
+
+                <label class="answer-label" for="action-select">処理</label>
+                <select id="action-select" class="action-select">
+                    <option value="">選択してください</option>
+                    <option value="反映">反映</option>
+                    <option value="追記">追記</option>
+                    <option value="差し戻し">差し戻し</option>
+                    <option value="却下">却下</option>
+                </select>
+
+                <label class="answer-label" for="note-input">メモ / 指示</label>
+                <textarea id="note-input" rows="4" placeholder="差し戻しや追記の指示を入力してください"></textarea>
+
+                <div class="actions">
+                    <button id="confirm-btn" class="primary" type="button">確定</button>
+                    <button id="refresh-btn" class="secondary" type="button">再読込</button>
+                    <button id="finish-btn" class="ghost" type="button">終了</button>
+                </div>
+            </section>
+
+            <section id="done-card" class="done-card" hidden>
+                <h2>対象はありません</h2>
+                <p>反映前レビュー待ちの chunk はありません。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_APPLY__ = {
+            apiBase: '../../api/admin/apply',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260326c"></script>
+</body>
+
+</html>

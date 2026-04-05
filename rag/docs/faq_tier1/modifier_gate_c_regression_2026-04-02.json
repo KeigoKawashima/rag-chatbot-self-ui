@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "id": "baby_chair_and_tableware",
+      "query": "赤ちゃんのベビーチェアやベビー食器はありますか？",
+      "expected": {
+        "raw_main_topic_keys": [
+          "kitchen"
+        ],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": [
+          "ベビーチェア",
+          "ベビー食器"
+        ]
+      },
+      "actual": {
+        "raw_main_topic_keys": [
+          "kitchen"
+        ],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": [
+          "ベビーチェア",
+          "ベビー食器"
+        ],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    },
+    {
+      "id": "child_tableware",
+      "query": "子供用の食器や割れないコップはありますか？",
+      "expected": {
+        "raw_main_topic_keys": [
+          "kitchen"
+        ],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": []
+      },
+      "actual": {
+        "raw_main_topic_keys": [
+          "kitchen"
+        ],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": [],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    },
+    {
+      "id": "bottle_sterilizer",
+      "query": "哺乳瓶の消毒セットはありますか？",
+      "expected": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [],
+        "subject_modifiers": [
+          "哺乳瓶の消毒セット"
+        ]
+      },
+      "actual": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [],
+        "subject_modifiers": [
+          "哺乳瓶の消毒セット"
+        ],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    },
+    {
+      "id": "toilet_trainer_and_step",
+      "query": "補助便座や踏み台はありますか？",
+      "expected": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [],
+        "subject_modifiers": [
+          "補助便座",
+          "踏み台"
+        ]
+      },
+      "actual": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [],
+        "subject_modifiers": [
+          "補助便座",
+          "踏み台"
+        ],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    },
+    {
+      "id": "child_free",
+      "query": "幼児は無料ですか？",
+      "expected": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": []
+      },
+      "actual": {
+        "raw_main_topic_keys": [],
+        "audience_modifiers": [
+          "child"
+        ],
+        "subject_modifiers": [],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    },
+    {
+      "id": "plain_sauna",
+      "query": "サウナはありますか？",
+      "expected": {
+        "raw_main_topic_keys": [
+          "sauna"
+        ],
+        "audience_modifiers": [],
+        "subject_modifiers": []
+      },
+      "actual": {
+        "raw_main_topic_keys": [
+          "sauna"
+        ],
+        "audience_modifiers": [],
+        "subject_modifiers": [],
+        "modifier_source": "llm"
+      },
+      "pass": true
+    }
+  ]
+}

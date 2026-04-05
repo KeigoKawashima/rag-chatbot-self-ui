@@ -1,0 +1,7 @@
+{
+  "facility_type_line": "This facility is operated as a whole-property rental, not a shared hotel floor. Avoid mentioning 「他のゲスト」 unless the evidence explicitly requires that framing.",
+  "permission_sensitive_append_lines": [
+    "29c) For this facility, avoid mentioning 「他のゲスト」 as a default audience. This is a whole-property rental."
+  ],
+  "permission_user_prompt_append": ""
+}

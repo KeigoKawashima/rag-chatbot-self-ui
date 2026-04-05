@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Console</title>
+    <link rel="stylesheet" href="../operator/shared.css?v=20260405c">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin Console</p>
+                    <h1 id="page-title">管理者コンソール</h1>
+                    <p class="nav-card__body">operator 側と同じく、まず責務単位で入口を選び、その先で triage / review / apply を進めます。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="admin-home" data-page="top"></div>
+                    <button id="refresh-btn" class="pill-link secondary" type="button">再読込</button>
+                </div>
+            </header>
+
+            <div class="link-grid">
+                <a id="kb-link" class="nav-card" href="./kb/">
+                    <span class="nav-card__eyebrow">KB</span>
+                    <strong class="nav-card__title">KB 管理</strong>
+                    <span id="kb-body" class="nav-card__body">triage 0 / review 0 / apply 0 / operator 0</span>
+                </a>
+                <a id="faq-link" class="nav-card" href="./faq/">
+                    <span class="nav-card__eyebrow">FAQ</span>
+                    <strong class="nav-card__title">FAQ 管理</strong>
+                    <span id="faq-body" class="nav-card__body">triage 0 / key 0 / document 0 / operator 0</span>
+                </a>
+            </div>
+
+            <section class="done-card" style="margin-top:24px;" aria-label="operations">
+                <h2>Operations</h2>
+                <p id="batch-status" class="nav-card__body">回答数 0 / shouldTrigger=no / reason=none</p>
+                <p id="notification-status" class="nav-card__body">未通知</p>
+                <div class="actions">
+                    <button id="notify-btn" class="primary" type="button">運営確認通知を送る</button>
+                </div>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_HOME__ = {
+            apiBase: '../api/admin/home',
+        };
+    </script>
+    <script type="module" src="header-shell.js?v=20260405c"></script>
+    <script type="module" src="header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260405a"></script>
+</body>
+</html>

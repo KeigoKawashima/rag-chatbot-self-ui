@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-04-02T01:12:11.163Z",
+  "results": [
+    {
+      "query": "プロジェクターやスクリーン、音響設備はありますか？",
+      "answer": "当施設にはプロジェクターが2台あり、2階リビングではスクリーンをご利用いただけます。\n寝室では壁に投影する形式となっております。\nなお、2階リビングのプロジェクターはシーリング一体型のため移動はできません。\n音響設備についてはこの場では確認できませんでした。",
+      "route": "miss_or_blocked_to_tier2",
+      "selected_faq_id": "projector",
+      "direct_faq_fit": false,
+      "fit_gap_type": "missing_subpart",
+      "missing_focus_noun_phrases": [
+        "音響設備"
+      ],
+      "direct_fit_reasoning_brief": "FAQはプロジェクターとスクリーンについて詳しく答えているが、音響設備については言及がなく、質問の主眼の一部をカバーしていないため直接閉じられない。",
+      "audience_modifiers": [],
+      "subject_modifiers": [
+        "プロジェクター",
+        "スクリーン",
+        "音響設備"
+      ],
+      "partial_faq_missing_focus_noun_phrases": [
+        "音響設備"
+      ],
+      "unsupported_items": [
+        "音響設備"
+      ]
+    },
+    {
+      "query": "赤ちゃんのベビーチェアやベビー食器はありますか？",
+      "answer": "当施設には子ども用の食器・カトラリーが4セットと、子ども用のプラスチックコップが4つ用意されています。\nベビーチェア・ベビー食器についてはこの場では確認できませんでした。",
+      "route": "miss_or_blocked_to_tier2",
+      "selected_faq_id": "kitchen",
+      "direct_faq_fit": false,
+      "fit_gap_type": "missing_subpart",
+      "missing_focus_noun_phrases": [
+        "ベビーチェア",
+        "ベビー食器"
+      ],
+      "direct_fit_reasoning_brief": "FAQはキッチンの利用可否や一般的な食器類について述べているが、赤ちゃん用のベビーチェアやベビー食器の有無については言及しておらず、質問の主眼を直接閉じられない。",
+      "audience_modifiers": [
+        "child"
+      ],
+      "subject_modifiers": [
+        "ベビーチェア",
+        "ベビー食器"
+      ],
+      "partial_faq_missing_focus_noun_phrases": [
+        "ベビーチェア",
+        "ベビー食器"
+      ],
+      "unsupported_items": [
+        "ベビーチェア",
+        "ベビー食器"
+      ]
+    }
+  ]
+}

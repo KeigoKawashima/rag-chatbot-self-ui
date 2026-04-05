@@ -1,0 +1,10 @@
+{"id":"mq001_pet_and_winter","category":"multi_context","query":"ペットは同伴できますか？それと冬は普通タイヤでも大丈夫ですか？","notes":"ペット可否と冬タイヤ要否"}
+{"id":"mq002_early_and_supermarket","category":"multi_context","query":"アーリーチェックインはできますか？あと周辺にスーパーはありますか？","notes":"チェックイン条件と周辺環境"}
+{"id":"mq003_taxi_and_receipt","category":"multi_context","query":"タクシーの手配は可能ですか？領収書も発行できますか？","notes":"交通手配と経理対応"}
+{"id":"mq004_bbq_and_projector","category":"multi_context","query":"BBQはオプションですか？それとプロジェクターはありますか？","notes":"アクティビティと設備"}
+{"id":"mq005_guest_count_and_id","category":"multi_context","query":"人数が1名増えた場合の追加料金はいくらですか？宿泊者全員の身分証提出は必要ですか？","notes":"人数変更と身分証提出"}
+{"id":"mq006_delivery_and_bank_transfer","category":"multi_context","query":"Uber Eatsなどのデリバリーは配達エリアですか？銀行振込は可能ですか？","notes":"外部サービスと支払い方法"}
+{"id":"mq007_sauna_and_kitchen","category":"multi_context","query":"21時以降もサウナは使えますか？キッチンの備品も教えてください。","notes":"夜間利用と設備一覧"}
+{"id":"mq008_minor_group_and_pet_add","category":"multi_context","query":"高校生のみのグループで宿泊できますか？犬を後から追加で同伴できますか？","notes":"年齢制限とペット追加"}
+{"id":"mq009_bath_and_detergent","category":"multi_context","query":"お風呂は何個ありますか？洗濯用の洗剤は付いていますか？","notes":"浴室数と洗濯備品"}
+{"id":"mq010_cancel_and_deadline","category":"multi_context","query":"キャンセルポリシーを教えてください。人数変更はいつまで対応できますか？","notes":"キャンセル規定と人数変更期限"}

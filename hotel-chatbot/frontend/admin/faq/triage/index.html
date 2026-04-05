@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Triage</title>
+    <link rel="stylesheet" href="../styles.css?v=20260404b">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">FAQ Triage</p>
+                    <h1 id="page-title">FAQ triage</h1>
+                    <p class="header-copy">機械確定ではなく、仮判定と推奨 lane を見て key / document に振り分けます。</p>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-triage" data-section="faq" data-page="triage"></div>
+                    <div id="progress" class="progress">0 / 0</div>
+                    <p id="summary-text" class="status-text"></p>
+                </div>
+            </header>
+
+            <div class="workspace">
+                <aside class="case-list-panel">
+                    <div class="case-filter">
+                        <button type="button" class="tab-btn active" data-filter="all">全件</button>
+                        <button type="button" class="tab-btn" data-filter="faq_key">key 推奨</button>
+                        <button type="button" class="tab-btn" data-filter="faq_document">document 推奨</button>
+                    </div>
+                    <div id="case-list-meta" class="case-list-meta">0件</div>
+                    <div id="case-list" class="case-list"></div>
+                </aside>
+
+                <section id="detail-card" class="detail-panel" hidden>
+                    <h2 id="proposal-id" class="question-topic"></h2>
+                    <p id="query-text" class="question-body"></p>
+
+                    <dl class="meta-list">
+                        <div><dt>現時点の回答</dt><dd id="current-answer"></dd></div>
+                        <div><dt>仮判定</dt><dd id="suspected-class"></dd></div>
+                        <div><dt>推奨 lane</dt><dd id="recommended-lane"></dd></div>
+                        <div><dt>推奨 action</dt><dd id="recommended-action"></dd></div>
+                        <div><dt>対象 FAQ</dt><dd id="target-faq-id"></dd></div>
+                        <div><dt>target の決め方</dt><dd id="target-resolution"></dd></div>
+                        <div><dt>condition topic</dt><dd id="condition-topic"></dd></div>
+                        <div><dt>理由</dt><dd id="why-text"></dd></div>
+                        <div><dt>現在 status</dt><dd id="status-text-detail"></dd></div>
+                    </dl>
+
+                    <div class="actions">
+                        <a id="open-lane-link" class="primary card-link" href="../key/">推奨 lane を開く</a>
+                        <a class="ghost pill-link" href="../">戻る</a>
+                    </div>
+                </section>
+
+                <section id="empty-card" class="detail-panel" hidden>
+                    <h2>案件がありません</h2>
+                    <p id="empty-copy" class="helper-text">現在表示できる FAQ triage 案件はありません。</p>
+                </section>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_TRIAGE__ = {
+            apiBase: '../../../api/admin/faq/triage',
+        };
+    </script>
+    <script type="module" src="../../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260403a"></script>
+</body>
+</html>

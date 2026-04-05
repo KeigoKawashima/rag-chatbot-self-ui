@@ -1,0 +1,21 @@
+# RAG Eval Report (TopK)
+
+- generated_at_utc: 2026-04-03T20:49:49.609Z
+- input: scripts/rag_eval/rag_eval_results.json
+- output: scripts/rag_eval/rag_eval_report.md
+
+## topK=5
+- total: 17
+- avg_citations_count_overall: 1.59
+- decision_counts: {"answer":16,"escalation":1}
+
+## topK=8
+- total: 17
+- avg_citations_count_overall: 1.94
+- decision_counts: {"answer":16,"escalation":1}
+
+## topK=12
+- total: 17
+- avg_citations_count_overall: 1.94
+- decision_counts: {"answer":16,"escalation":1}
+

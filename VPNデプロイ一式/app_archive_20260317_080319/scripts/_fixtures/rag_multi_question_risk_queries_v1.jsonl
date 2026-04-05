@@ -1,0 +1,8 @@
+{"id":"risk001_false_split_early_checkin","risk":"false_split","query":"アーリーチェックインできますか？1時間だけ早く入りたいです。","notes":"本来は1問だが2問に誤分割されやすい"}
+{"id":"risk002_false_split_pet_followup","risk":"false_split","query":"ペットは連れて行けますか？1匹です。","notes":"本来は追撃補足だが2問に見えやすい"}
+{"id":"risk003_verbose_dual_booking","risk":"verbosity","query":"アーリーチェックインはできますか？レイトチェックアウトもできますか？","notes":"両方答えられるが冗長になりやすい"}
+{"id":"risk004_verbose_facility_mix","risk":"verbosity","query":"プロジェクターはありますか？キッチンの備品も教えてください。","notes":"設備系2問で長文化しやすい"}
+{"id":"risk005_partial_failure_mixed","risk":"partial_failure","query":"人数が1名増えた場合の追加料金はいくらですか？サウナは水着の着用が必要ですか？","notes":"片方は答えやすく片方はescalationになりやすい"}
+{"id":"risk006_partial_failure_local","risk":"partial_failure","query":"周辺にスーパーはありますか？食事のデリバリーは配達エリアですか？","notes":"近接トピックだが片方だけズレる可能性の確認"}
+{"id":"risk007_duplicate_chunk_same_topic","risk":"duplicate_chunk","query":"人数変更はいつまで対応できますか？人数が1名増える場合の追加料金はいくらですか？","notes":"同じ032を両方で使う重複参照ケース"}
+{"id":"risk008_duplicate_chunk_checkout","risk":"duplicate_chunk","query":"レイトチェックアウトはできますか？チェックアウトは何時ですか？","notes":"近接トピックで同一周辺チャンクを使いがち"}

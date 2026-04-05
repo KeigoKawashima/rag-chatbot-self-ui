@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GNSN Admin Triage</title>
+    <link rel="stylesheet" href="styles.css?v=20260326a">
+</head>
+
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin Triage</p>
+                    <h1 id="page-title">粗い候補の一次仕分け</h1>
+                </div>
+                <div id="progress" class="progress">0 / 0</div>
+            </header>
+
+            <section id="question-card" class="question-card" hidden>
+                <h2 id="question-topic" class="question-topic"></h2>
+                <p class="question-body">この候補をどこに流すかを先に仕分けます。</p>
+
+                <dl class="meta-list">
+                    <div>
+                        <dt>対象chunk</dt>
+                        <dd id="chunks"></dd>
+                    </div>
+                    <div>
+                        <dt>現在のKB記載</dt>
+                        <dd id="current-kb"></dd>
+                    </div>
+                    <div>
+                        <dt>未完成と見なした理由</dt>
+                        <dd id="risk"></dd>
+                    </div>
+                    <div>
+                        <dt>不足している情報</dt>
+                        <dd id="missing"></dd>
+                    </div>
+                    <div>
+                        <dt>運営に確認したいこと</dt>
+                        <dd id="verification-needed"></dd>
+                    </div>
+                </dl>
+
+                <label class="answer-label" for="decision-select">判断</label>
+                <select id="decision-select" class="select-input">
+                    <option value="">選択してください</option>
+                    <option value="運営確認へ回す">運営確認へ回す</option>
+                    <option value="FAQ設計へ回す">FAQ設計へ回す</option>
+                    <option value="意図的エスカレーション">意図的エスカレーション</option>
+                    <option value="低価値・不要">低価値・不要</option>
+                    <option value="保留">保留</option>
+                </select>
+
+                <label class="answer-label" for="note-input">メモ</label>
+                <textarea id="note-input" rows="4" placeholder="必要なら判断理由を残してください"></textarea>
+
+                <div class="actions">
+                    <button id="save-next-btn" class="primary" type="button">保存して次へ</button>
+                    <button id="finish-btn" class="ghost" type="button">終了</button>
+                </div>
+            </section>
+
+            <section id="done-card" class="done-card" hidden>
+                <h2>仕分けを終了しました</h2>
+                <p>必要ならこのタブを閉じてください。</p>
+            </section>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+
+    <script>
+        window.__ADMIN_TRIAGE__ = {
+            apiBase: '../api/admin-triage',
+        };
+    </script>
+    <script type="module" src="main.js?v=20260326a"></script>
+</body>
+
+</html>

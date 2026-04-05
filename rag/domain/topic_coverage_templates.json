@@ -1,0 +1,79 @@
+{
+  "pet": {
+    "required_attributes": [
+      { "id": "pet_availability", "gate": true, "any_of": ["可能", "できます", "お断り", "不可", "禁止", "ご遠慮", "お連れいただけます", "ご利用いただけます"], "guidance": "ペット同伴の可否を明示する" },
+      { "id": "pet_count_limit", "gate": false, "any_of": ["1頭", "2頭", "頭まで", "頭以内", "頭数", "匹まで", "匹まで同伴", "5匹"], "guidance": "同伴可能な頭数の上限を明示する" },
+      { "id": "pet_fee", "gate": false, "any_of": ["円", "無料", "料金", "費用", "追加料金", "1頭につき"], "guidance": "ペット同伴の料金を明示する" },
+      { "id": "pet_allowed_areas", "gate": true, "any_of": ["リビング", "室内", "バルコニー", "立入禁止", "エリア", "フロア", "スペース"], "guidance": "ペットが立ち入れるエリアを明示する" }
+    ],
+    "optional_hints": ["required_documents"]
+  },
+  "fireworks": {
+    "required_attributes": [
+      { "id": "fireworks_availability", "gate": true, "any_of": ["可能", "できます", "禁止", "不可", "お断り", "ご遠慮", "ご利用いただけます"], "guidance": "花火の利用可否を明示する" },
+      { "id": "fireworks_scope", "gate": false, "any_of": ["中庭", "バルコニー", "屋外", "屋内", "花火エリア", "庭", "テラス"], "guidance": "花火の適用場所や対象範囲を明示する" }
+    ]
+  },
+  "noise": {
+    "required_attributes": [
+      { "id": "noise_rule", "gate": true, "any_of": ["ご遠慮", "禁止", "騒音", "静粛", "お断り", "お控え", "おやめ"], "guidance": "騒音に関する禁止または制限ルールを明示する" },
+      { "id": "noise_timing", "gate": false, "any_of": ["時間", "22時", "23時", "夜間", "深夜", "時間にかかわらず", "いつでも", "終日"], "guidance": "騒音ルールが適用される時間帯を明示する" }
+    ]
+  },
+  "video_streaming": {
+    "required_attributes": [
+      { "id": "streaming_availability", "gate": true, "any_of": ["可能", "できます", "ご利用いただけます", "テレビ", "スマートTV", "Fire Stick", "Netflix", "YouTube"], "guidance": "動画配信サービスの利用可否を明示する" },
+      { "id": "streaming_account_requirement", "gate": false, "any_of": ["ご自身のアカウント", "アカウント", "ログイン", "お客様のアカウント", "各自"], "guidance": "アカウント準備やログイン要件を明示する" }
+    ]
+  },
+  "smoke": {
+    "required_attributes": [
+      { "id": "smoke_rule", "gate": true, "any_of": ["禁煙", "喫煙禁止", "ご遠慮", "禁止", "お断り"], "guidance": "喫煙可否の基本ルールを明示する" },
+      { "id": "smoke_designated_area", "gate": false, "any_of": ["喫煙スペース", "喫煙所", "指定", "屋外", "ベランダ", "なし", "ございません"], "guidance": "喫煙可能場所または喫煙不可である旨を明示する" }
+    ]
+  },
+  "checkin": {
+    "applicable_frames": ["procedure_check", "availability_check", "value_or_condition_check"],
+    "required_attributes": [
+      { "id": "checkin_possibility", "gate": true, "any_of": ["可能", "できます", "お受けしています", "承っています", "ご対応"], "guidance": "アーリーチェックインの可否を明示する" },
+      { "id": "checkin_fee", "gate": false, "any_of": ["円", "無料", "料金", "費用", "追加"], "guidance": "アーリーチェックインの料金を明示する" },
+      { "id": "checkin_contact", "gate": false, "any_of": ["ご連絡", "メール", "LINE", "事前", "お知らせ", "ご相談"], "guidance": "アーリーチェックイン申込時の連絡方法を明示する" }
+    ]
+  },
+  "checkout": {
+    "applicable_frames": ["procedure_check", "availability_check"],
+    "skip_when_denied": ["checkout_fee", "checkout_contact"],
+    "required_attributes": [
+      { "id": "checkout_possibility", "gate": true, "any_of": ["可能", "できます", "お受けしています", "承っています", "対応しておりません", "できません", "承っておりません", "不可", "延長には"], "guidance": "レイトチェックアウトの可否を明示する" },
+      { "id": "checkout_fee", "gate": false, "any_of": ["円", "無料", "料金", "費用", "追加"], "guidance": "レイトチェックアウトの料金を明示する" },
+      { "id": "checkout_contact", "gate": false, "any_of": ["ご連絡", "メール", "LINE", "事前", "お知らせ", "ご相談"], "guidance": "レイトチェックアウト申込時の連絡方法を明示する" }
+    ]
+  },
+  "cancel": {
+    "required_attributes": [
+      { "id": "cancel_fee_timing", "gate": true, "any_of": ["前日", "当日", "日前", "キャンセル料", "7日前", "30日前"], "guidance": "キャンセル料が発生するタイミングを明示する" },
+      { "id": "cancel_fee_rate", "gate": true, "any_of": ["%", "割", "全額", "無料", "100", "50"], "guidance": "キャンセル料の料率または返金率を明示する" },
+      { "id": "cancel_contact", "gate": false, "any_of": ["メール", "LINE", "連絡", "ご連絡", "ご相談"], "guidance": "キャンセル時の連絡先や連絡手段を明示する" }
+    ]
+  },
+  "bbq": {
+    "required_attributes": [
+      { "id": "bbq_availability", "gate": true, "any_of": ["可能", "できます", "ご利用いただけます", "お断り", "禁止"], "guidance": "BBQ利用の可否を明示する" },
+      { "id": "bbq_location", "gate": false, "any_of": ["中庭", "バルコニー", "テラス", "屋外", "庭"], "guidance": "BBQを利用できる場所を明示する" },
+      { "id": "bbq_fee", "gate": false, "any_of": ["円", "無料", "料金", "費用", "有料", "追加", "含まれ", "込み", "宿泊料金に含"], "guidance": "BBQ設備の料金（宿泊料金込みか別料金か）を明示する" }
+    ],
+    "optional_hints": ["reservation_required", "equipment_included"]
+  },
+  "laundry": {
+    "required_attributes": [
+      { "id": "laundry_availability", "gate": true, "any_of": ["可能", "できます", "ご利用いただけます", "ございます", "設置"], "guidance": "洗濯設備の有無を明示する" },
+      { "id": "laundry_function", "gate": false, "any_of": ["洗濯乾燥", "乾燥", "洗濯・乾燥", "両機能", "ドラム"], "guidance": "洗濯のみか乾燥機能付きかを明示する" }
+    ]
+  },
+  "payment": {
+    "required_attributes": [
+      { "id": "payment_no_cash", "gate": true, "any_of": ["現金払い", "現金は", "できません", "不可", "現金での"], "guidance": "現金払いの可否を明示する" },
+      { "id": "payment_alternatives", "gate": true, "any_of": ["クレジットカード", "銀行振込", "振込", "カード払い", "お支払い方法"], "guidance": "利用可能な支払い方法（クレジットカード・銀行振込など）を明示する" }
+    ]
+  }
+}

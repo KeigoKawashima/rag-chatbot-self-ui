@@ -1,0 +1,10 @@
+{
+  "_comment": "policy_rule_id -> canonical chunk text tokens for partial_support relevance checks",
+  "noise_nuisance": ["騒音", "スピーカー", "音量", "静か"],
+  "smoking_indoor_balcony_litter": ["喫煙", "タバコ", "煙草", "灰皿", "吸い殻"],
+  "fireworks_firepit_charcoal": ["花火", "焚き火", "炭火", "グリル"],
+  "firepit_or_charcoal_external": ["焚き火", "炭火", "グリル", "七輪"],
+  "facility_damage_or_takeaway": ["破損", "汚損", "壊し", "持ち帰"],
+  "other_nuisance": ["迷惑", "騒音", "近隣"],
+  "unauthorized_over_capacity": ["人数", "定員", "超過"]
+}

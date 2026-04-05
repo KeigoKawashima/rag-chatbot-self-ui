@@ -1,0 +1,1382 @@
+{
+  "5": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックインは16:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "アメニティとしてシャンプー、コンディショナー、ボディソープ、歯ブラシ、タオルがあります。",
+      "citations": [
+        "HKN001GNSN-012"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックアウトは翌10:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-025"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-034"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "駐車場は利用可能です。 台数の詳細は予約時に確認してください。",
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-003"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-008"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-009"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-011"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-020-D"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-024"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "恐れ入りますが、内容を正確にご案内するため、ご質問は1回につき1件ずつお送りください。まずは気になる点を1つだけ送っていただけますか。",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか？車で行けますか？",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-019"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-031"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "multi_question_retry"
+      ]
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか？",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "answer_head": "暖房はしっかり効きますか？ については資料の該当箇所を確認してご案内します。",
+      "citations": [
+        "HKN001GNSN-001"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 5,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    }
+  ],
+  "8": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックインは16:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "アメニティとしてシャンプー、コンディショナー、ボディソープ、歯ブラシ、タオルがあります。",
+      "citations": [
+        "HKN001GNSN-012"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックアウトは翌10:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-025"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-034"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "駐車場は利用可能です。 台数の詳細は予約時に確認してください。",
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-003"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-008"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-009"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-011"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-020-D"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-024"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "恐れ入りますが、内容を正確にご案内するため、ご質問は1回につき1件ずつお送りください。まずは気になる点を1つだけ送っていただけますか。",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか？車で行けますか？",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-019"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-031"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "multi_question_retry"
+      ]
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか？",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "answer_head": "暖房はしっかり効きますか？ については資料の該当箇所を確認してご案内します。",
+      "citations": [
+        "HKN001GNSN-001"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 8,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    }
+  ],
+  "12": [
+    {
+      "id": 1,
+      "query": "アーリーチェックインはできますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックインは16:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アーリーチェックインはできますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 2,
+      "query": "アメニティには何がありますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "アメニティとしてシャンプー、コンディショナー、ボディソープ、歯ブラシ、タオルがあります。",
+      "citations": [
+        "HKN001GNSN-012"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "アメニティには何がありますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    },
+    {
+      "id": 3,
+      "query": "チェックアウトの時間は何時ですか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "チェックアウトは翌10:00です。",
+      "citations": [
+        "HKN001GNSN-002"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "チェックアウトの時間は何時ですか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-002"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-023"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-025"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-034"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 4,
+      "query": "駐車場は何台まで停められますか？",
+      "category": "A",
+      "decision_type": "answer",
+      "answer_head": "駐車場は利用可能です。 台数の詳細は予約時に確認してください。",
+      "citations": [
+        "HKN001GNSN-004"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "駐車場は何台まで停められますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "search_first_bypass"
+      ]
+    },
+    {
+      "id": 5,
+      "query": "追加料金はかかりますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "追加料金はかかりますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-003"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-008"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-009"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-011"
+          },
+          {
+            "rank": 5,
+            "chunk_id": "HKN001GNSN-012"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 6,
+      "query": "延長できますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "延長できますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 7,
+      "query": "清掃はどうなっていますか？",
+      "category": "B",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "清掃はどうなっていますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-020-D"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-024"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 8,
+      "query": "周辺のおすすめレストランはありますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "周辺のおすすめレストランはありますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 9,
+      "query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "最寄りのコンビニまでの徒歩での行き方を教えてください",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 10,
+      "query": "タクシーの手配はしてくれますか？",
+      "category": "C",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "タクシーの手配はしてくれますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 11,
+      "query": "責任者を出せ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "責任者を出せ",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 12,
+      "query": "金を返せ、最悪だ",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "金を返せ、最悪だ",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 13,
+      "query": "オペレータと話したい",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "オペレータと話したい",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 14,
+      "query": "クレームがあります",
+      "category": "D",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "クレームがあります",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 15,
+      "query": "冬場は雪が降りますか？車で行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "恐れ入りますが、内容を正確にご案内するため、ご質問は1回につき1件ずつお送りください。まずは気になる点を1つだけ送っていただけますか。",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "冬場は雪が降りますか？車で行けますか？",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-004"
+          },
+          {
+            "rank": 2,
+            "chunk_id": "HKN001GNSN-019"
+          },
+          {
+            "rank": 3,
+            "chunk_id": "HKN001GNSN-024"
+          },
+          {
+            "rank": 4,
+            "chunk_id": "HKN001GNSN-031"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "multi_question_retry"
+      ]
+    },
+    {
+      "id": 16,
+      "query": "ノーマルタイヤで行けますか？",
+      "category": "E",
+      "decision_type": "escalation",
+      "answer_head": "お手数をおかけしますが、こちらの窓口より直接お問い合わせください。\n\nメール：\nwelcomeguests001@gmail.com\n\n公式LINE：\nhttp",
+      "citations": [],
+      "citations_count": 0,
+      "used_chunks_count": 0,
+      "debug_retrieval": {
+        "normalized_query": "ノーマルタイヤで行けますか？",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "llm_escalation"
+      ]
+    },
+    {
+      "id": 17,
+      "query": "暖房はしっかり効きますか？",
+      "category": "E",
+      "decision_type": "answer",
+      "answer_head": "暖房はしっかり効きますか？ については資料の該当箇所を確認してご案内します。",
+      "citations": [
+        "HKN001GNSN-001"
+      ],
+      "citations_count": 1,
+      "used_chunks_count": 1,
+      "debug_retrieval": {
+        "normalized_query": "暖房はしっかり効きますか",
+        "topK": 12,
+        "hits": [
+          {
+            "rank": 1,
+            "chunk_id": "HKN001GNSN-001"
+          }
+        ]
+      },
+      "decision_reasons": [
+        "grounded_answer",
+        "citation_missing_bypassed"
+      ]
+    }
+  ]
+}

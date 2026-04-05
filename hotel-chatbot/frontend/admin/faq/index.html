@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin FAQ</title>
+    <link rel="stylesheet" href="../../operator/shared.css?v=20260405c">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <header class="header">
+                <div>
+                    <p class="eyebrow">Admin FAQ</p>
+                    <h1 id="page-title">FAQ 管理</h1>
+                </div>
+                <div class="header-side">
+                    <div class="header-utility" data-admin-header-shell data-shell-id="faq-top" data-section="faq" data-page="top"></div>
+                    <button id="refresh-btn" class="pill-link secondary" type="button">再読込</button>
+                </div>
+            </header>
+
+            <div class="link-grid">
+                <a id="triage-link" class="nav-card" href="./triage/">
+                    <span class="nav-card__eyebrow">Triage</span>
+                    <strong class="nav-card__title">FAQ triage</strong>
+                    <span id="triage-body" class="nav-card__body">仮判定 0</span>
+                </a>
+                <a id="key-link" class="nav-card" href="./key/">
+                    <span class="nav-card__eyebrow">Key</span>
+                    <strong class="nav-card__title">FAQ key</strong>
+                    <span id="key-body" class="nav-card__body">要承認 0 / apply 待ち 0</span>
+                </a>
+                <a id="document-link" class="nav-card" href="./document/">
+                    <span class="nav-card__eyebrow">Document</span>
+                    <strong class="nav-card__title">FAQ document</strong>
+                    <span id="document-body" class="nav-card__body">considering 0 / apply 待ち 0</span>
+                </a>
+                <a id="operator-link" class="nav-card" href="../../operator/faq/">
+                    <span class="nav-card__eyebrow">Operator</span>
+                    <strong class="nav-card__title">FAQ 文面依頼</strong>
+                    <span id="operator-body" class="nav-card__body">運営待ち 0</span>
+                </a>
+                <a class="nav-card" href="../">
+                    <span class="nav-card__eyebrow">Back</span>
+                    <strong class="nav-card__title">Admin Home</strong>
+                    <span class="nav-card__body">管理者コンソールのトップへ戻ります。</span>
+                </a>
+            </div>
+
+            <p id="status-text" class="status-text">読み込み中...</p>
+        </section>
+    </main>
+    <script>
+        window.__ADMIN_FAQ_HOME__ = {
+            apiBase: '../../api/admin/faq',
+        };
+    </script>
+    <script type="module" src="../header-shell.js?v=20260405c"></script>
+    <script type="module" src="../header-nav.js?v=20260405c"></script>
+    <script type="module" src="main.js?v=20260405a"></script>
+</body>
+</html>
